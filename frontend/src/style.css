@@ -1919,3 +1919,8 @@ input[type="text"]:focus {
 }
 
 
+
+.landing-copyright a {
+  color: inherit;
+  text-decoration: underline;
+}
