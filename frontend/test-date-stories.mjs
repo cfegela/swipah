@@ -11,12 +11,12 @@ function assert(condition, message) {
 }
 
 async function runTests() {
-  console.log('🧪 Validating all 85 persona story modules (680 recaps)...\n');
+  console.log('🧪 Validating all 82 persona story modules (656 recaps)...\n');
 
   const storiesDir = path.resolve(process.cwd(), 'src/stories');
   const files = fs.readdirSync(storiesDir).filter((f) => f.endsWith('.js')).sort();
 
-  assert(files.length === 85, `Expected 85 story files, found ${files.length}`);
+  assert(files.length === 82, `Expected 82 story files, found ${files.length}`);
 
   const outcomes = ['great', 'good', 'bad', 'murdered'];
   const orientations = ['straight', 'gay'];
@@ -70,7 +70,7 @@ async function runTests() {
     }
   }
 
-  assert(totalStories === 680, `Expected 680 total recaps, validated ${totalStories}`);
+  assert(totalStories === 656, `Expected 656 total recaps, validated ${totalStories}`);
   if (anatomyWarnings.length > 0) {
     console.warn('⚠️ Anatomy audit warnings:\n  - ' + anatomyWarnings.join('\n  - '));
   }
@@ -89,25 +89,16 @@ async function runTests() {
     assert(getDateOrientation('woman', 'hole') === 'gay', 'hole + woman should be gay');
     assert(getDateOrientation('woman', 'pole') === 'straight', 'pole + woman should be straight');
 
-    const chrisGay = await getDateStory({ slug: 'chris-fegela', name: 'Chris Fegela', gender: 'man' }, 'great', 'pole');
-    const chrisStraight = await getDateStory({ slug: 'chris-fegela', name: 'Chris Fegela', gender: 'man' }, 'great', 'hole');
-    assert(chrisGay.badgeText.includes('INCREDIBLE DATE') && chrisGay.paragraphs.length === 3, 'Chris gay story failed');
-    assert(chrisStraight.paragraphs.length === 3 && chrisGay.title !== chrisStraight.title, 'Chris gay vs straight should differ');
+    const jaceGay = await getDateStory({ slug: 'jace-bennett', name: 'Jace Bennett', gender: 'man' }, 'great', 'pole');
+    const jaceStraight = await getDateStory({ slug: 'jace-bennett', name: 'Jace Bennett', gender: 'man' }, 'great', 'hole');
+    assert(jaceGay.badgeText.includes('INCREDIBLE DATE') && jaceGay.paragraphs.length === 3, 'Jace gay story failed');
+    assert(jaceStraight.paragraphs.length === 3 && jaceGay.title !== jaceStraight.title, 'Jace gay vs straight should differ');
 
     const lunaGay = await getDateStory({ slug: 'luna-starweaver', name: 'Luna Starweaver', gender: 'woman' }, 'murdered', 'hole');
     const lunaStraight = await getDateStory({ slug: 'luna-starweaver', name: 'Luna Starweaver', gender: 'woman' }, 'murdered', 'pole');
     assert(lunaGay.badgeText === 'YOU WERE MURDERED!' && lunaGay.scoreDeltaText === 'Eliminated', 'Luna gay badge failed');
     assert(lunaGay.title !== lunaStraight.title, 'Luna gay vs straight should differ');
 
-    const kimberGay = await getDateStory({ slug: 'kimber-balsam', name: 'Kimber Balsam', gender: 'woman' }, 'great', 'hole');
-    const kimberStraight = await getDateStory({ slug: 'kimber-balsam', name: 'Kimber Balsam', gender: 'woman' }, 'great', 'pole');
-    assert(kimberGay.badgeText.includes('INCREDIBLE DATE') && kimberGay.paragraphs.length === 3, 'Kimber gay story failed');
-    assert(kimberStraight.paragraphs.length === 3 && kimberGay.title !== kimberStraight.title, 'Kimber gay vs straight should differ');
-
-    const jacqlynGay = await getDateStory({ slug: 'jacqlyn-fern', name: 'Jacqlyn Fern', gender: 'woman' }, 'great', 'hole');
-    const jacqlynStraight = await getDateStory({ slug: 'jacqlyn-fern', name: 'Jacqlyn Fern', gender: 'woman' }, 'great', 'pole');
-    assert(jacqlynGay.badgeText.includes('INCREDIBLE DATE') && jacqlynGay.paragraphs.length === 3, 'Jacqlyn gay story failed');
-    assert(jacqlynStraight.paragraphs.length === 3 && jacqlynGay.title !== jacqlynStraight.title, 'Jacqlyn gay vs straight should differ');
 
     console.log('✓ Verified Vite import.meta.glob dynamic loader & orientation routing in dateStories.js!');
   } finally {
