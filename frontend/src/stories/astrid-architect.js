@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for astrid-architect
+// Bespoke Swipah date recaps for astrid-architect
 export default {
   "straight": {
     "bad": {
+      "title": "Structural Integrity Ruined by Astrid Lindholm's Intern",
       "paragraphs": [
-        "Astrid arrived at your North Loop place wearing her darkest shade of charcoal gray, laser-measured your front doorframe, and frowned at your cozy living room. Between sips of double espresso, she lectured you on throw pillows being structural flaws while silently sketching a floor-plan renovation in her notebook.",
-        "Hoping to salvage the night, you kissed her neck and slid a hand up her black turtleneck, cupping her tits while your hard dick pressed against her hip. Astrid froze, stepped back, and announced that your sloppy kissing lacked brutalist symmetry and ruined the room's sightlines.",
-        "You stood there aching and blue-balled in your boxers as she spent twenty excruciating minutes critiquing your shelf clutter instead of touching your cock. Eventually she packed her laser meter and walked out, leaving you totally unlaid because your nightstand offended her minimalist proportions."
-      ],
-      "title": "Architectural Rejection in Three Shades of Gray"
+        "Raw concrete walls and a single charcoal leather sofa set a stark, sexy mood in Astrid Lindholm's North Loop loft, and her black turtleneck is already halfway over her head as she straddles your thighs. Her lips taste like double espresso, and her warm hands are sliding straight down to free your aching cock.",
+        "Suddenly the freight elevator dings and her twenty-two-year-old structural engineering intern bursts in unannounced carrying a six-foot balsa-wood scale model of a parking ramp. Instead of kicking him out, Astrid snaps straight into critique mode, pulling her turtleneck back down to argue about cantilevered load paths while you sit there with your fly unzipped.",
+        "Forty minutes later, the kid is still gluing tiny foam trees onto the dining table while Astrid measures clearances with a laser meter, leaving you to zip up quietly and slip down the fire stairs alone."
+      ]
     },
     "good": {
+      "title": "Zero Clutter, Maximum Heat with Astrid Lindholm",
       "paragraphs": [
-        "Astrid walked into your North Loop apartment wearing mid-tone charcoal gray, glared at your cluttered coffee table, and immediately measured your bedroom doorframe with a laser meter. Before you could speak, she kicked your throw pillows into the hall, declaring them unforgivable structural flaws in domestic design.",
-        "Bossy and insanely horny, she peeled off her black turtleneck, dropped to her knees, and sucked your cock like she was drafting a monument. You lifted her onto your cluttered desk and fucked her wet pussy hard while she braced against the wall through two loud climaxes.",
-        "After you came across her flat stomach, Astrid wiped up, grabbed her sketchbook, and quietly drafted a floor-plan renovation to eliminate your visual clutter. Still, she left a card for her custom architectural shelving on your pillowless bed, noting your dick earned a strong B-plus."
-      ],
-      "title": "Laser Meters and Hard Thrusts with Astrid!"
+        "Anyone who thinks a brutalist minimalist can't be filthy in bed has clearly never spent a snowed-in afternoon with Astrid Lindholm. What starts as quiet banter over double espressos beneath her towering concrete windows slowly melts into her tracing the line of your jaw with cool, decisive fingers.",
+        "With zero rush, she unbuttons your shirt, eases you back onto her sleek charcoal daybed, and peels off her turtleneck to reveal pale, heavy breasts that make your mouth water. She sinks down to suck your cock with focused, architectural rhythm—swirling her tongue under the head until your hips buck off the leather.",
+        "Pulling her up, you spread her long legs wide and slide deep into her dripping pussy, thrusting slow and steady until her cool Nordic composure shatters into breathless moans echoing off the high concrete ceiling."
+      ]
     },
     "great": {
+      "title": "Blueprint for a Marathon with Astrid Lindholm",
       "paragraphs": [
-        "Astrid booked a sleek North Loop tasting menu with surgical precision, slipping out of her charcoal-gray coat to reveal a black turtleneck hugging her tits. After double espressos, she produced keys for a private tour of a brutalist concrete library, pinning you against raw stone for a filthy kiss.",
-        "Under soaring high ceilings, she hiked up her minimalist skirt and ordered you onto your knees between concrete pillars. You ate her drenched pussy until her moans echoed down the aisles, then stood and slammed your hard cock deep into her while her tits pressed against structural glass.",
-        "Back at her North Loop loft—zero throw pillows, just museum-grade custom shelving—she rode your dick relentlessly until you both climaxed in loud unison. In the quiet aftermath, Astrid sketched your naked ass in her notebook and whispered that your cock met every structural requirement."
-      ],
-      "title": "Brutalist After-Hours Bliss with Astrid!"
+        "Pinning your wrists against a cold concrete pillar, Astrid Lindholm pulls a sleek laser tape measure from her pocket and whispers that she's going to inspect every inch of your body for structural compliance. Your cock goes steel-hard instantly as she unzips your trousers and drops to her knees, stroking and sucking you with commanding precision.",
+        "Her obsessive control unlocks a filthy dynamic neither of you saw coming: she orders you onto the stark oak workbench, hikes up her charcoal wool skirt, and lowers her soaked pussy straight onto your shaft. Riding you hard and relentless, she demands you grip her hips and thrust up into her until she comes shaking with her nails dug into your shoulders.",
+        "Not finished, she flips onto her hands and knees against the floor-to-ceiling glass overlooking Minneapolis, making you pound her from behind through two more dizzying rounds until the glass fogs completely over."
+      ]
     },
     "murdered": {
+      "title": "Incident Report #409: Astrid Lindholm's Loft",
       "paragraphs": [
-        "After a North Loop dinner Astrid booked down to the second, she lured you inside her cavernous concrete loft. Stripping off her charcoal-gray turtleneck to bare her perky tits, she shoved you onto a stone bench and swallowed your hard dick before straddling your lap.",
-        "Beneath towering high-ceiling glass, she bounced ruthlessly on your cock, digging nails into your chest as her wet pussy gripped you tight. Mid-thrust, she demanded you fuck her harder right up against her prized custom architectural shelving—twenty feet of solid steel and slab built like a museum installation.",
-        "Unfortunately, Astrid omitted heavy wall anchors to preserve pure minimalist lines. On your final ferocious thrust, three tons of raw concrete shelving sheared loose and flattened you mid-orgasm like an unsightly throw pillow. Your corpse ruined her floor plan forever. Permanently eliminated from Swipah!"
-      ],
-      "title": "Flattened by Museum-Grade Brutalism!"
+        "HENNEPIN COUNTY CORONER REPORT — Victim was invited to the North Loop residence of suspect Astrid Lindholm following a Swipah match. Forensics confirm vigorous, consensual intercourse occurred across the concrete kitchen island, with victim's clothing neatly folded beside a pair of empty espresso cups.",
+        "Post-coital discord escalated rapidly when victim pulled a bright floral paisley throw pillow from their overnight bag to prop under their neck. Suspect reportedly experienced an acute minimalist psychotic break over the \"unforgivable visual clutter\" disrupting her monochromatic sightline.",
+        "Suspect retrieved a forty-pound solid travertine architectural paperweight from her drafting desk and delivered a decisive structural correction to the victim's skull. Subject pronounced dead at the scene—permanently removed from the floor plan and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Locked Out on the Concrete Terrace with Astrid Lindholm",
       "paragraphs": [
-        "Astrid picked a stark North Loop wine bar with chilling efficiency, wearing her third shade of charcoal gray and glaring at your patterned scarf like visual clutter. Over double espressos, she spent forty minutes explaining why throw pillows are structural flaws while sketching your posture.",
-        "Back at her echoing concrete loft, you tried sparking some heat by pressing your bare breasts against hers on a rigid slate bench. Astrid stiffened, consulted the high-ceiling angles, and asked you to rotate your hips thirty degrees for brutalist alignment before your fingers even neared her pussy.",
-        "Every time you reached for her clit, she adjusted your wrist like crooked shelving and sighed at your unmeasured rhythm. Bone-dry and completely over it, you grabbed your purse and bolted while she stood in the foyer scanning your exit clearance with her trusty laser meter."
-      ],
-      "title": "Zero Clitoral Symmetry in North Loop"
+        "Tugging Astrid's charcoal turtleneck off beside her floor-to-ceiling terrace doors, you're already breathless as her mouth latches onto your nipple and her fingers slip beneath your waistband to stroke your wet clit. She pulls you one step onto the minimalist concrete balcony for a dramatic view of the Minneapolis skyline.",
+        "The exact second her bare foot nudges the sleek handleless glass door, the magnetic smart-lock clicks shut—trapping both of you half-naked on the fourth-floor ledge in biting Minnesota wind with zero pillows, zero coats, and both phones sitting inside on the drafting table.",
+        "Twenty-five shivering minutes of banging on reinforced structural glass until a bewildered building super rescues you in a parka completely kills the erotic momentum, ending the night with chattering teeth and a brisk goodbye in the lobby."
+      ]
     },
     "good": {
+      "title": "Precision Engineering Between the Thighs: Astrid Lindholm",
       "paragraphs": [
-        "Your private tour of a brutalist concrete library turned deliciously slutty when Astrid dragged you into a secluded back stairwell after double espressos. Wearing sleek charcoal gray, she hiked up your skirt and plunged her tongue into your wet pussy while bracing against raw poured concrete.",
-        "Gasping softly, you tugged off her black turtleneck so her bare breasts pressed hot against yours, slipping a pocket vibrator between your thighs against her swollen clit. She rode your thigh and the buzzing toy until she came violently, biting your shoulder to muffle her echoing moans.",
-        "Back at your North Loop apartment, she paused to laser-measure your bedroom doorframe and tossed your throw pillows into the closet as design flaws before eating you out again on the mattress. Slightly bossy and a little bruised by concrete, sure—but two wild orgasms made it great."
-      ],
-      "title": "Library Quickie and Doorframe Drama with Astrid"
+        "9:30 AM group chat confession: \"Okay, I owe Astrid Lindholm an apology. When she pulled out a laser meter to measure my hallway on date one, I thought she was going to be a total robot in bed.\"",
+        "\"Turns out that obsessive Nordic precision translates straight into her fingers and tongue. She laid me back on her stark charcoal sofa, mapped out every nerve ending on my clit like she was drafting a cathedral, and ate my pussy with such steady, ruthless focus that I came twice before I could even catch my breath.\"",
+        "\"Then she strapped on this gorgeous minimalist matte-black harness and fucked me slow and deep against the concrete wall until my knees turned to jelly. Best structural engineering of my entire life—I'm already booking round two.\""
+      ]
     },
     "great": {
+      "title": "Five-Star Brutalist Bliss with Astrid Lindholm",
       "paragraphs": [
-        "Astrid handled your North Loop restaurant booking with ruthless precision, arriving in head-to-toe charcoal gray and a razor-sharp black turtleneck. After double espressos, she unlocked a brutalist concrete library for a private after-hours tour, trapping you against cold structural glass for a breathless, filthy make-out session.",
-        "Beneath thirty-foot high ceilings, she stripped you naked and dropped between your thighs to devour your dripping pussy until your knees buckled. You returned the favor, burying your tongue in her wet cunt and sliding two fingers deep inside while circling her clit until she shrieked.",
-        "Back in her minimalist loft framed by museum-like custom shelving, you two ground your clits together on her pillow-free bed in sweaty, relentless scissoring until you both came shaking at once. In the quiet glow, Astrid traced your lips and promised never to renovate your curves."
-      ],
-      "title": "Concrete Echoes and Climaxing with Astrid!"
+        "SWIPAH VERIFIED REVIEW — ★★★★★ (5/5): Woke up at 11:00 AM on a slab of heated concrete wrapped in Belgian linen with zero idea where my panties went and a grin I can't wipe off my face. Would book again immediately.",
+        "Piecing last night together is pure filth: double espressos at dusk turned into Astrid peeling my dress off against her custom museum-grade shelving, licking my soaked pussy until I was gripping her blonde bob and screaming off the twelve-foot ceilings. I returned the favor on her drafting table, burying my tongue deep in her wet heat and curling two fingers inside her until her thighs clamped around my ears in a roaring climax.",
+        "Bonus points for the 3:00 AM encore on the rug with her smooth silicone strap-on and the crisp morning pour-over she handed me naked in bed. Impeccable lines, zero clutter, maximum orgasms."
+      ]
     },
     "murdered": {
+      "title": "Poured Into the Foundation by Astrid Lindholm",
       "paragraphs": [
-        "Astrid invited you for a midnight walkthrough of her unfinished North Loop concrete warehouse, wearing a sheer charcoal-gray turtleneck and zero panties. Between massive exposed pillars, she pressed her breasts hard against yours, slid two wet fingers inside your pussy, and teased your clit until you whimpered.",
-        "Smirking coldly, she strapped on a matte-black harness she bragged was drafted in architectural CAD and bent you over a raw concrete island. She fucked you hard from behind beneath the structural glass, slapping your ass as your filthy moans bounced off the high ceilings.",
-        "Blinded by lust, your flailing hand yanked an industrial chute lever on the wall mid-climax. Two tons of wet rapid-set concrete dumped straight over your body, burying you alive in a brutalist monument while Astrid calmly laser-measured the pour. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Encased in Rapid-Set Brutalism!"
+        "Astrid Lindholm didn't swipe right on you for your sparkling banter—she swiped right because your exact height matched a hollow load-bearing column in her newest North Loop commission. Of course, she still made sure you enjoyed the prelude.",
+        "She seduced you with icy confidence on her concrete daybed, grinding her wet pussy against your thigh and fingering you to a dizzying, toe-curling climax while whispering about timeless symmetry. By the time she handed you a tiny dark espresso \"nightcap,\" your limbs were already turning heavy and warm.",
+        "As the sedative drags you under, she calmly measures your unconscious frame with her glowing red laser meter and wheels you toward the freight elevator leading to her wet-cement construction site next door. By morning you're dead inside a freshly poured brutalist pillar—a permanent fixture, eliminated from Swipah."
+      ]
     }
   }
 };

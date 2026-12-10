@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a flashy Palm Beach country-club night, you instead watched Trey Kensington spend eighty minutes flexing his over-filled jawline at passing waiters and bragging about whose golf cart he parked next to near Mar-a-Lago.",
-        "Back at his West Palm condo, he unbuttoned his royal-blue blazer, pinned you onto the white leather couch, and slipped his warm hand under your skirt until your pussy got wet. Unfortunately, the exact second you pulled his cock out, Trey caught sight of his spray-tan streak in the floor-to-ceiling mirror and spent twenty-five minutes aggressively blending self-tanner on his chest.",
-        "By the time he finished admiring his veneers, the mood was dead and you called an Uber home."
+        "Blinding veneers can only carry a man so far in West Palm Beach. Dinner on Worth Avenue is pure velvet-rope spectacle—chilled oysters, crisp hundreds pressed into every valet's palm, and Trey whispering filthy promises while his hand sneaks up your silk skirt.",
+        "Back in his penthouse, though, the second you unbuckle his belt and pull out his hard cock, Trey stops you dead and rotates your shoulders toward a massive ring-lit wall mirror. \"Keep your chin angled fifteen degrees left, sweetheart,\" he instructs solemnly, flexing his fresh jawline filler. \"I only finish when I can see my profile in crisp lighting.\"",
+        "Every time you close your eyes to enjoy yourself, he taps your cheek to realign his reflection. Ten minutes in, you're bone-dry, stifling a laugh, and slipping your heels back on while he's still checking his forehead smoothness in the glass."
       ],
-      "title": "Spray-Tan Stalled by Trey Kensington!"
+      "title": "Fifteen Degrees Left with Trey Kensington"
     },
     "good": {
       "paragraphs": [
-        "After dry martinis and filet mignon in Palm Beach, Trey brought you back to his condo and threw you onto the satin sheets. Dropping between your thighs, his stretched Botox brow stayed eerily smooth as he licked your clit until your hips lifted off the bed.",
-        "Climbing over you, he sank his thick cock deep into your soaked pussy and fucked you with frantic, mirror-checking enthusiasm until you came hard.",
-        "Minor hiccup: his slick gelled hair refused to budge even an inch while he pounded away, looking slightly uncanny in the mirror. Still, a hilarious, satisfying B+ night."
+        "Velvet hits the marble floor the second Trey locks his Palm Beach cabana door, and every assumption you made about selfish country-club lobbyists evaporates on the spot. Instead of rushing straight for his own zipper, he eases you back onto the plush chaise, slides your panties down your ankles, and kneels between your thighs like a man campaigning for a landslide.",
+        "His mouth is shockingly skilled—broad, wet strokes of his tongue over your clit paired with two steady fingers curling deep inside your slick pussy until your hips buck off the cushions and you're gripping his styled hair. You come hard against his lips before he even unbuttons his trousers.",
+        "When he finally climbs over you and buries his thick cock inside your soaked heat, his steady, attentive thrusts pull a second breathless orgasm straight out of your chest. Blinding teeth, zero ego under the sheets."
       ],
-      "title": "Worth Avenue Veneers & Sex with Trey Kensington!"
+      "title": "Landslide Victory with Trey Kensington"
     },
     "great": {
       "paragraphs": [
-        "Trey got you past every velvet rope in Palm Beach before bringing you back to his marble-floored penthouse overlooking the Intracoastal. Stripping off your dress fast, he ate your pussy with surprising, relentless devotion until you came trembling against his face.",
-        "Pulling your hips to the edge of the king bed, he drove his hard cock all the way inside you and fucked you deep and steady while his thumb worked your clit until a second shattering orgasm rolled through you right as he came inside.",
-        "Afterward he tipped the room-service waiter a crisp hundred for two bowls of berries."
+        "\"Tell me those aren't my heels floating in the pool,\" you laugh, squinting into the bright Palm Beach morning from a pile of Egyptian cotton sheets with Trey's arm heavy across your bare waist. Piecing the night backward brings an instant blush: skipping the club line, stealing a bottle of vintage champagne onto a docked yacht, and his mouth devouring your pussy on the teak deck.",
+        "Memory flashes hotter—how he lifted your skirt against the stateroom doorway, sank his hard cock deep into you while the water slapped the hull, and fucked you so thoroughly your fingernails left crescents across his tanned shoulders. Then came the midnight golf-cart race back to his villa and two more sweaty, breathless rounds on his king bed.",
+        "Now he rolls over, kisses your throat with a wicked grin, and texts his valet to bring fresh espresso and your shoes—swearing he's clearing his afternoon PAC calls just to keep you naked until sunset."
       ],
-      "title": "Intracoastal VIP Bliss with Trey Kensington!"
+      "title": "Heels in the Pool with Trey Kensington"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a private Palm Beach club, Trey walked you onto his quiet Intracoastal yacht slip after hours and pulled you onto the cabin leather bench, kissing between your thighs until you begged for him inside you.",
-        "Pushing his hard cock deep into your wet pussy, he gripped your waist tight. Right before climax, you laughed and teased that his jaw looked like a Lego brick and his teeth glowed like a bathroom nightlight.",
-        "Trey's blinding veneer grin froze without a single wrinkle appearing on his Botox forehead. Locking one arm across your throat, he grabbed a heavy chrome yacht anchor cleat from the deck locker and crushed your temple before rolling you quietly into the Intracoastal channel. Permanently eliminated from Swipah!"
+        "PALM BEACH SHERIFF INCIDENT REPORT — File #809-W: Victim was escorted past the velvet rope at an exclusive Worth Avenue lounge by lobbyist Trey Kensington, who covered a four-figure steak tab on his metallic Freedom Coin card before inviting her to a private Intracoastal bungalow.",
+        "Scene reconstruction confirms passionate consensual intercourse on the veranda, followed by a nightcap poured from a decanter pre-dosed with veterinary ketamine. While the victim slipped into unconsciousness, Kensington accessed her unlocked phone to wipe sensitive crypto-PAC campaign records she had stumbled onto at work.",
+        "The victim was weighted with brass boat cleats and dropped off the private seawall at low tide. Recovered at dawn and pronounced deceased—officially eliminated from Swipah."
       ],
-      "title": "Anchor-Dropped by Trey Kensington..."
+      "title": "Intracoastal Cover-Up by Trey Kensington"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Trey Kensington at a Palm Beach club expecting sleek VIP fun, only for him to spend an hour pitching his Freedom Coin crypto PAC while staring past you at his own reflection.",
-        "Back at his condo, he pressed you against the marble entryway, kissed your neck, and rubbed your hard cock through your jeans while you unbuttoned his blazer. Just as you dropped to your knees, his donor hotline pinged about an emergency yacht-party fundraiser.",
-        "Trey smoothed his gelled hair, grabbed his car keys, and bolted—leaving you hard and totally stranded."
+        "\"Do you have any idea whose yacht I was just on?!\" Trey bellows across the hushed Worth Avenue steakhouse, his smooth forehead gleaming under the chandelier as the waiter quietly hands back his declined metallic Freedom Coin card for the second time.",
+        "What started as hot knee-touching and filthy whispers over dry martinis instantly spirals into a full five-alarm Palm Beach meltdown. Trey stands up, accuses the bewildered sommelier of running a deep-state banking conspiracy, and starts slapping crisp hundred-dollar bills onto the breadbasket to prove his liquidity while three tables pull out their phones to record.",
+        "You quietly slide your napkin onto your plate, duck behind a potted palm, and hail an Uber from the valet stand before he can ask you to co-sign his rant."
       ],
-      "title": "PAC-Called & Left Hard by Trey Kensington!"
+      "title": "Declined on Worth Avenue: Trey Kensington"
     },
     "good": {
       "paragraphs": [
-        "After steaks and bourbon in West Palm, Trey led you into his penthouse bedroom and stripped off his blazer. Kneeling smoothly on the white rug, he took your cock deep into his mouth—mindful not to scrape his giant porcelain veneers—and sucked you breathless.",
-        "Flipping you onto the bed, he slicked up his cock, pushed smoothly into your tight hole, and fucked you in steady, mirror-admiring strokes.",
-        "Minor hiccup: he kept glancing sideways at his own jawline profile in the closet mirror right before finishing inside you. Still, a hot, absurd B+ night."
+        "Humid Florida salt air wraps around the back nine as Trey steers his souped-up golf cart off the cart path near Mar-a-Lago, laughing too hard and accidentally smearing fresh spray tan right across your crisp white collar during a sloppy kiss. You both stare at the orange smudge, burst out laughing, and decide the shirts have to come off immediately.",
+        "Half-naked under the moonlight behind the fourteenth green, the awkwardness melts into pure filth. Trey drops to his knees on the soft grass, pulls your stiff cock out of your shorts, and sucks you wet and sloppy while your hands tangle in his hair.",
+        "Minutes later he's straddling your lap on the leather cart bench, lubed up and riding your dick with eager, rhythmic bounces while stroking himself off until you both cum hot and breathless under the swaying palms."
       ],
-      "title": "Mirror-Checked Pleasure with Trey Kensington!"
+      "title": "Back-Nine Bronzer with Trey Kensington"
     },
     "great": {
       "paragraphs": [
-        "Trey poured chilled champagne on his Intracoastal balcony, peeled off your shirt slowly, and rimmed your hole with surprising, unhurried enthusiasm until you begged for his cock. Sliding all the way inside you, he gripped your hips tight.",
-        "He fucked you deep and relentlessly while stroking your cock in crisp sync until you shot thick ropes across the silk sheets right as he groaned and flooded deep inside.",
-        "Both of you lay laughing over cold Pellegrino afterward."
+        "5/5 STARS — REVIEW OF TREY KENSINGTON'S WEST PALM SUITE: Showed up Friday at 7 PM for one quick gin martini, did not see sunlight or my own pants again until Sunday afternoon. The velvet-rope entrance was nice, sure, but the real VIP perk was Trey stripping me bare in the foyer and rimming my hole until I nearly passed out against the credenza.",
+        "Saturday was an absolute blur of sweaty, filthy marathons—taking his thick cock bent over the balcony railing overlooking the Intracoastal, trading deep-throat blowjobs in the rainfall shower, and watching him tip room service in crisp hundreds through a crack in the door while I lay naked and ruined on the mattress.",
+        "Would happily sacrifice another thirty-six hours of my life to this bronze, blindingly white-toothed menace. Already booked my return visit for next Friday."
       ],
-      "title": "Palm Beach VIP Bliss with Trey Kensington!"
+      "title": "Five-Star Weekend Review: Trey Kensington"
     },
     "murdered": {
       "paragraphs": [
-        "After last call in Palm Beach, Trey brought you into his quiet private golf-club locker room after hours and bent you over a polished mahogany bench, sucking you hard before driving his thick cock deep inside your hole.",
-        "His steady thrusts echoed off the brass lockers. Right as climax built, you chuckled and joked that his forehead looked stretched tighter than a snare drum.",
-        "Trey went dead silent without blinking. Pressing your face flat into the mahogany bench, he grabbed a heavy forged titanium 3-iron golf club from his VIP bag and swung it cleanly into the base of your skull before stuffing you into a maintenance cart. Permanently eliminated from Swipah!"
+        "Sweat cools across your bare chest as you slip off Trey's king bed in search of a robe, still buzzing from the way he just pounded your hole into the velvet headboard. Pushing open his walk-in closet, you catch the glint of a wall safe left half-open behind his row of tailored blazers.",
+        "Inside sit six passports bearing Trey's spray-tanned face under different names, alongside a black leather ledger listing 'neutralized' Palm Beach journalists and offshore wire transfers. A floorboard creaks behind you, and you turn to find Trey holding a heavy titanium driver with zero smile left on his veneers.",
+        "One crisp country-club backswing connects cleanly with your temple before you can reach the hallway. You drop dead onto the Italian marble, quietly eliminated from both Swipah and the guest list."
       ],
-      "title": "Three-Ironed by Trey Kensington..."
+      "title": "Titanium Backswing by Trey Kensington"
     }
   }
 };

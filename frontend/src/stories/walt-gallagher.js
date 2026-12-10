@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Expecting a cozy Burlington lakeside evening, you instead watched Walt Gallagher spend seventy-five minutes squinting underneath the restaurant table to inspect the dovetail joinery and complaining about cheap polyurethane lacquer.",
-        "Back at his cedar cabin, he built a roaring woodstove fire and pulled you onto the wool rug, kissing your neck while his sawdust-warm hands slipped under your sweater and got your pussy wet. Unfortunately, right as you slid his jeans down, he noticed a hairline humidity crack in his heirloom walnut credenza and spent twenty minutes hunting down wood clamps.",
-        "By the time he wiped his hands, the fire had died down and you left completely unsatisfied."
+        "Flannel and sawdust are deeply sexy right up until a man halts foreplay to critique his own bedframe. Dinner by Lake Champlain is cozy and sweet, and back at Walt's cabin his warm dad-bod and rough hands have your jeans off and your panties wet within five minutes.",
+        "Then your shoulder bumps the walnut headboard, producing a tiny creak. Walt freezes completely above you, frowns at the corner post, and insists on pausing to inspect the mortise-and-tenon joint—launching into an earnest, twenty-minute breakdown of six ways to hone a Japanese paring chisel so he can shim it tight.",
+        "By the time he walks back from his woodshop holding a brass mallet and a leather strop, your arousal has completely vanished. You quietly button your blouse and drive back to Burlington while he's still testing the wood grain."
       ],
-      "title": "Clamped & Left Cold by Walt Gallagher!"
+      "title": "Chisel Lecture Mid-Foreplay: Walt Gallagher"
     },
     "good": {
       "paragraphs": [
-        "After maple-glazed salmon and Vermont cider, Walt led you upstairs to his timber-frame bedroom where Lake Champlain glittered under moonlight. His sandy-gray beard tickled your inner thighs as he licked your clit with patient, craftsman-like focus until you cried out.",
-        "Climbing over you, he eased his thick cock into your soaked pussy and fucked you with slow, solid strokes that made the hand-built cherry bedframe creak softly.",
-        "Minor hiccup: a tiny wood splinter on his thumb pricked your hip right as he finished inside you. Still, a cozy, deeply satisfying B+ night."
+        "10:12 AM text to your best friend: \"Okay I owe you twenty bucks—do NOT sleep on quiet Vermont carpenters. Dinner started super awkward when he spent ten minutes rubbing his thumb under our bistro table judging the joinery and complaining about particleboard.\"",
+        "\"Then we got back to his Lake Champlain cabin by the fireplace and I swear this man flipped a switch. His big, calloused hands undressed me like he was sanding rare walnut, his sandy-gray beard felt unreal between my thighs while he ate my pussy slow for half an hour, and when his thick cock finally sank inside me I completely forgot my own zip code.\"",
+        "\"He just handed me strong pour-over coffee and maple-glazed leftover salmon in bed. Send help, I might never leave Burlington.\""
       ],
-      "title": "Timber-Frame Heat with Walt Gallagher!"
+      "title": "Calloused Hands & Pour-Over: Walt Gallagher"
     },
     "great": {
       "paragraphs": [
-        "Walt met you at his Burlington cabin with crackling cedar logs, hot spiced cider, and a custom cherry bed dressed in crisp flannel sheets. Undressing you slowly beside the woodstove, his rough carpenter palms traced every curve before his mouth buried between your thighs and brought you to a shuddering climax.",
-        "Lifting your legs over his shoulders, he pushed his hard cock deep inside your wet pussy and moved with steady, deep rhythm until a second orgasm tore through you right as he came warm and deep inside.",
-        "You woke up wrapped in his quiet arms watching mist rise off Lake Champlain."
+        "FIVE-STAR CABIN REVIEW: WALT GALLAGHER, BURLINGTON VT — Arrived Friday evening for maple-glazed salmon and one glass of pinot; did not put a single stitch of clothing back on until Sunday afternoon. The woodstove stayed roaring the entire snowstorm, and Walt's unhurried, deeply attentive hands kept me trembling from the first kiss.",
+        "Lost track of how many times he laid me back on the sheepskin rug, parted my knees, and worked my swollen clit with his warm tongue before sliding his thick cock deep inside my soaked pussy with heavy, deliberate strokes that pulled breathless orgasms straight out of my chest.",
+        "Strong pour-over coffee delivered to the quilts every morning, zero rush, and a sandy-gray beard that deserves its own Vermont state landmark. Five stars—already packing an overnight bag for next weekend."
       ],
-      "title": "Champlain Cabin Bliss with Walt Gallagher!"
+      "title": "Five-Star Lake Champlain Weekend: Walt Gallagher"
     },
     "murdered": {
       "paragraphs": [
-        "After drinks along Church Street, Walt invited you out to his quiet lakeside woodworking shop to show you a walnut dining table in progress. Lifting you onto the thick maple workbench, he kissed between your thighs until your breath hitched and you begged for him inside you.",
-        "Sliding his hard cock deep into your wet pussy, he braced his hands beside your hips. Right as you neared climax, you playfully teased that custom cabinetmakers are just slow hobbyists charging triple for IKEA shapes.",
-        "Walt's gentle smile vanished into stone. Pinning your shoulder down against the benchtop with his chest, he reached sideways into his leather apron, pulled a razor-honed Japanese mortise chisel, and drove it cleanly beneath your ribs before feeding the shavings furnace all night. Permanently eliminated from Swipah!"
+        "Crackling birch logs paint warm amber shadows across Walt's Lake Champlain cabin after a gloriously slow, sweaty round on his sheepskin rug that leaves your thighs shaking and your skin glowing. Wrapping yourself in his oversized flannel, you pad barefoot into his adjoining woodshop looking for a glass of water.",
+        "Brushing past a draped canvas tarp beside his walnut bench, you freeze—beneath it sits a freshly hand-dovetailed pine coffin, your exact height and shoulder width chalked neatly along the lid beside a gleaming row of freshly honed chisels.",
+        "The shop light clicks off behind you as Walt steps silently into the doorway gripping a heavy turned-oak mallet, murmuring softly that he always builds things meant to last decades. One clean swing leaves you dead on the sawdust—quietly eliminated from Swipah."
       ],
-      "title": "Chiseled Clean by Walt Gallagher..."
+      "title": "Custom Dovetailed Finish by Walt Gallagher"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You drove up to Burlington hoping for a warm lumberjack night, only for Walt Gallagher to lecture you for an hour on quartersawn white oak movement during Vermont winters. Every touch on his flannel sleeve turned into a joinery diagram.",
-        "Back at his cabin, he kissed your jaw softly and pushed his hand down your pants, getting your cock hard while you unbuckled his belt. Just as you dropped to your knees, his outdoor wood boiler alarm pinged for low water pressure.",
-        "Walt pulled up his jeans and walked out to the shed with a flashlight—leaving you hard and stranded on the hearth rug."
+        "Voice note, 11:05 PM: \"Babe, I am literally sitting in my car outside the restaurant—we didn't even make it to his cabin. Dinner started out super cute, warm bear energy, flirting over local IPAs, until Walt slid his hand under our dining table to feel the underside.\"",
+        "\"The second his thumb hit raw particleboard, this quiet fifty-two-year-old man completely lost his mind. He stood up, loudly asked our teenage server if the owner slept well at night committing 'structural dishonesty,' and actually tipped the table sideways to point out the glue staples to the whole patio.\"",
+        "\"I dropped forty bucks on the check, mouthed an apology to the hostess, and sprinted to my Subaru before he could start lecturing them on walnut veneers.\""
       ],
-      "title": "Boiler-Interrupted by Walt Gallagher!"
+      "title": "Particleboard Meltdown in Burlington: Walt Gallagher"
     },
     "good": {
       "paragraphs": [
-        "After craft beer in Burlington, Walt brought you back to his quiet timber cabin and kissed you slow beside the woodstove. Kneeling on the wool rug, he took your cock deep into his warm bearded mouth until you gasped.",
-        "Guiding you onto the hand-built bed, he slicked up his cock, pushed smoothly into your tight hole, and fucked you in steady, deep strokes while his calloused hands held your hips.",
-        "Minor hiccup: his cat leaped straight onto his bare back right as he came inside you. Still, a warm, memorable B+ night."
+        "Pine smoke and cedar shavings greet you as you step into Walt's lakeside shop, where an eager kiss immediately goes sideways—your boot clips a stacked pile of milled walnut planks, sending both of you tumbling in a laughing heap onto the shop floor dusted in fine sawdust.",
+        "Helping you brush your shirt off turns dangerously handsy fast. Walt chuckles low against your throat, pops your jeans open, and drops straight to his knees on the shavings to swallow your stiff cock with slow, bearded devotion until your hips jerk forward.",
+        "Before you can finish in his mouth, he lifts you onto his sturdy oak workbench, slicks his thick dick with lube from his apron pocket, and fucks your hole deep and steady while stroking your shaft until you shoot across his chest and he groans buried inside you."
       ],
-      "title": "Woodstove Warmth with Walt Gallagher!"
+      "title": "Workbench Tumble with Walt Gallagher"
     },
     "great": {
       "paragraphs": [
-        "Walt poured Vermont bourbon by a roaring fire, stripped off your flannel slowly, and spent twenty unhurried minutes worshipping your body with warm hands and his sandy-gray beard before rimming your hole until you begged for more.",
-        "Easing his thick cock deep inside you, he rolled your hips back and fucked you in slow, devastatingly deep strokes while stroking your cock in sync until you shot across your stomach right as he groaned and flooded you.",
-        "You fell asleep tangled together smelling of cedar smoke and warm skin."
+        "Do not let the quiet Burlington flannel fool you—Walt Gallagher wastes zero time the second his cabin door latches shut. Your boots barely clear the welcome mat before his broad chest pins you against the timber wall, his rough palm grips your hardening cock through your jeans, and his mouth devours yours with surprising, hungry heat.",
+        "Stripping you bare beside the roaring hearth, he drops to eat your ass with slow, filthy enthusiasm until your fingers claw the edge of his walnut dining table. Then he eases his thick shaft all the way inside your hole, fucking you with heavy, unhurried power that keeps you moaning through three breathless, sweat-drenched rounds.",
+        "When you finally collapse tangled in his warm bear hug on the quilts, sore and thoroughly ruined, he's already grinning and asking how you take your pour-over in the morning."
       ],
-      "title": "Vermont Cedar Perfection with Walt Gallagher!"
+      "title": "Timber-Wall Takeover by Walt Gallagher"
     },
     "murdered": {
       "paragraphs": [
-        "After last call in Burlington, Walt brought you into his secluded cedar woodshop and bent you over a smooth maple planing bench. Working your hole open with warm fingers, he slid his hard cock deep inside you.",
-        "His steady thrusts echoed through the quiet shop. Right as you approached climax, you chuckled and joked that cabinetmakers just sand boards all day because they couldn't frame a real house.",
-        "Walt went dead silent. Leaning his full weight across your back, he grabbed a heavy cast-iron Bessey bar clamp and a razor-sharp Japanese pull saw from the pegboard, ending your breath before sealing you under fresh concrete in his lumber shed. Permanently eliminated from Swipah!"
+        "Sawdust clings to Walt's broad shoulders as you ride his thick cock on the sheepskin rug by his Lake Champlain fireplace, his big calloused hands gripping your hips until you spill hot across his chest and collapse breathless into his beard.",
+        "Glowing in the afterglow, you gratefully sip the steaming mug of spiced maple cider he hands you—only realizing something is terribly wrong when your fingers go numb around the ceramic and your eyelids grow unbearably heavy.",
+        "Walt strokes your cheek with calm, grandfatherly warmth as your lungs slow to a halt, explaining quietly that he prefers his cabin companions permanent and never prone to leaving. By the time the fire dies to embers you're deceased on the hearth—permanently archived and eliminated from Swipah."
       ],
-      "title": "Planed & Silenced by Walt Gallagher..."
+      "title": "Spiced Cider Farewell by Walt Gallagher"
     }
   }
 };

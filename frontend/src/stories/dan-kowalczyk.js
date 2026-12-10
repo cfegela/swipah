@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for dan-kowalczyk
+// Bespoke Swipah date recaps for dan-kowalczyk
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a fun Milwaukee tavern night, you instead watched Dan Kowalczyk spend forty-five minutes inspecting the men's room flushometer and bragging about copper sweat joints. Whenever you bumped knees under the wooden bar, he leaned away to critique the bartender's draft pressure.",
-        "Back at his neat brick bungalow, he finally pulled you into a warm kiss in the kitchen, letting your hands roam over his solid dad-bod chest while you unbuckled his belt and got wet against his thigh. Unfortunately, the exact second you pulled his stiff cock out, his emergency dispatch phone rang about a burst water heater two streets over.",
-        "Dan tucked himself back in, apologized sheepishly, and drove off in his white service van—leaving you completely dry and frustrated on his kitchen stool with zero orgasms."
+        "Dan Kowalczyk has your dress hiked up to your waist on his flannel-draped sofa, his warm, calloused hands kneading your ass as his mouth trails down your throat, when the front door flies open without a knock. Standing in the foyer is his seventy-year-old neighbor Sal, holding a dripping casserole dish and yelling about a noisy radiator.",
+        "Instead of shooing him out, Dan hops up with a tented pair of Wranglers, offers Sal a cold Miller High Life, and invites him to pull up a kitchen stool. Within five minutes they are knee-deep in an animated debate about a 1994 Brewers rain delay while you sit there trying to discreetly yank your panties back up.",
+        "Sal stays for two hours, eats half the fried cheese curds Dan brought home, and asks if you're his \"new nice gal.\" By the time the door finally shuts, Dan is half-asleep in his recliner and you call a rideshare home completely untouched."
       ],
-      "title": "Pipe-Delayed & Left Dry by Dan Kowalczyk!"
+      "title": "Cockblocked by Neighbor Sal at Dan Kowalczyk's"
     },
     "good": {
       "paragraphs": [
-        "After sharing crispy fried cheese curds and cold Milwaukee pints at his neighborhood tavern, Dan took you back to his cozy bungalow and wasted zero time sweeping you straight into bed. He peeled off his flannel shirt, kissed down your neck and breasts, and went straight between your legs.",
-        "His warm tongue and steady fingers worked your clit until you gasped and soaked the sheets, then he lined up his thick cock and pushed deep inside you. Holding onto his sturdy, comfortable dad-bod shoulders, you wrapped your legs around his waist while he fucked you with earnest, rhythmic stamina.",
-        "Small hitch: halfway through him finishing deep inside you, his plumber's belt pager fell off the nightstand with a loud clatter. Still, a sweet, surprisingly hot B+ night."
+        "\"Don't laugh, your kitchen P-trap is crooked and it's driving me nuts,\" Dan mutters, kneeling under your sink ten minutes into your first glass of wine. You roll your eyes—until his broad shoulders flex under his Henley and he climbs back out grinning, wiping his hands on a dish towel before lifting you straight onto the counter.",
+        "Turns out those steady, oversized hands know exactly where to press. He parts your thighs, drops between them, and eats your pussy with unhurried, rhythmic patience—tonguing your clit while two thick fingers curl deep inside until your heels drum against the cabinets and you come gasping into his beard.",
+        "Still trembling, you drag him to the bedroom and ride his thick cock slowly until he groans into your breasts and finishes deep inside you. He even tightens the cabinet hinge on his way to fetch you water."
       ],
-      "title": "Cream City Quickie with Dan Kowalczyk!"
+      "title": "Under-Sink Foreplay with Dan Kowalczyk"
     },
     "great": {
       "paragraphs": [
-        "Dan drove you up to a quiet Wisconsin lakefront dock for sunny afternoon beers before carrying you inside the cedar cottage as evening cooled off. Stripping off his damp swim trunks with a broad grin, he spread your thighs on the cool cotton bed and ate your pussy out until your back arched off the mattress.",
-        "When you climbed on top, you sank straight down onto his rock-hard shaft and rode him at your own breathless pace while his warm hands gripped your hips and squeezed your breasts. Rolling you onto your stomach afterward, he fucked you from behind with deep, steady strokes that hit every right spot.",
-        "You came hard around his cock just seconds before he buried himself deep and unloaded inside you, leaving both of you tangled, sweaty, and grinning as lake waves lapped outside."
+        "Crisp Milwaukee lake air and the smell of sizzling Friday cheese curds start the night at a sleepy corner tavern, where Dan's low laugh and warm thigh pressed against yours under the wooden booth make you forget you even ordered dinner. One beer turns into sneaking back to his brick bungalow before the plates are cleared.",
+        "You barely make it past the mudroom before he pins you against the wall, hikes your skirt, and drives his thick cock into your soaking pussy with deep, steady strokes that leave you breathless. From there, Friday night melts straight into Sunday afternoon—hours of tangled flannel sheets, lazy morning blowjobs, and Dan flipping you onto your stomach to pound you slow and hard until your legs give out.",
+        "Thirty-eight hours later you realize your phone has been dead since Saturday morning, you're wearing his Brewers sweatshirt with no underwear, and he's pouring fresh coffee from his thermos while kissing the bite marks on your shoulder."
       ],
-      "title": "Wisconsin Dock & Sheets Bliss with Dan Kowalczyk!"
+      "title": "Thirty-Eight Hours in Flannel with Dan Kowalczyk"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a cozy Milwaukee corner bar, Dan invited you down into his spotless basement workshop to see a copper still he was soldering together. Laying you back across a padded canvas bench, he kissed between your thighs until your legs shook and you begged for him inside you.",
-        "He slid his thick cock deep into your soaked pussy and gripped your waist with warm, steady hands. Right as you neared climax, you jokingly teased that plumbers just charge two hundred bucks an hour to tighten one loose nut.",
-        "Dan stopped moving immediately, his friendly hazel eyes going cold and flat. Reaching smoothly behind the workbench, he swung a heavy 24-inch cast-iron Ridgid pipe wrench straight across your temple before sealing you inside a freshly mortared crawlspace sump pit. Permanently eliminated from Swipah!"
+        "Never go looking for an extra towel in a master plumber's basement after mind-blowing sex—that's the lesson you learn roughly ninety seconds too late. Dan had just left you glowing and spent in his upstairs bed, his heavy cock having wrecked you through two sweaty rounds, when you pad downstairs naked in search of a washcloth.",
+        "The cellar door stands half-ajar, revealing a freshly soldered copper cage built around a floor drain and a neat wooden rack of women's watches labeled with dates going back six years. Before you can spin around, the basement lights click off and Dan's heavy work boots thud quietly onto the top step.",
+        "He sighs like you just broke a brand-new water heater, shuts the steel hatch from the outside, and cranks a brass valve that fills the sealed cellar with scalding steam. You're dead on the concrete floor before the morning coffee brews, permanently eliminated from Swipah."
       ],
-      "title": "Wrenched & Sealed by Dan Kowalczyk..."
+      "title": "The Cellar Valve: Dan Kowalczyk"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You showed up in Milwaukee ready for a laid-back tavern night, only for Dan Kowalczyk to talk exclusively about cast-iron sewer stacks and municipal water pressure for ninety straight minutes. Every flirty touch on his arm led to another basement flood story.",
-        "At his bungalow afterward, he finally pulled you close by the front coat rack, kissing you warmly while your hands rubbed his sturdy dad-bod chest and reached for his fly. Just as your cock got hard against his jeans, a frantic homeowner called about a spewing cellar valve.",
-        "Dan grabbed his yellow tool bag, muttered a quick sorry, and bolted out to his white van, leaving you aching with blue balls and zero orgasms."
+        "Lake Michigan wind whips across the dark timber dock as Dan grins, unzips his jacket, and pulls you flush against his broad, warm chest for a heavy, beer-sweet kiss. His hand slides straight down the back of your jeans, squeezing your ass hard enough to make your cock twitch against his thigh.",
+        "Just as you drop to your knees on the damp planks to unzip him, a rogue wave slams the pilings and sends his giant steel thermos tumbling off the bench—straight into the back of your knee. You pitch forward, headbutt his belt buckle, and knock both of you sideways right off the edge into waist-deep, forty-degree lake water.",
+        "Gasping and shriveled from the glacial plunge, you spend the next forty minutes shivering in the cab of his pickup wrapped in oily drop cloths while Dan blasts the defroster and apologizes in between coughing fits. Neither of you is getting hard again tonight."
       ],
-      "title": "Valve-Interrupted by Dan Kowalczyk!"
+      "title": "Glacial Plunge off the Dock with Dan Kowalczyk"
     },
     "good": {
       "paragraphs": [
-        "After two cold drafts and a basket of cheese curds in Milwaukee, Dan pulled you into his quiet bungalow bedroom and kissed you deep before his flannel even hit the floor. Dropping easily to his knees in his khakis, he took your hard cock into his warm, enthusiastic mouth.",
-        "Once you were slick and trembling, he bent forward over the edge of the bed and let you push straight into his tight ass from behind. His sturdy dad-bod frame pushed back eagerly into every thrust until you gripped his hips tight and came hard inside him.",
-        "Tiny flaw: right as you finished, his elbow bumped a stack of plumbing code books off the dresser. Still, a super genuine, satisfying B+ hookup."
+        "Getting sprayed in the face by a busted bathroom valve shouldn't be foreplay, yet somehow Dan Kowalczyk turns it into the filthiest night of your month. He had offered to check a whistling pipe behind your toilet, accidentally sheared off the crusty old shutoff, and drenched both of you head to toe before slapping a brass cap over the gusher.",
+        "Laughing and dripping wet, you peel off your soaked shirts together and stumble straight into your shower, where the hot steam turns playful grappling into desperate, slick grinding. Dan spins you against the tile, eats your ass with hungry, bearded enthusiasm, then spits on his thick cock and slides deep inside you with slow, groaning thrusts.",
+        "With water cascading over both your shoulders, he wraps one big arm around your chest and jerks your throbbing dick in time with his hips until you shoot all over the glass door and he empties himself inside you with a low shudder."
       ],
-      "title": "Bungalow Breakdown with Dan Kowalczyk!"
+      "title": "Soaked in the Shower with Dan Kowalczyk"
     },
     "great": {
       "paragraphs": [
-        "Dan booked a quiet Wisconsin lakefront cabin for the weekend, kicking things off with sunny beers on the dock before pulling you straight into the bedroom in wet swim trunks. He peeled everything off with a warm laugh, pinned you gently to the mattress, and sucked your cock slowly until your toes curled.",
-        "Climbing astride your lap, he sank down smoothly onto your shaft and rode you with steady, deep grinds while kissing your chest and neck. Flipping him onto his back, you fucked him long and deep until both of you climaxed within seconds of each other.",
-        "You spent the rest of the night tangled up under a heavy quilt, sharing cold beers and easy laughs."
+        "5/5 STARS — WOULD GET WRECKED IN THIS MAN'S MUDROOM AGAIN. Walked into Dan Kowalczyk's Milwaukee brick house expecting a chill beer and a quiet chat; instead, my jeans were around my ankles before the deadbolt finished clicking. The man has zero chill once he gets his hands on your waist.",
+        "Round one happened bent over his oak workbench while his broad belly pressed against my back and his thick, heavy cock pounded my hole so deep I forgot my own zip code. Round two moved to his bed, where I rode his dick until my thighs burned, then dropped down to swallow every drop while he gripped the back of my head and groaned like a busted furnace.",
+        "Pros: Dad-bod perfection, warm hands, three breathless orgasms, and fresh fried cheese curds reheated in the air fryer at 2 AM. Cons: Literally cannot sit comfortably at my desk today. Book this man immediately."
       ],
-      "title": "Lakefront Cottage Bliss with Dan Kowalczyk!"
+      "title": "Five-Star Pipe Laying by Dan Kowalczyk"
     },
     "murdered": {
       "paragraphs": [
-        "After late beers at a Milwaukee tavern, Dan led you down to his basement utility room to show off a brand-new tankless boiler setup. Pushing you gently back against a copper-lined wall, he unbuckled your jeans and wrapped his warm lips around your cock until you groaned.",
-        "Just as he brought you hovering right at the edge of a huge climax, you made a careless crack that plumbers basically just hit pipes with wrenches until stuff stops leaking.",
-        "Dan stopped sucking immediately, stood up calmly, and snapped a heavy steel pipe-threading clamp around your wrists before twisting the main copper gas-line union wide open and bolting the basement bulkhead door shut from outside. Permanently eliminated from Swipah!"
+        "8:45 PM: Two pitchers of amber ale and a basket of squeaky curds at Dan's favorite neighborhood tavern, where his steady knee bumping yours under the table makes your cock ache through your denim. He tells you nobody appreciates good old-fashioned craftsmanship anymore, and his quiet smile feels downright cozy.",
+        "11:20 PM: Naked on his upstairs mattress, Dan is an absolute dream—sucking your dick with wet, unhurried skill before pulling you onto his lap and sliding his thick shaft deep into your ass until you're both sweating and moaning into each other's mouths. You come hard across his hairy chest, completely blissed out.",
+        "1:05 AM: You reach for the thermos of black coffee he brought to the nightstand, take two grateful gulps, and realize too late the bitter almond tang underneath the roast. As your throat locks up and your vision tunnels black, Dan gently pats your cheek, mutters that the crawlspace needs a new foundation patch, and waits for you to go cold and dead—eliminated from Swipah."
       ],
-      "title": "Pipe-Clamped by Dan Kowalczyk..."
+      "title": "Last Cup from the Thermos: Dan Kowalczyk"
     }
   }
 };

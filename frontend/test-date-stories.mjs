@@ -23,6 +23,28 @@ async function runTests() {
 
   let totalStories = 0;
   const anatomyWarnings = [];
+  const bannedCliches = [
+    /Minor hiccup:/i,
+    /Minor snag:/i,
+    /Tiny flaw:/i,
+    /Small flaw:/i,
+    /\bB\+\b/,
+    /\bB-plus\b/i,
+    /zero orgasms/i,
+    /blue balls/i,
+    /Permanently eliminated from Swipah!/i,
+  ];
+  const bannedOpenings = [
+    /^Hoping for\b/i,
+    /^After late\b/i,
+    /^After closing\b/i,
+    /^After last\b/i,
+    /^You dressed\b/i,
+    /^You met\b/i,
+    /^You showed\b/i,
+  ];
+  const opening3Counts = new Map();
+  const seenTitles = new Map();
 
   for (const file of files) {
     const slug = file.replace(/\.js$/, '');
@@ -52,6 +74,28 @@ async function runTests() {
           );
         }
 
+        // Anti-repetition & cliché checks
+        const joined = entry.paragraphs.join(' ');
+        for (const rx of bannedCliches) {
+          assert(!rx.test(joined), `${slug}.${orientation}.${outcome}: matched banned cliché ${rx}`);
+        }
+        for (const rx of bannedOpenings) {
+          assert(!rx.test(entry.paragraphs[0]), `${slug}.${orientation}.${outcome}: matched banned opening ${rx}`);
+        }
+
+        const titleKey = entry.title.toLowerCase().trim();
+        assert(!seenTitles.has(titleKey), `${slug}.${orientation}.${outcome}: duplicate title "${entry.title}" (also in ${seenTitles.get(titleKey)})`);
+        seenTitles.set(titleKey, `${slug}.${orientation}.${outcome}`);
+
+        const opening3 = entry.paragraphs[0]
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, '')
+          .trim()
+          .split(/\s+/)
+          .slice(0, 3)
+          .join(' ');
+        opening3Counts.set(opening3, (opening3Counts.get(opening3) || 0) + 1);
+
         totalStories++;
       }
     }
@@ -71,10 +115,13 @@ async function runTests() {
   }
 
   assert(totalStories === 656, `Expected 656 total recaps, validated ${totalStories}`);
+  for (const [opening, count] of opening3Counts.entries()) {
+    assert(count <= 4, `Opening "${opening}" repeated ${count} times (max allowed: 4)`);
+  }
   if (anatomyWarnings.length > 0) {
     console.warn('⚠️ Anatomy audit warnings:\n  - ' + anatomyWarnings.join('\n  - '));
   }
-  console.log(`✓ Verified ${files.length} persona modules × 8 recaps = ${totalStories} complete stories with zero structural defects!`);
+  console.log(`✓ Verified ${files.length} persona modules × 8 recaps = ${totalStories} complete stories with zero structural defects and zero cliché/repetition violations!`);
 
   // Verify dynamic glob loading & straight/gay routing through Vite's module loader
   const vite = await createServer({

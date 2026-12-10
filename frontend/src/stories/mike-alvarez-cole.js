@@ -2,70 +2,70 @@
 export default {
   "straight": {
     "bad": {
+      "title": "Ketchup Confession Killed the Vibe with Mike Alvarez-Cole",
       "paragraphs": [
-        "Hoping for a warm East Nashville honky-tonk night, you instead watched Mike Alvarez-Cole spend seventy minutes inspecting the bar's brisket bark texture and grilling the bartender about his smoker wood moisture.",
-        "Back at his brick craftsman home, he poured small-batch rye, pulled you onto his lap on the leather sofa, and slid his big warm hands up your dress until your panties soaked through. Just as you unbuckled his belt, his smokehouse pitmaster called about a firebox damper jam threatening twelve hundred pounds of pork shoulder.",
-        "Mike groaned, kissed your cheek apologetically, and bolted for the taproom—leaving you wet and completely stranded."
-      ],
-      "title": "Firebox-Jammed & Left Wet by Mike Alvarez-Cole!"
+        "You were ten seconds away from getting rails-deep wrecked by a silver-bearded Tennessee bear, and then you made the fatal mistake of mentioning Heinz. Mike Alvarez-Cole had you pinned gently against his East Nashville kitchen island, his big warm hands cupping your ass and his thick cock already pressing hard against your belly.",
+        "Caught in the glow of small-batch rye, you jokingly confessed you once put ketchup on leftover brisket. Mike froze like you'd just cursed his grandmother, pulled his shirt back on, and launched into a forty-minute, completely unsexy TED Talk on dry rubs, bark chemistry, and the moral decay of tomato-based condiments.",
+        "By the time he finished lecturing, your pussy was drier than overcooked pork loin and he was already checking his smoker thermometer on the porch. You grabbed your purse and slipped out into the humid night."
+      ]
     },
     "good": {
+      "title": "Slow-Smoked Stamina with Mike Alvarez-Cole",
       "paragraphs": [
-        "After hickory brisket and Tennessee rye in East Nashville, Mike carried you into his bedroom and eased you onto the quilt with big, warm hands. Dropping between your thighs, his silver-streaked beard tickled your skin as he licked your clit until you gasped.",
-        "Sliding his thick cock deep into your soaked pussy, his husky chest hovered warm above you as he fucked you in heavy, unhurried strokes.",
-        "Minor hiccup: his heavy smoker timer app chimed from his jeans pocket on the chair right as he finished inside you. Still, a smoky, satisfying B+ night."
-      ],
-      "title": "Hickory & Rye Heat with Mike Alvarez-Cole!"
+        "Hickory smoke still clings to Mike's collar as he lifts you effortlessly onto his lap in the back booth of his empty taproom, his gravelly laugh vibrating against your neck while his big hands slide under your skirt. You'd braced for a guy obsessed with 5 AM pit temperatures to be a rushed bore in bed, yet his patience turns out to be lethal.",
+        "Back at his house, he treats your body like a prize cut—taking forty agonizingly slow minutes with his rough beard and skilled tongue between your thighs until you're drenched and begging. When he finally slides his thick cock inside your pussy, every deep, unhurried thrust hits like a freight train.",
+        "He holds you wrapped in his husky arms afterward pouring chilled rye on the nightstand, proving that a man who knows how to tend a fire all night knows exactly how to keep you burning."
+      ]
     },
     "great": {
+      "title": "Rye, Brisket & Sore Thighs with Mike Alvarez-Cole",
       "paragraphs": [
-        "Mike poured aged Tennessee rye on his East Nashville porch while acoustic guitar drifted down the block, then carried you straight to bed and spent twenty slow minutes worshipping every curve of your body until you came hard on his tongue.",
-        "Pulling your hips to the edge of the mattress, he sank his thick cock to the hilt and fucked you deep and steady, his thumb circling your clit until a second shattering climax rolled through you right as he finished deep inside.",
-        "You woke up wrapped in his big warm arms smelling faintly of hickory smoke and coffee."
-      ],
-      "title": "East Nashville Bear Heaven with Mike Alvarez-Cole!"
+        "\"Morning, darlin'—you still got feeling in those legs?\" Mike's gravelly chuckle wakes you at eleven, sunlight spilling across his rumpled quilt while you stretch out gloriously sore and piece together the glorious blur of last night.",
+        "It started with pedal-steel records and neat bourbon on his back porch before he hoisted you onto the railing and ate your pussy right under the Nashville stars. Inside, he commanded every inch of his king mattress—pounding you deep from behind with his heavy, warm frame while his coarse silver beard scraped your shoulders and drove you through three shaking, breathless climaxes.",
+        "He pads back in wearing nothing but flannel pajama pants, balancing two mugs of black coffee and warm buttered biscuits—and pulls you straight back under him for a lazy fourth round before noon."
+      ]
     },
     "murdered": {
+      "title": "Low & Slow Midnight Trap with Mike Alvarez-Cole",
       "paragraphs": [
-        "After closing down his East Nashville taproom, Mike locked the heavy front deadbolt and lifted you onto a thick maple butcher-block prep table in the quiet back kitchen, kissing between your thighs until you begged for him inside you.",
-        "Pushing his thick cock deep into your soaked pussy, his big hands gripped your waist tight. Right before climax, you laughed and teased that smokehouse owners are just overpriced backyard grill dads with a liquor license.",
-        "Mike's gravelly laugh died instantly. Pinning your throat against the butcher block with one massive forearm, he reached sideways into his magnetic knife strip, pulled a razor-honed twelve-inch forged brisket slicer, and drew it cleanly across your carotid before firing up the commercial smokehouse until morning. Permanently eliminated from Swipah!"
-      ],
-      "title": "Smokehouse-Silenced by Mike Alvarez-Cole..."
+        "8:00 PM: Mike pours you a private-barrel rye at his closed East Nashville taproom, his warm brown eyes locking onto yours as he leans over the oak bar and kisses you slow and smoky until your knees go weak.",
+        "10:45 PM: Upstairs in his loft, he peels your dress off and fucks you with commanding, dizzying intensity, his massive hands pinning your wrists above your head while you cum hard around his thick cock—never noticing the heavy brass padlock he subtly slipped into his pocket.",
+        "1:30 AM: You wake groggy from the spiked nightcap to find yourself bound on a cedar bench inside his roaring hickory smokehouse, the iron door clanging shut with a final metallic thud. By 5 AM when the morning shift arrives, you're thoroughly smoked, officially dead, and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Pedal-Steel Bar Brawl with Mike Alvarez-Cole",
       "paragraphs": [
-        "You met Mike Alvarez-Cole in Nashville expecting a big warm silver-bear night, only for him to spend an hour arguing about hickory versus post-oak smoke rings over bourbon.",
-        "Back at his house, he pulled you against his husky chest, kissed you deeply, and rubbed your hard cock through your jeans while you unbuttoned his shirt. Just as you dropped to your knees, his taproom alarm pinged for a walk-in cooler compressor fault.",
-        "Mike sighed, grabbed his keys, and ran out—leaving you hard and stranded."
-      ],
-      "title": "Cooler-Alarmed & Left Hard by Mike Alvarez-Cole!"
+        "\"You tell that drummer he's rushing the chorus one more time and we're taking this to the gravel!\" Mike bellows across the crowded East Nashville honky-tonk, abandoning your half-finished bourbon and the filthy thigh-rubbing you had going under the booth.",
+        "Within two minutes, your silver-bearded date has climbed halfway onto the bandstand arguing with a bewildered pedal-steel player about tempo changes from a 1998 gig. The bouncer steps in, drinks spill across your boots, and Mike gets loudly trespassed while insisting he knows the owner's cousin.",
+        "Standing in the neon-lit parking lot while he vents to a stray dog about classic country integrity, you realize your dick has fully retreated into hibernation and call a cab solo."
+      ]
     },
     "good": {
+      "title": "Back-Porch Bear Hugs & Filthy Knees with Mike Alvarez-Cole",
       "paragraphs": [
-        "After smoked ribs and rye in East Nashville, Mike led you into his bedroom and kicked off his boots. Kneeling beside the bed, the husky 55-year-old took your cock deep into his warm bearded mouth until you groaned.",
-        "Rolling you onto the mattress, he slicked up his thick cock, pushed smoothly inside your tight hole, and fucked you in warm, heavy strokes.",
-        "Minor hiccup: his hound dog barked once at the backyard fence right before he finished inside you. Still, a cozy, dirty B+ night."
-      ],
-      "title": "Silver Bear Warmth with Mike Alvarez-Cole!"
+        "Cracked black pepper and warm hickory drift off Mike's flannel as the screen door slams shut behind you, the awkward first-drink small talk suddenly evaporating when he pulls you flush against his broad, husky chest. His bear hug turns possessive fast, one thick palm cupping your ass while his tongue claims your mouth.",
+        "Before you know it, he's dropping to his knees on the hardwood rug, popping your fly, and taking your hard cock deep down his throat with a low, rumbling groan that sends sparks straight down your spine. You flip him over the leather armchair, slick him up, and bury yourself deep inside his tight hole while his gravelly voice begs you to fuck him harder.",
+        "Afterward, you both sit naked on the porch swing passing a glass of bourbon, laughing about how stiff dinner felt compared to how loud you just made the neighbors' dogs bark."
+      ]
     },
     "great": {
+      "title": "Thirty-Eight Hours of Hickory & Sweat with Mike Alvarez-Cole",
       "paragraphs": [
-        "Mike poured neat rye by his back-porch firepit, peeled off your shirt slowly in the bedroom, and rimmed your hole breathless with his silver-streaked beard brushing your skin. Sliding his thick cock all the way inside you, his big husky frame blanketed your back.",
-        "He fucked you deep and steady while one big hand stroked your cock in crisp sync until you shot thick ropes across the sheets right as he groaned and flooded deep inside.",
-        "Both of you lay laughing softly under warm blankets afterward."
-      ],
-      "title": "Nashville Smokehouse Bliss with Mike Alvarez-Cole!"
+        "9:30 PM Friday: One glass of small-batch rye on Mike's porch turns into frantic kissing against the cedar siding, his silver beard scraping your jaw as you grind your hard cocks together through denim until neither of you can breathe.",
+        "2:15 AM Saturday: Clothes scattered down the hallway, Mike pins you face-down on his plush mattress, opens you up slowly with slick fingers and a wicked tongue, then pounds your hole with deep, heavy bear-sized strokes until you shoot ropes across his sheets. By sunrise, you're riding his thick dick on the living room rug while he groans your name.",
+        "11:30 AM Sunday: You haven't checked your phone since Friday night, your thighs are deliciously wrecked, and Mike is frying bacon naked at the stove while promising one more round before he even thinks about letting you find your car keys."
+      ]
     },
     "murdered": {
+      "title": "Wrong Cooler Door at Mike Alvarez-Cole's",
       "paragraphs": [
-        "After last call at his East Nashville taproom, Mike brought you into the quiet locked keg cooler room and bent you over a stacked row of stainless half-barrels, sucking you hard before pushing deep inside your hole.",
-        "His big husky hips hammered you against the cold steel kegs. Right as climax built, you chuckled and teased that taproom owners just pour beer because they failed real restaurant school.",
-        "Mike froze dead silent. Pressing your face flat into the frosty steel keg top, he grabbed a heavy brass keg-coupler mallet off the shelf and crushed the back of your skull before sealing the walk-in cooler door for the weekend. Permanently eliminated from Swipah!"
-      ],
-      "title": "Keg-Room Silenced by Mike Alvarez-Cole..."
+        "Still slick with sweat and catching your breath after Mike's thick cock just wrecked your hole on his taproom leather sofa, you wander naked down the back hall searching for a cold beer from the walk-in fridge.",
+        "Pulling the heavy chrome latch open, frost billows out over rows of hanging brisket—and three suspiciously human-shaped butcher-paper parcels labeled with last month's dates and neat silver Sharpie initials. A pair of men's watches sits frozen on the stainless prep shelf beside a bone saw.",
+        "The heavy insulated door swings wide behind you as Mike's husky silhouette blocks the hallway, his warm brown eyes gone completely flat. One brutal shove sends you tumbling into the subzero dark as the exterior deadbolt snaps shut—leaving you frozen deceased by morning and eliminated from Swipah."
+      ]
     }
   }
 };

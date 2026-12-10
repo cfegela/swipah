@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for monique-baptiste
+// Bespoke Swipah date recaps for monique-baptiste
 export default {
   "straight": {
     "bad": {
+      "title": "Brass Band Crashers at Monique Baptiste's",
       "paragraphs": [
-        "Hoping for a sultry New Orleans jazz evening, you instead spent ninety slow minutes at a Frenchmen Street table while Monique Baptiste spent half the night critiquing your breathing cadence and texting expectant moms from her labor ward. Every time you reached for her knee, she checked her shift schedule.",
-        "Back at her colorful shotgun house, she stepped into the hallway in her yellow floral dress and kissed you deeply, pressing her lush curvy 47-year-old chest against yours while your cock hardened eagerly against your slacks. Sadly, the instant your hands slid around her full hips, an on-call resident rang her phone.",
-        "Monique tucked a leftover praline into your shirt pocket, hugged you warmly from the porch, and rushed toward Touro Infirmary—leaving you with raging blue balls and zero orgasms."
-      ],
-      "title": "Induced & Left Dry by Monique Baptiste!"
+        "Monique Baptiste has your belt unbuckled and her lush hips straddling your lap on her velvet settee, kissing you breathless with tastes of cold Sazerac and warm spice, when the front porch erupts in deafening trombone blasts.",
+        "Turns out her cousin's entire seven-piece Frenchmen Street brass band decided to swing by after a gig for leftover gumbo—and Monique's front door is never locked. Before you can zip your fly, three trumpet players and a tuba are wedged into the living room cheering as Monique cheerfully ladles dark roux into bowls.",
+        "You spend the next ninety minutes awkwardly hiding your fading erection behind a throw pillow while a sousaphone player critiques your shoes, eventually sneaking out the back alley with zero action."
+      ]
     },
     "good": {
+      "title": "Rainy Frenchmen Slow Burn with Monique Baptiste",
       "paragraphs": [
-        "After smoky Sazeracs and live brass in New Orleans, Monique brought you back to her warm shotgun cottage and pulled you straight into bed before the ceiling fan even hit full speed. She peeled off her off-shoulder blouse, dropped to her knees, and wrapped her warm lips around your hard cock.",
-        "Once you were slick and aching, she rolled onto her back with a rich laugh, spreading her thick thighs wide so you could sink deep into her soaked pussy. Holding onto her lush, curvy hips and burying your face in her soft breasts, you fucked her steadily until she moaned breathless.",
-        "Minor hiccup: right as you came hard inside her, a passing streetcar rattled the front porch glass. Still, a soulful, wonderfully warm B+ night."
-      ],
-      "title": "Frenchmen Street Heat with Monique Baptiste!"
+        "\"Baby, put your phone down—good gumbo and good lovin' both take their sweet time,\" Monique murmurs, pulling you barefoot onto her hardwood floor as a warm New Orleans downpour hammers the shutters.",
+        "She slow-dances against your chest to crackly vinyl jazz, swaying her plush curves against your hardening cock until she peels her sundress off and eases you onto the quilt. There's zero rush as she kisses every inch of your torso, sucks you with deep, rhythmic warmth, and sinks down onto your shaft with a sultry sigh that melts your spine.",
+        "Rolling her gently onto her back, you fuck her slow and deep to the rhythm of the rain until she comes crying out against your shoulder, smiling like she's known you for years."
+      ]
     },
     "great": {
+      "title": "Breathing Coach Gone Filthy with Monique Baptiste",
       "paragraphs": [
-        "Monique cleared her whole Sunday in New Orleans, spoiling you with iced courtyard drinks surrounded by ferns before slipping out of her yellow sundress in broad afternoon daylight. Her gorgeous, lush curvy 47-year-old body was impossibly soft, warm, and uninhibited under your hands.",
-        "You settled between her thighs and licked her dripping pussy deeply while kneading her heavy breasts until she groaned loudly and came trembling against your tongue. Sliding your thick cock deep inside her, you fucked her in slow, heavy strokes that made every curve move flush against you.",
-        "Climbing astride you at dusk, she ground her hips smoothly until you unloaded deep inside her right as she shuddered through a loud climax. Later she stirred a dark roux in her kitchen wearing nothing but a silk robe."
-      ],
-      "title": "Crescent City Bliss with Monique Baptiste!"
+        "Warm bayou humidity and sweet chicory coffee scent Monique's dim bedroom as you stub your toe on her bedpost—triggering her playful nurse instinct to push you back onto the mattress and command you to breathe on her exact count.",
+        "What starts as teasing turns into the hottest power-play marathon of your life. Straddling your thighs naked, Monique dictates every inhale and groan while grinding her soaking pussy against your throbbing cock, denying your release until you're trembling and begging. When she finally lets you flip her over and pound her from behind, she talks you through every brutal thrust in a velvety, commanding purr.",
+        "Three breathless rounds later, your voice is hoarse, the sheets are soaked, and she's casually pouring you iced water like a proud pro who just delivered the best night of your life."
+      ]
     },
     "murdered": {
+      "title": "Voice Note: Never Touch Monique Baptiste's Roux",
       "paragraphs": [
-        "After shutting down a candlelit jazz club in New Orleans, Monique brought you back to her quiet shotgun house and poured two stiff glasses of neat bourbon. Sitting astride your thighs naked in warm lamplight, she stroked your hard cock breathless before sinking slowly down onto your shaft.",
-        "Riding you in hypnotic circles with her dark curls framing her flushed smile, she brought you racing toward climax. Right before finishing, you foolishly chuckled that labor-and-delivery nurses mostly just hold ice chips while doctors do the real work.",
-        "Monique stopped moving instantly, her warm dark eyes turning stone cold. Reaching smoothly under the nightstand for a coiled medical IV line and heavy magnesium ampoule, she pinned your chest down with her full weight and slammed a lethal overdose straight into your vein. Permanently eliminated from Swipah!"
-      ],
-      "title": "Flatlined on Frenchmen by Monique Baptiste..."
+        "OMG babe, I'm leaving this voice note from the afterlife because nobody is gonna believe how I went out with Monique Baptiste. First two hours were literal heaven—cold Sazeracs, wild jazz, and she rode my cock so good on her four-poster bed I almost saw Jesus.",
+        "Then I got hungry at 1 AM, wandered into her kitchen naked, and tried to be cute by stirring her two-hour dark roux with a metal spoon and adding a splash of cold tap water because it looked thick. Dude, her whole face went stone-cold terrifying like I'd just cursed the entire city of New Orleans.",
+        "She didn't even yell—just grabbed her heavy cast-iron Dutch oven with both hands and whispered that some sins can't be forgiven. One deafening clang later, I'm flat-out dead on the linoleum and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Purse Hot Sauce Catastrophe with Monique Baptiste",
       "paragraphs": [
-        "You dressed up for a romantic New Orleans evening, only for Monique Baptiste to spend seventy minutes recounting thirty-hour hospital deliveries while you stared helplessly into your Sazerac. Whenever you touched her bare shoulder, she launched into another midwife tangent.",
-        "At her French Quarter courtyard bench later, she finally pulled you close against her lush, curvy chest and kissed your neck while your fingers slipped beneath her blouse. Just as she gasped and your hand dipped inside her dress, her hospital charge desk called about a sudden twin arrival.",
-        "Monique grabbed her wine-colored scrub top, blew you a hurried kiss, and disappeared down Royal Street, leaving you completely unsatisfied with zero orgasms delivered."
-      ],
-      "title": "Delivered Empty-Handed by Monique Baptiste!"
+        "Velvet cushions and flickering hurricane candles set the mood in Monique's shotgun house as she pulls your lacy top over your head, reaching into her beaded purse for massage oil—and accidentally grabbing her emergency travel bottle of cayenne hot sauce instead.",
+        "Neither of you notices in the dim candlelight until she drizzles it straight down your cleavage and slides a slick, fiery hand right between your thighs. Your gasp of pleasure morphs into an opera-level shriek in two seconds flat, sending both of you scrambling naked toward the kitchen sink.",
+        "Monique spends the next hour calmly coaching your breathing through ice packs and sour cream while apologizing profusely, leaving you thoroughly cooled off and limping into an Uber by midnight."
+      ]
     },
     "good": {
+      "title": "Midnight Rhythm & Steady Hands with Monique Baptiste",
       "paragraphs": [
-        "After hot jazz and cold cocktails in New Orleans, Monique brought you into her cozy bedroom and kissed you deep before the porch lamp even dimmed. She slipped off her black wrap blouse, guided your mouth onto her soft, heavy breasts, and rocked her lush hips eagerly against your thigh.",
-        "Pushing her dress up her thighs, you settled between her legs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came shuddering against your mouth. Then she pulled you flush beneath her and returned the favor with warm, unhurried tenderness.",
-        "Small flaw: halfway through your climax, neighborhood brass rehearsal kicked off down the alley. Still, a rich, deeply satisfying B+ night."
-      ],
-      "title": "Courtyard Velvet with Monique Baptiste!"
+        "9:00 PM: Drinks on Frenchmen Street are electric, even when Monique bossily corrects the bartender's Sazerac ratio and coaches your breathing when you choke on a laugh—making you wonder if she's going to be way too intense in bed.",
+        "11:20 PM: Turns out twenty years of calm, commanding hands translate into pure filth behind closed doors. She lays you across her plush bed, coaches your breath slow and steady while her mouth latches onto your clit, and fingers your pussy with unstoppable precision until your whole body shakes apart.",
+        "1:05 AM: You return the favor until her lush thighs clamp around your head and she comes groaning your name, grinning afterward as she admits she loves a woman who listens to instructions."
+      ]
     },
     "great": {
+      "title": "Group Chat Debrief: Wrecked by Monique Baptiste",
       "paragraphs": [
-        "Monique took the whole weekend off in the Marigny, kicking things off with courtyard drinks in ferns before leading you straight to her high-ceilinged bedroom as rain drummed softly on the tin roof. Undressing you slowly, she kissed every inch down your neck, breasts, and stomach.",
-        "She parted your thighs and ate your pussy out deeply until your back bowed off the pillows and you came gasping into her curls. Flipping her beneath you, you worshipped her lush, curvy 47-year-old body with your tongue and fingers until she gripped the sheets through two huge orgasms.",
-        "You drifted off tangled in cool cotton with warm New Orleans rain humming outside."
-      ],
-      "title": "Marigny Rain Bliss with Monique Baptiste!"
+        "GIRLS STOP EVERYTHING—I just woke up at noon in a New Orleans shotgun house wearing Monique Baptiste's silk robe with my thighs literally shaking every time I stand up. I need a Gatorade and a priest immediately.",
+        "Last night is still spinning in my head: we barely made it home from Frenchmen Street before she had me bent over her velvet couch eating my pussy like her life depended on it. Then she broke out a plush harness, guided my breathing through the deepest, slowest, filthiest fucking I've ever had, and rode my face until the brass bands stopped playing down the block.",
+        "She's literally in the kitchen right now naked under an apron making fresh beignets and winking at me—tell work I'm moving to Louisiana."
+      ]
     },
     "murdered": {
+      "title": "Last Sazerac with Monique Baptiste",
       "paragraphs": [
-        "After late jazz in New Orleans, Monique led you out to her quiet detached carriage-house studio behind the courtyard. Pressing you playfully onto a velvet settee, she unbuttoned your top and traced her warm tongue down between your thighs until your knees went weak.",
-        "Just as her skilled mouth brought you right to the brink of release, you carelessly joked that maternity ward nurses basically just hand out swaddle blankets and watch monitors.",
-        "Monique stopped cold, stood up smoothly, and whipped a braided heavy silk curtain cord cleanly around your wrists and throat before locking the heavy cypress courtyard shutters from outside. Permanently eliminated from Swipah!"
-      ],
-      "title": "Courtyard-Silenced by Monique Baptiste..."
+        "\"Drink up, cher—I mixed this Sazerac just the way you like it,\" Monique smiles across her candlelit parlor, her warm eyes gleaming as you take a long, dizzying sip.",
+        "Everything feels intoxicatingly sleek as she leads you to her bedroom, kisses down your neck, and brings you to a trembling, breathless orgasm beneath her skilled mouth—even as your limbs grow strangely heavy and the jazz record seems to slow to a syrupy crawl.",
+        "She lingers over you calmly checking your radial pulse with two cool fingers, murmuring that your donor match cleared before dessert even hit the table. As the paralytic closes your throat, you realize tonight was a setup from sip one—leaving you deceased on the quilt and eliminated from Swipah."
+      ]
     }
   }
 };

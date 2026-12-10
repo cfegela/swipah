@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for julian-architectural-digest
+// Bespoke Swipah date recaps for julian-architectural-digest
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Inviting interior architect Julian Mercer back to your apartment was an immediate tactical catastrophe. The moment he spotted your countertop toaster and blender under full-brightness overhead recessed lighting, he gasped like he'd walked into a crime scene and refused your 22-second coffee offer in disgust.",
-        "Still hoping to salvage the evening, you stripped down and pulled him onto your bed. Unfortunately, Julian immediately climbed off mid-foreplay in his rent-priced indoor slippers to readjust your crooked wall frames without asking, mumbling furiously about asymmetrical sightlines while your arousal completely evaporated.",
-        "When he finally attempted dirty talk—\"Let's optimize your spatial flow, baby\"—while poking blindly near your thigh with a limp dick, you couldn't even fake politeness. You flipped the overhead recessed lights back to 100% brightness out of pure pettiness and showed him the door."
+        "Julian Mercer's DUMBO loft looks like a museum exhibit, and apparently he expects your sex life to obey the same curatorial guidelines. Things start hot enough—his crisp linen shirt comes off, his hands slide down your bare hips, and your pussy is already aching for him.",
+        "Then he freezes mid-kiss, squints past your shoulder, and announces he cannot achieve erection while your purse is resting off-axis on his travertine coffee table—and furthermore, he only allows horizontal intercourse on Tuesdays so the Belgian flax duvet doesn't develop 'asymmetric creasing.' He actually fetches a laser level from his hallway drawer.",
+        "Leaving him calibrating the throw pillows in his $1,200 indoor slippers, you grab your crooked handbag, slam the loft elevator shut, and go home completely dry."
       ],
-      "title": "Crooked Frames & Full Brightness with Julian Mercer!"
+      "title": "Laser-Leveled Out of Bed by Julian Mercer"
     },
     "good": {
       "paragraphs": [
-        "Drinks in DUMBO turned effortlessly into handsy making out in the back of your cab, ending up at your apartment. You barely noticed Julian Mercer silently straightening two crooked living room picture frames on his way past the sofa before he pinned you against the doorframe.",
-        "Clothes flew fast, and his tongue work on your clit had you cursing loudly into your pillows. Midway through riding his cock, though, Julian paused for five seconds to dim your lamp lower and neatly kick off his absurdly expensive cashmere slippers so they wouldn't scuff.",
-        "Once he stopped fussing over the feng shui, he gripped your waist and pounded you straight to a breathless, toe-curling finish. He spent the morning disapproving of your toaster, yet still charmed you with polished shoes and sweet goodbye kisses. Solid, quirky B+ bang session."
+        "Skipping the third course at a candlelit Brooklyn wine bar, Julian steers you straight into the dim velvet-curtained coat check hallway where the overhead lights are blissfully low. Before you can even whisper his name, he pins your back against the cedar paneling and slides one hand up your dress.",
+        "Two slick fingers curl deep inside your wet pussy while his thumb circles your clit with maddening architectural precision, making you bite your knuckle to muffle a gasp. The second you shiver against his palm, he unzips his tailored trousers, lifts one of your legs around his waist, and sinks his hard cock straight into you.",
+        "He fucks you fast, quiet, and impossibly deep against the coats until you climax shuddering in his arms, then adjusts his cuffs like nothing happened and escorts you back to the street."
       ],
-      "title": "28-Second Extraction & Tangled Sheets with Julian Mercer"
+      "title": "Coat-Check Precision with Julian Mercer"
     },
     "great": {
       "paragraphs": [
-        "Stepping into Julian Mercer's DUMBO Loft felt like entering an Architectural Digest centerfold bathed in museum-grade Scandinavian lighting. You instantly earned a wicked grin by dimming the overhead lights—his biggest pet peeve—before sliding out of your heels and marveling at his spotless, appliance-free marble kitchen island.",
-        "Julian peeled off his crisp, unwrinkled shirt and dropped to his knees in indoor slippers worth more than your rent, eating your pussy with obsessive architectural precision. When your legs gave out, he hoisted you onto his Bouclé daybed and fucked you deep, slow, and filthy.",
-        "After shattering multiple intense climaxes overlooking the Manhattan Bridge, you drifted off tangled in Belgian linen. You woke to Julian hand-grinding Ethiopian single-origin beans on his brass lever machine, handing you espresso tasting like jasmine and stone fruit nectar. A devastatingly sexy 10/10 hookup."
+        "8:15 PM: Natural wine under the Brooklyn Bridge archway, where Julian's tailored knee presses shamelessly between your thighs while he murmurs what he's going to do to you once you're out of public view. 10:00 PM: In the private freight elevator up to his DUMBO loft, he hikes your skirt up, drops to his knees, and eats your dripping pussy until your heels lift off the steel floor.",
+        "11:30 PM: Spread across his museum-grade Scandinavian daybed under warm amber sconces, he slides his thick cock deep inside you and fucks you through two relentless, toe-curling climaxes, gripping your breasts and whispering filth in your ear until the linen sheets are completely ruined.",
+        "7:20 AM: Naked on the kitchen island while he pulls a gleaming brass lever on his manual espresso machine, you sip jasmine-scented espresso off his collarbone before pulling him straight back between your legs for a sunrise encore."
       ],
-      "title": "Museum-Grade Foreplay with Julian Mercer!"
+      "title": "DUMBO All-Nighter with Julian Mercer"
     },
     "murdered": {
       "paragraphs": [
-        "Inside Julian Mercer's immaculate DUMBO Loft, the museum-grade Scandinavian lamps cast a hypnotic golden glow over his unwrinkled shirt and gleaming brass lever espresso machine. Two glasses of wine deep, he pressed you back onto his travertine counter, sliding skilled fingers inside your dripping pussy.",
-        "You were moaning shamelessly, gripping his perfectly tailored shoulders and begging for his cock, when your bare heel accidentally kicked the wall dimmer switch—blasting harsh overhead recessed lighting across the room at full brightness. Julian froze instantly, his jaw tightening with chilling, murderous precision.",
-        "\"You've ruined the entire sightline, darling,\" Julian hissed, pinning your naked body flat across the marble slab. With one casual flick, he unhooked a 400-pound museum-grade Scandinavian travertine chandelier directly above your chest, crushing your ribs into modern art. Permanently eliminated from Swipah!"
+        "Morning-after group chat text from your best friend at 9:08 AM: \"OMG TURN ON NY1 RIGHT NOW—YOUR DUMBO ARCHITECT DATE JUST MADE THE NEWS AND YOU'RE NOT GOING TO BELIEVE THIS.\" Apparently, after Julian fucked you senseless on his marble kitchen counter, he insisted on pulling a celebratory 28-second Ethiopian espresso shot naked on his vintage Italian brass lever machine.",
+        "The chat explodes with screenshots of the NYPD press release: mid-extraction, you leaned back onto his counter to kiss him while he tried to adjust a tilted picture frame with his elbow—knocking the pressurized boiling boiler valve straight off its brass threading.",
+        "The superheated steam blast launched the fifteen-pound solid-brass piston directly into your temple before either of you could duck. Your friends are crying laughing in horror—you're officially pronounced deceased in a DUMBO loft and eliminated from Swipah by a manual espresso rig."
       ],
-      "title": "Aesthetic Elimination by Julian Mercer..."
+      "title": "Espresso-Lever Fatality with Julian Mercer"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You invited Julian Mercer back to your studio for a quick hookup, completely forgetting your visible microwave, bright overhead recessed lighting, and cheap drip coffeemaker on the counter. He stepped inside, stared at your appliances in sheer horror, and immediately slammed your main breaker switch off.",
-        "Groaning awkwardly in total darkness, you tried salvaging the mood by stripping to your boxers and pulling him onto the mattress. Instead of touching your hard cock, Julian hopped up in his luxury slippers to silently readjust three tilted movie posters, sighing loudly about your \"chaotic proportions.\"",
-        "When he finally climbed back into bed, his pretentious monologue about 28-second espresso extractions had deflated his own dick flatter than a day-old croissant. You flipped the overhead recessed lights back to scorching hospital-bright, tossed him his polished leather shoes, and told him to leave."
+        "\"Excuse me—are those four-thousand-kelvin recessed LEDs? We cannot eat under hospital glare!\" Julian Mercer hisses at the horrified host of a packed Williamsburg bistro before you've even taken off your coat.",
+        "Refusing to sit until the manager dims the entire dining room, Julian actually pulls a pocket light-meter out of his blazer, climbs onto a velvet banquette in his immaculate leather shoes, and tries to unscrew an overhead spotlight with a linen napkin while forty diners stare in dead silence.",
+        "When the restaurant asks you both to leave, he spends the entire walk down Bedford Avenue raging about bad lumens—completely oblivious that you've already ducked into the subway without saying goodbye."
       ],
-      "title": "Recessed Lighting Breakdown with Julian Mercer!"
+      "title": "Lumen Tantrum with Julian Mercer"
     },
     "good": {
       "paragraphs": [
-        "Sunday afternoon in Julian Mercer's DUMBO Loft started with 30-second Ethiopian espresso tasting like jasmine and stone fruit nectar from his brass lever machine. Caffeinated and intensely horny, you two ditched his pristine living room chairs and started grinding hard cocks together on the rug.",
-        "Trading hungry blowjobs quickly escalated to Julian topping you against his spotless headboard. Mid-thrust, however, he reached over your shoulder without breaking rhythm to gently straighten a slightly crooked Bauhaus print on the wall—sending you into helpless laughter with his dick still buried deep inside you.",
-        "Somehow your giggles only made him grip your hips tighter and drive you both straight across the finish line. A little neurotic about wall alignment and his rent-priced indoor slippers, sure, but Julian fucked great and sent you home smiling. Solid B+ afternoon romp."
+        "4:00 PM: Rain drums against the tall industrial windows of Julian's DUMBO loft while he hands you a warm Ethiopian espresso that genuinely tastes like stone fruit nectar. Soft amber sconces cast a lazy glow across his leather sofa as your knees brush and the banter turns deliciously filthy.",
+        "5:15 PM: No rush at all—he eases your sweater off, kisses slowly down your chest, and unzips your jeans to take your cock deep into his warm, unhurried mouth. His tongue works the underside of your shaft while his fingers slip down to tease your hole with slick, patient pressure until you're groaning into the cushions.",
+        "6:30 PM: Trading places on the thick wool rug, you slide your hard dick deep into his tight ass and rock into him in long, lazy strokes while he strokes himself to a messy finish and pulls you right over the edge."
       ],
-      "title": "Rent-Priced Slippers & Espresso Foreplay with Julian Mercer"
+      "title": "Rainy Afternoon Extraction with Julian Mercer"
     },
     "great": {
       "paragraphs": [
-        "Julian Mercer's DUMBO Loft looked like a billionaire monk's palace—museum-grade Scandinavian lighting dimmed low, zero small appliances cluttering his stone counters, and every surface gleaming. You flicked off a stray hallway bulb before kissing him, making him groan softly against your mouth in instant lust.",
-        "Out of his unwrinkled shirt and polished leather Oxfords in seconds, Julian dropped to his knees in pricey cashmere slippers and swallowed your cock to the hilt. Soon you bent him over his walnut console, rimming him deeply before pounding his ass against the skyline glass.",
-        "You both shot explosive loads across his minimalist linen sheets before collapsing in blissful exhaustion. Morning brought Julian hand-grinding Ethiopian beans on his brass lever machine for thirty-one seconds, serving espresso tasting like jasmine and stone fruit nectar in bed. Undeniable 10/10 perfection."
+        "Turns out the most buttoned-up interior architect in Brooklyn secretly wants to be completely wrecked—and once you figure that out, the night turns legendary. After an hour of him fussing over coasters and picture frames, you finally grab his crisp collar, shove him backward onto his precious Scandinavian sofa, and tell him to shut up and take it.",
+        "Julian's eyes go dark with instant relief as he strips off his tailored trousers and begs you to ruin his neat little loft. You pin his wrists above his head, rim his hole until he's trembling and whimpering, then bury your thick cock deep inside him—pounding him hard enough to send three designer art books sliding straight off the shelf.",
+        "He comes twice with your hand wrapped around his throat, then flips you onto your back at 2 AM and fucks you back with savage, breathless precision until neither of you can remember where his fancy indoor slippers ended up."
       ],
-      "title": "Golden Ratio Sex with Julian Mercer!"
+      "title": "Ruining the Loft with Julian Mercer"
     },
     "murdered": {
       "paragraphs": [
-        "Bathed in dimmed museum-grade Scandinavian lighting inside his DUMBO Loft, Julian Mercer had you completely hooked. You stripped out of your clothes together beside his gleaming brass lever espresso machine, frotting your throbbing cocks together while breathing in the intoxicating aroma of fresh Ethiopian beans.",
-        "Julian pushed you gently to your knees on his heated slate floor, feeding you his hard cock while stroking your hair. Blind with lust, you reached up to steady yourself—accidentally knocking a cheap plastic mug off the shelf and hitting the overhead recessed lights to full brightness.",
-        "\"Do you have any idea what that glare does to my travertine?\" Julian whispered coldly. Before you could scramble away, he handcuffed your wrists to the brass lever machine and jammed the boiling 9-bar steam wand straight into your chest, frothing your lungs like oat milk. Eliminated from Swipah!"
+        "Shoving your jeans off in Julian's dimly lit bedroom, you're still buzzing from the filthy blowjob he just gave you on his travertine bench—until you accidentally brush his prized minimalist nightstand and knock a ceramic water carafe straight onto his priceless white Belgian rug.",
+        "You laugh and reach for a towel, expecting an eye roll. Instead, Julian goes deathly still, his jaw tightens, and he whispers that you just broke the 'sacred symmetry' of his fifth sanctuary—the exact same mistake his last two dates made.",
+        "Before you can grab your shirt, he calmly lifts a heavy solid-marble bookend off his bookshelf and brings it down cleanly behind your ear so the stain stays neatly contained to one corner. You're dead on the Belgian wool—officially eliminated from Swipah."
       ],
-      "title": "Extracted Past 28 Seconds by Julian Mercer..."
+      "title": "Asymmetric Demise by Julian Mercer"
     }
   }
 };

@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for winston-wealth-advisor
+// Bespoke Swipah date recaps for winston-wealth-advisor
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Winston flies you to Gstaad on a whim, flashing his family office wealth until you're already damp before hitting the après-ski chalet. Too bad he spends the whole ride up the chairlift refreshing Bloomberg terminal alerts on his phone, muttering about Treasury yields while your tits freeze inside your thermal base layer.",
-        "Back in the pine-paneled suite, you finally strip down and straddle his lap, only for Winston to keep his navy blazer on so the solid brass buttons gouge your ribs. Worse, right as his half-soft cock pokes awkwardly at your clit, his landline rings—and he takes a thirty-minute lecture from \"The Senior Partner\" mid-thrust.",
-        "He puts you on speaker-mute, pats your ass dismissively, and uses his 15th-of-the-month monogrammed linen pocket square to wipe fondue off his cufflinks while his boner dies completely. Left stranded in a silk camisole listening to bond-spread analysis, you pack your boots, expense a $900 spa massage to his room, and fly home solo."
+        "Tangled beneath crisp white linens in the aft cabin of Winston's Newport yacht, you finally get his brass-buttoned navy blazer off the floor and feel his warm mouth grazing the damp lace of your panties. His fingers hook your waistband, pulling you flush against his straining cock while the harbor laps gently outside.",
+        "Then the companionway hatch slides open with a sharp bang, and a seventy-year-old man in salmon shorts and deck shoes marches straight down the teak stairs—'The Senior Partner,' arriving unannounced to audit the regatta spinnaker inventory before dawn.",
+        "Instead of shooing his father back onto the dock, Winston leaps up in his boxers to pour them both dark 'n stormies and discuss quarterly yield curves while you hide mortified under the duvet. You wait until they step onto the deck, grab your heels, and slip down the gangplank alone."
       ],
-      "title": "Senior Partner Cockblock with Winston C. Prescott IV!"
+      "title": "Audited by The Senior Partner: Winston C. Prescott IV"
     },
     "good": {
       "paragraphs": [
-        "After cheering Winston through his early morning regatta off Ocean Drive, you share dangerously strong dark 'n stormies on the manicured club lawn while he charms the commodore and pays the entire bar tab without blinking. Three ginger beers deep, he pulls you behind the cedar hedges into a private pool cabana with a filthy smirk.",
-        "He peels off your sundress with impeccable chivalry before dropping to his knees on the striped towel, lapping at your clit until you're biting your lip to muffle moans from the nearby croquet match. You hike one leg over the teak bench, guide his thick dick into your pussy, and bounce in a tight, giggly rhythm.",
-        "His crisp navy blazer somehow lands in a potted hydrangea and his Tuesday monogrammed linen pocket square gets repurposed for emergency cleanup when he finishes early against your thighs. Still, he apologizes like a gentleman, helps you finish with two skilled fingers, and orders lobster rolls to your cab. Solid B+ yacht-club bang."
+        "4.8/5 STARS — NEWPORT HARBOR RECAP OF WINSTON C. PRESCOTT IV: Braced myself for a stiff family-office bore who'd talk about Gstaad until I fell asleep, and instead discovered an absolute rope-work savant below deck. Turns out a man who can tie a bowline knot blindfolded knows exactly how to loop soft silk sailing line around your wrists without leaving a single mark.",
+        "Pinned gently against the mahogany pillows, I watched him drop between my thighs and lick my clit with patient, regatta-level precision until my heels dug into the mattress and I came shaking against his mouth.",
+        "Once he freed my hands and buried his thick cock deep inside my soaked pussy, his smooth, steady thrusts rocked the entire berth against its mooring lines. Old-school manners on deck, five-star filth below."
       ],
-      "title": "Club Cabana Quickie with Winston C. Prescott IV"
+      "title": "Bowline Knot Review: Winston C. Prescott IV"
     },
     "great": {
       "paragraphs": [
-        "Winston C. Prescott IV picks you up at the Ocean Drive dock in his crisp navy blazer with solid brass buttons, handling the valet, champagne, and custom seafood tower with effortless old-school manners. After a fast regatta sprint and two stiff dark 'n stormies on the yacht's teak aft deck, his polite facade dissolves into pure, wealthy horniness.",
-        "Below deck in the mahogany master cabin, he slides a silk blindfold over your eyes and challenges you to tie a bowline knot around his wrists—before flipping you onto the Egyptian cotton sheets and burying his face between your thighs. His tongue works your wet pussy with ruthless regatta precision until you're screaming into a monogrammed linen pocket square.",
-        "Once you're trembling, you yank off his brass-buttoned blazer and ride his hard cock like you're tacking into a gale, his hands gripping your waist as waves rock the hull. He groans through his teeth, pumps deep inside you, and tucks you in at sunrise with fresh croissants and a weekend Gstaad flight booked."
+        "Morning Narragansett Bay sunlight warms your bare shoulders on the teak foredeck, wrapped in Winston's monogrammed cashmere throw with zero clue where your dress landed. Piecing last night backward brings a wicked grin: twilight dark 'n stormies past Ocean Drive, his hand sneaking up your thigh at the helm, and dropping anchor in a quiet cove.",
+        "Below in the glowing chart room, he had lifted you straight onto the mahogany map table, eaten your dripping pussy until your hands gripped the brass railings, and driven his hard cock deep inside you while the harbor swells rocked you both in rhythm. Then came round two against the mast under the stars and round three tangled in the forward berth.",
+        "Now he emerges from the galley naked in a crisp linen shirt holding fresh espresso and warm croissants, asking with a crooked grin if you feel like skipping Monday and sailing to Martha's Vineyard."
       ],
-      "title": "Regatta Cabin Fever with Winston C. Prescott IV!"
+      "title": "Sunrise off Ocean Drive with Winston C. Prescott IV"
     },
     "murdered": {
       "paragraphs": [
-        "Winston invites you aboard his flagship racing sloop off Ocean Drive for \"private regatta training,\" pouring heavy dark 'n stormies while his chivalrous hands slide up your bare thighs under your sundress. Thrilled by the sea breeze and filthy promises, you drop to your knees, unzipping his pleated slacks to swallow his thick cock.",
-        "Breathless and soaked, you let Winston slip a blindfold over your eyes and cinch your wrists to the main boom with a tight bowline knot, teasing that you'll get to ride him hard once the sails are set. He kisses your collarbone, murmuring about how \"The Senior Partner\" hates loose ends in the family office.",
-        "Suddenly you hear his Bloomberg terminal chime a margin-call alert, followed by the cold snap of a brass winch release. The heavy boom swings across the deck at forty knots, launching you straight into the propellers before you can scream! Your last sight is Winston dabbing his blazer with a monogrammed pocket square. Permanently eliminated from Swipah!"
+        "Old money never invites a forensic accountant onto a private Newport yacht just for the sunset breeze. From the first dark 'n stormy on the club lawn, Winston plays the chivalrous gentleman to perfection—sweeping you below deck to strip off your silk dress and fuck your soaked pussy deep into the mahogany bunk until you're breathless and glowing.",
+        "Lying tangled in his sheets afterward, you accept a chilled glass of spiced ginger beer—right before Winston calmly mentions that 'The Senior Partner' received a tip about your firm's offshore audit of the Prescott family trust.",
+        "Your limbs turn to lead before you can reach the companionway stairs. Five miles past Ocean Drive, Winston neatly lashes a spare bronze anchor chain around your ankles and eases you over the stern rail into the black Atlantic—officially dead and eliminated from Swipah."
       ],
-      "title": "Blindfolded Bowline Tragedy with Winston C. Prescott IV..."
+      "title": "Offshore Audit by Winston C. Prescott IV"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Dinner at Winston's exclusive coastal club starts promisingly—flawless etiquette, endless oysters, and heavy flirting under the linen tablecloth. But once you sneak back to his Ocean Drive guest house, the magic curdles faster than warm milk when he insists on inspecting your posture like a boarding-school headmaster.",
-        "Naked on his mattress, your hard cock immediately wilts as he pauses foreplay twice to check Bloomberg terminal alerts on his nightstand iPad. When he finally tries topping you, he fumbles a \"kinky bowline knot\" around your ankles so badly he cramps his own calf, then whispers mid-stroke about impressing \"The Senior Partner.\"",
-        "Zero rhythm, icy cold lube, and a crisp lecture on your \"subpar grip\" kill the vibe permanently. Winston gives up, folds his Thursday monogrammed linen pocket square over his deflated dick, and asks if you'd like to split a morning regatta spectator pass. You Uber out in grey sweatpants and block him mid-bridge."
+        "1/5 STARS — SUNSET CHARTER WITH WINSTON C. PRESCOTT IV: The chemistry started off scorching hot—crisp blazers coming off below deck, his mouth wrapping eagerly around my stiff cock while the yacht bobbed softly off Newport. Definitely looked like a five-star regatta hookup.",
+        "Then a massive ferry wake slammed the hull broadside mid-blowjob. I flew backward bare-assed straight into an uncapped gallon tin of tacky marine spar varnish, while the heavy teak cabin door slammed shut and jammed its antique brass latch completely from the outside.",
+        "Spent two freezing hours naked and literally glued to a mahogany bench while Winston yelled through the porthole for the Harbor Master to tow us in. Zero stars for maritime safety."
       ],
-      "title": "Monogrammed Buzzkill with Winston C. Prescott IV!"
+      "title": "One-Star Spar Varnish Disaster: Winston C. Prescott IV"
     },
     "good": {
       "paragraphs": [
-        "Fresh off winning an early morning regatta off Ocean Drive, Winston smells like sea salt, expensive cologne, and victory. Skipping the club lawn crowd, he drags you into the locked cedar boathouse, pressing his stiff bulge against your hard cock through damp sailing shorts while kissing your neck furiously.",
-        "You shove his swim trunks down and trade sloppy, eager blowjobs between coiled halyards until both of your dicks are slick with spit. Laughing, you press your chests together, frot your throbbing cocks in fast, messy strokes, and then bend him over a fiberglass dinghy to hammer his tight ass from behind.",
-        "Things get goofy when his navy blazer slips off a hook and a solid brass button clips your shin mid-thrust, plus someone knocks on the boathouse door asking for \"Mr. Prescott.\" You both shoot fast loads into his 22nd-day monogrammed pocket square and stroll out to dark 'n stormies grinning. Solid B+ sailor dick."
+        "Never judge a man by his monogrammed linen pocket squares. Dinner in Newport starts painfully stiff—Winston glancing at Bloomberg alerts between oyster courses—until a sudden coastal squall drenches you both walking down the pier, soaking his pristine navy blazer and cracking his buttoned-up poise into helpless laughter.",
+        "Dashing breathless into the empty cedar boathouse to escape the downpour, he shoves your wet shirt over your head, drops straight to his knees on the coiled ropes, and swallows your pulsing cock with shockingly eager, filthy enthusiasm.",
+        "Moments later he's bending over a stack of canvas sailbags, slicking his tight hole with lube from his dopp kit, and taking your dick deep while rain hammers the tin roof until you both cum hard and laughing in the dark."
       ],
-      "title": "Boathouse Regatta Quickie with Winston C. Prescott IV"
+      "title": "Boathouse Squall with Winston C. Prescott IV"
     },
     "great": {
       "paragraphs": [
-        "Winston spoils you rotten in Gstaad—first-class suite, roaring hearth, zero stress over the five-figure dinner tab, and dark 'n stormies spiked with aged rum. When he finally shrugs off his crisp navy blazer with solid brass buttons, his broad, tanned sailor's chest sends your cock straight into overdrive under your wool trousers.",
-        "With old-school chivalry, he drops to his knees on the sheepskin rug and deep-throats your rigid dick like a starving man, humming softly while stroking your balls. Then he bends you over the velvet fainting couch, rims your hole slow and wet, and slides his thick cock balls-deep inside your ass.",
-        "Every relentless thrust has you clenching his monogrammed linen pocket square between your teeth to muffle filthy groans. He flips you onto your back, locks eyes, and fucks a shuddering, hands-free climax straight out of your dick before painting your chest hot white. Ten-out-of-ten Newport-to-Alps royalty."
+        "Salt spray dries on your bare chest as Saturday afternoon blurs seamlessly into Sunday dusk, neither of you having touched dry land or a single piece of clothing since Friday's dark 'n stormy on the club lawn. One spontaneous twilight sail past Ocean Drive turned into casting off the mooring lines for an entire thirty-six-hour escape.",
+        "You lose count of the rounds—trading sloppy blowjobs in the sun-warmed cockpit, Winston rimming your hole with slow, aristocratic devotion in the aft cabin, and taking turns riding each other's hard cocks while the Atlantic swells gently beneath the teak hull.",
+        "By the time he finally glides back into the Newport slip Sunday evening, your thighs are sore, your skin tastes like salt and sweat, and he's already inviting you to Gstaad for winter."
       ],
-      "title": "Brass-Button Filth in Gstaad with Winston C. Prescott IV!"
+      "title": "Thirty-Six Hours Adrift with Winston C. Prescott IV"
     },
     "murdered": {
       "paragraphs": [
-        "High above Gstaad on a private chairlift, Winston unbuttons your snow pants under a cashmere blanket and wraps his gloved hand around your rock-hard cock. Between breathtaking alpine kisses and a flask of dark 'n stormy, his eyes glint dangerously whenever his phone buzzes with Bloomberg terminal alerts.",
-        "Back in his secluded mountaintop chalet, you strip naked by the hearth and eagerly trade hot, filthy rimjobs until he pins your wrists with a satin regatta tie. \"Hold still, darling,\" he purrs in his crisp Newport drawl, tracing a cold solid-brass blazer button down your spine as your dick throbs eagerly.",
-        "Too late, you realize his family office \"merger\" involves liquidating witness liabilities for The Senior Partner. Winston calmly pulls the safety lever on his antique chandelier winch, dropping a razor-sharp brass keel-blade straight through your ribcage while checking Asian market futures! You bled out naked on a Persian rug. Permanently eliminated from Swipah!"
+        "\"Make yourself at home while I grab us two dry robes,\" Winston purrs, kissing your sweat-damp shoulder after pounding your hole breathless against the mahogany bunk. Still humming from the orgasm, you pull open his brass-trimmed chart locker hunting for a towel.",
+        "Instead of linens, you find a waterproof leather dossier cataloging three 'tragic regatta accidents' involving rival family-office heirs—tucked beside a marine flare gun wiped spotless of fingerprints. You freeze as the companionway floorboards creak softly behind you.",
+        "Turning around, you meet Winston's ice-cold stare just as he swings a heavy solid-brass winch handle cleanly across your temple. You drop deceased into the bilge, quietly written off as a harbor mishap and eliminated from Swipah."
       ],
-      "title": "Chairlift & Chalet Guillotine with Winston C. Prescott IV..."
+      "title": "Brass Winch Verdict by Winston C. Prescott IV"
     }
   }
 };

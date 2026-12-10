@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for carmen-reyes-cole
+// Bespoke Swipah date recaps for carmen-reyes-cole
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for cozy Oakland wine-bar warmth, you instead watched Carmen Reyes-Cole spend seventy minutes tearing apart the restaurant's sourdough baguette crumb structure and scolding the server about under-proofed focaccia. Every time you leaned in at the table, she checked her bakery dough-starter temperature app.",
-        "Back at her redwood-decked bungalow, she slipped out of her plum wrap top enough to kiss you warmly in the kitchen, pressing her soft, generous BBW chest against yours while your cock stiffened eagerly. Sadly, the instant your hands cupped her wide hips, her overnight baker called from Grand Avenue about a busted deck oven.",
-        "Carmen tied on her flour-dusted apron, shoved a warm loaf of brioche into your arms, and bolted out into the Oakland night—leaving you with raging blue balls and zero orgasms."
+        "Carmen's lush, soft curves press warmly against your chest on her redwood deck as Sonoma Zinfandel stains her lips dark red. She slides a hand down to stroke your hard cock through your jeans, laughing softly in your ear and pulling you toward her sunlit bedroom.",
+        "The exact moment your shirt hits the floor and you're burying your face in her generous cleavage, the back gate bangs open and her frantic twenty-two-year-old night baker bursts onto the deck holding a leaking bucket of sourdough starter. Before you can even grab your belt, Carmen is wrapped in a bathrobe, yelling about hydration percentages and emergency proofing.",
+        "Twenty minutes later, the kid is still sobbing at her kitchen table while Carmen whips up a rescue batch of levain, leaving you sitting awkwardly on a barstool with a dying erection and a polite goodbye wave."
       ],
-      "title": "Over-Proofed & Blue-Balled by Carmen Reyes-Cole!"
+      "title": "Sourdough Emergency at Carmen Reyes-Cole's"
     },
     "good": {
       "paragraphs": [
-        "After rich glasses of Sonoma Zinfandel in Oakland, Carmen brought you back to her cozy redwood house and pulled you straight into bed before the kettle even boiled. Dropping smoothly onto the thick rug beside the mattress, she unbuckled your jeans and took your hard cock into her warm, eager mouth.",
-        "Once you were slick and aching, she leaned back against the pillows with a joyful laugh, spreading her thick thighs wide so you could sink deep into her soaked pussy. Grabbing her lush, curvy 57-year-old hips and burying your face in her soft, heavy breasts, you fucked her steadily until she moaned into your shoulder.",
-        "Minor snag: right as you came hard inside her, her kitchen sourdough timer went off at ear-splitting volume down the hall. Still, a deeply warm, sensual B+ night."
+        "\"Slow down, sweetheart—good butter takes patience, and so do I,\" Carmen purrs, clinking her glass of Zinfandel against yours as cool Oakland dusk settles over the redwood trees. There's zero rush in the way her warm hand rests on your thigh, her silver curls catching the porch light while her laugh wraps around you like a blanket.",
+        "When you finally drift inside to her plush bedroom, she undresses without an ounce of hesitation, guiding your hands over her soft, abundant hips and heavy breasts. You kiss your way down her warm belly and bury your tongue in her wet pussy, savoring her low, rolling moans until her thighs tremble against your cheeks.",
+        "Easing between her legs, you sink your cock deep into her lush heat while she wraps her arms tight around your shoulders. Her unhurried, deeply sensual rhythm pulls a long, breathless climax out of you both before you drift off tangled in crisp cotton sheets."
       ],
-      "title": "East Bay Warmth with Carmen Reyes-Cole!"
+      "title": "Slow-Proofed Seduction with Carmen Reyes-Cole"
     },
     "great": {
       "paragraphs": [
-        "Carmen took a rare Sunday off on her sunlit Oakland redwood deck, sipping iced cold brew among Meyer lemon pots before pulling off her floral sundress and leading you straight to bed by mid-afternoon. Her lush, plus-size BBW 57-year-old body was impossibly soft, warm, and responsive under your hands.",
-        "You settled between her generous thighs and licked her dripping pussy deeply while kneading her heavy breasts until she groaned loudly and came trembling against your mouth. Sliding your thick cock deep inside her, you fucked her in slow, heavy strokes while every curve moved flush against you.",
-        "She rolled on top to finish, grinding her hips smoothly until you unloaded deep inside her right as she shuddered through a breathless climax. Later she toasted warm almond croissants in cast iron while wearing an open silk robe."
+        "Warm vanilla and toasted butter perfume the dark, silent bakery at 3:30 AM when Carmen unlocks the side door with a wicked glint in her eye. She's supposed to be prepping croissants, but instead she hikes her wrap dress up over her lush hips and hoists herself onto the cool marble pastry slab.",
+        "Dusting a playful streak of flour across your chest, she pulls your hard cock from your jeans and takes you deep in her warm mouth until your knees weaken against the steel counter. Then she spreads her soft thighs wide and pulls you straight into her dripping pussy, moaning loud enough to echo off the deck ovens as you pound into her heavy, welcoming curves.",
+        "You flip her around against the flour-dusted marble for round two, gripping her generous ass and fucking her until you both shudder in a sweaty, flour-streaked tangle—just in time to pour French press coffee before the morning shift arrives."
       ],
-      "title": "Redwood Deck Bliss with Carmen Reyes-Cole!"
+      "title": "After-Hours Marble Slab with Carmen Reyes-Cole"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down an Oakland wine bar, Carmen invited you into her darkened bakery kitchen after hours for warm brioche and late-night trouble. Lifting you onto a giant flour-dusted maple butcher block, she wrapped her warm mouth around your cock until you groaned breathless.",
-        "Climbing astride your hips naked from the waist down, she rode your hard shaft smoothly while her silver-streaked curls bounced against her shoulders. Right before finishing, you foolishly joked that artisan bakeries basically just charge twelve bucks for burnt supermarket bread.",
-        "Carmen stopped bouncing instantly. Reaching smoothly behind the butcher block, she swung a heavy iron dough-hook straight across your ribs before sliding your limp body straight into the 500-degree commercial stone deck oven and throwing the iron latch shut. Permanently eliminated from Swipah!"
+        "7:30 PM: Carmen welcomes you onto her Oakland deck with velvety Zinfandel, warm sourdough, and a laugh so generous it melts every nerve in your body. 9:15 PM: She rides your cock slow and deep in her candlelit bedroom, her lush curves bouncing against your hips until you're both soaked and gasping.",
+        "10:30 PM: Padding naked into her kitchen for a midnight snack, you grab a warm almond croissant off the cooling rack, eat the soft center, and absentmindedly toss the crisp, caramelized crust edges straight into her compost bin. Behind you, the floorboards creak dead silent.",
+        "10:45 PM: Carmen doesn't raise her voice—she just smiles sadly, murmurs that nobody who disrespects laminated crust deserves to breathe Oakland air, and swings her heavy cast-iron rolling pin squarely into your temple. By midnight you're folded neatly into her walk-in freezer, officially dead and eliminated from Swipah."
       ],
-      "title": "Baked at 500 Degrees by Carmen Reyes-Cole..."
+      "title": "Never Skip the Crust with Carmen Reyes-Cole"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You dressed cute for a warm Oakland wine evening, only for Carmen Reyes-Cole to spend an entire hour explaining wild yeast hydration ratios while you stared helplessly into your Zinfandel. Every flirty compliment earned a lecture on European butterfat.",
-        "Inside her redwood bungalow later, she finally pulled you close against her lush BBW chest and kissed your neck while your fingers slid under her plum top. Just as she sighed against your mouth and your hand dipped inside her sundress, her bakery alarm company called about a tripped freezer sensor.",
-        "Carmen grabbed her keys, pressed a bag of warm cinnamon buns into your hands, and hurried down the front steps, leaving you completely unsatisfied with zero orgasms delivered."
+        "Amber firelight flickers across Carmen's cozy Oakland living room as she pours two generous glasses of Sonoma Zinfandel and pulls you into her warm, plush lap. Her hands slide smoothly under your sweater, cupping your breasts while her lips tease your throat until your panties are soaked.",
+        "Then you make the fatal rookie mistake of tossing a fresh eucalyptus log onto the fireplace to keep the vibe glowing. Within four minutes, the cozy warmth hits Carmen's 4 AM baker's clock like a tranquilizer dart—mid-kiss, her eyes flutter shut, her grip goes limp, and a soft, rhythmic snore vibrates right against your collarbone.",
+        "Trying to wriggle gently out from under her lush arm, you knock over the Zinfandel straight onto your own jeans, trip over her brass poker, and limp out to your car smelling like cheap Merlot and unfulfilled lust."
       ],
-      "title": "Starter-Blocked by Carmen Reyes-Cole!"
+      "title": "Defeated by the 9:30 PM Fireplace: Carmen Reyes-Cole"
     },
     "good": {
       "paragraphs": [
-        "After bold Zinfandel in Oakland, Carmen brought you back to her warm bungalow and kissed you deep and slow in the hallway before the lights even came on. She slipped off her plum wrap top, guided your mouth onto her soft, heavy breasts, and rocked her lush hips eagerly against your thigh.",
-        "Pushing her floral sundress up her wide hips, you settled between her thick thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came shuddering against your mouth. Then she pulled you flush beneath her and returned the favor with warm tenderness.",
-        "Small flaw: halfway through your climax, a raccoon rattled the compost bin right outside the deck window. Still, a richly comforting, hot B+ evening."
+        "FIVE STARS (5/5) — Thought a 57-year-old bakery owner who wakes up at 4 AM might be too wholesome for my filthy mind. I have never been happier to eat my own words.",
+        "Turns out thirty years of kneading brioche gives Carmen Reyes-Cole the strongest, gentlest fingers in the East Bay. Once she got me naked on her redwood-scented sheets, she worked my clit and curled two skilled fingers deep inside my wet pussy with a steady, rhythmic stamina that made me soak her mattress twice before midnight.",
+        "Returning the favor between her lush, soft thighs was pure heaven—she moans like a jazz singer and wakes you up with warm almond croissants and French press coffee. Book your table immediately."
       ],
-      "title": "Zinfandel & Curves with Carmen Reyes-Cole!"
+      "title": "Five-Star Baker's Hands: Carmen Reyes-Cole"
     },
     "great": {
       "paragraphs": [
-        "Carmen cleared her whole Sunday in Oakland, starting with cold brew under the redwood trees before carrying you straight into her sun-drenched bedroom. Naked on crisp linen sheets, she kissed every inch down your neck, breasts, and stomach with unhurried warmth.",
-        "She parted your thighs and ate your pussy out deeply until your back bowed off the pillows and you came gasping into her curls. Reversing roles, you buried your face between her lush, soft thighs and licked and fingered her relentlessly through two rolling orgasms.",
-        "You dozed off tangled together while afternoon Bay breeze rustled the lemon leaves outside."
+        "8:15 AM: You wake up naked in a sunbeam with flaky almond croissant crumbs on your collarbone and Carmen's warm laugh echoing from the kitchen, trying to piece together how a quiet wine date turned into the best night of your year. 10:00 PM last night: One bottle of Zinfandel on the deck had already turned into her sliding her skilled fingers under your skirt while the redwoods swayed overhead.",
+        "11:45 PM last night: Naked in her king bed, her soft, generous curves pinned you to the mattress as she licked your pussy slow and thorough until your toes curled and you came crying her name. Then you slipped on a harness, knelt behind her plush hips, and fucked her deep and steady while her silver curls brushed your chest and she begged for more.",
+        "8:30 AM: She glides back into the bedroom naked with two steaming mugs of French press, kisses your bruised lower lip, and winks that the bakery can survive one morning without her."
       ],
-      "title": "Oakland Redwood Bliss with Carmen Reyes-Cole!"
+      "title": "Croissant Crumbs and Sunrise with Carmen Reyes-Cole"
     },
     "murdered": {
       "paragraphs": [
-        "After late wine in Oakland, Carmen led you into her bakery's quiet walk-in proofing room to show off tomorrow's croissant racks. Pushing you gently onto a stack of heavy flour sacks, she peeled off your top and traced her warm tongue down between your thighs until your knees went weak.",
-        "Just as her skilled mouth brought you hovering right at the crest of release, you carelessly joked that pastry chefs basically just thaw frozen dough and sprinkle sugar on top.",
-        "Carmen stopped dead, stood up smoothly, and whipped a heavy stainless spiral-mixer dough hook around your wrists before cranking the walk-in blast freezer door locked behind her. Permanently eliminated from Swipah!"
+        "\"Drink up, darling—this Zinfandel is my private reserve, and I only open it for special company,\" Carmen purrs across her candlelit Oakland kitchen, her silver curls framing a warm, disarming smile. Half a glass in, she's kissing you slow against the redwood cabinets and sliding her skilled fingers deep inside your wet pussy until your knees buckle.",
+        "You're boneless and glowing in her bed when she hands you the rest of the glass to sip in the afterglow. Only as your tongue goes thick and the ceiling tilts sideways do you catch the bitter almond bite beneath the dark fruit—realizing too late that every flirty message, every cozy detail was a rehearsed lure.",
+        "Carmen strokes your cheek with chilling tenderness as your breathing stops, calmly clearing the wineglasses before wheeling you out to the bakery's industrial deck oven before the 4 AM shift. You're pronounced deceased—reduced to ash and eliminated from Swipah."
       ],
-      "title": "Flash-Chilled by Carmen Reyes-Cole..."
+      "title": "Private Reserve Poison by Carmen Reyes-Cole"
     }
   }
 };

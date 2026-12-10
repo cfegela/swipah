@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for jax-nova
+// Bespoke Swipah date recaps for jax-nova
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "It started badly when Jax DM'd his Spotify link before saying hello, and got worse when he kept his sunglasses on indoors at 2am inside his dimly lit Basement Studio. Still, you slipped out of your dress and waited on the futon, hoping his bedroom game beat his wardrobe.",
-        "Instead of touching you, the Soundcloud Trap DJ spent twenty minutes bragging that he paid $800 for his ripped jeans and tweaking a snare drum. When you tugged his waistband, he literally shushed you so you could \"absorb the post-industrial ambient trap dubstep texture.\"",
-        "Mid-foreplay, he handed you his phone to make sure you saved his upcoming drop, completely ignoring your bare breasts right in front of his face. Bone-dry and deeply irritated, you yanked your panties back on, stole his aux cord, and ghosted into the night."
+        "\"Wait—don't touch my waist until the 808 hits measure sixteen,\" Jax Nova snaps, pausing mid-kiss in his basement studio while still wearing indoor mirror shades at two in the morning. You blink up from his velvet futon, panties already hooked around one ankle.",
+        "Before you can laugh it off, he grabs his laptop, pulls up an Ableton project titled 'POST-INDUSTRIAL SEDUCTION v4', and announces that he only orgasms in 140 BPM half-time so his aura stays synced with his upcoming Soundcloud drop. He actually puts a metronome click-track on the studio monitors and starts counting you in.",
+        "You yank your jeans back up over your hips before measure four, step over his $800 ripped denim on the floor, and climb the basement stairs while he begs you to at least pre-save his EP."
       ],
-      "title": "Aux-Blocked and Stranded by Jax Nova"
+      "title": "Metronome Killjoy with Jax Nova"
     },
     "good": {
       "paragraphs": [
-        "After sneaking you onto the warehouse rave guest list, Jax invited you back to his Basement Studio to preview his elite playlist curation. One stiff drink later, you were straddling his lap on the mixing chair, sliding your hands under his shirt while ignoring every single red flag.",
-        "Things got a little goofy when your heel caught in the huge tears of his $800 ripped jeans, sending you both tumbling onto a pile of tangled patch cables. Once you kicked the denim off, though, his hands and tongue found all the right spots while a trap beat looped overhead.",
-        "It wasn't quite an 8-hour set, and he bizarrely kept his sunglasses on indoors at 2am the whole time, but he made you climax hard before finishing himself. You left buzzing, slightly bruised from a subwoofer corner, and thoroughly satisfied."
+        "Sub-bass rattles the drywall of Jax's dimly lit basement studio as purple LED strips wash across his soundboard. Honestly, you expected a pretentious DJ lecture, not for him to lift you effortlessly onto his mixing desk and push your thighs wide apart.",
+        "Turns out years of obsessive finger-drumming on an MPC pad translate into absolute sorcery between your legs. His fingers work your soaked pussy in slick, hypnotic rhythms—two deep inside curling right against your g-spot while his thumb flicks your clit in a relentless double-time build that makes your toes curl and your back arch off the faders.",
+        "Right as you shatter around his hand, he unzips, grips your waist, and drives his cock deep into your dripping heat, pounding you against the edge of the desk until you both come breathless over the humming speakers."
       ],
-      "title": "Tangled in Patch Cables with Jax Nova"
+      "title": "Finger-Drumming Sorcery with Jax Nova"
     },
     "great": {
       "paragraphs": [
-        "Jax's free guest list got you past the velvet rope at the hottest warehouse rave in town, and his elite playlist curation had you squirming before midnight. By the time you stumbled into his Basement Studio, your silk dress was already bunched around your hips.",
-        "Throwing caution and mutual red flags to the wind, Jax peeled off his $800 ripped jeans and went down on you against his mixing desk until your knees buckled. You hoisted yourself onto the studio futon, pulled him inside you, and rode his cock straight through a filthy, bass-rattling marathon.",
-        "Hours later, still flushed and breathless in nothing but his oversized hoodie, you curated the morning-after queue using full aux cord privileges. Mixing pleasure and chaos until sunrise with a Soundcloud Trap DJ somehow turned out to be perfection."
+        "Your thighs are sore, your lipstick is smudged across Jax Nova's collarbones, and neither of you has any idea how your bra ended up dangling from his studio mic arm—which means last night was a ten out of ten.",
+        "Piecing it backward through the haze: skipping the warehouse rave line straight to the VIP green room, his mouth hot on your breasts in the back of the Uber, and stumbling down into his basement studio where he tore off his ridiculous sunglasses and worshipped your pussy like his life depended on it. He fucked you twice on the soundproofed rug and a third time bent over the leather couch, slapping your ass hard while his cock stretched you open and pulled loud, filthy screams from your throat.",
+        "Now he hands you a cold Gatorade from his mini-fridge, grins sheepishly without the DJ persona, and asks if you want to test out the new mattress before noon."
       ],
-      "title": "Muse Mode Unlocked with Jax Nova"
+      "title": "Bra on the Mic Arm with Jax Nova"
     },
     "murdered": {
       "paragraphs": [
-        "After tearing up a warehouse rave on his free guest list, Jax lured you down to his Basement Studio, whispering that his biggest drop was dropping soon. You slipped out of your dress and straddled his lap in lace lingerie, eagerly playing the part of his midnight muse.",
-        "He tossed his $800 ripped jeans aside, kept his sunglasses on indoors at 2am, and kissed down your chest while promising a climax that would literally rattle your soul. Too horny to question the industrial-sized subwoofers surrounding the mattress, you begged him to crank the volume.",
-        "The second his post-industrial ambient trap dubstep drop hit peak resonance at 185 decibels, the acoustic shockwave shattered every beer bottle in the room and launched you straight through the drywall into the next zip code. You were tragically eliminated from Swipah!"
+        "POLICE INCIDENT REPORT #882-B: Victim was lured to a private 'listening session' at Jax Nova's basement studio after matching on Swipah. Security footage shows the victim smiling and accepting a neon-blue cocktail spiked with synthetic sedative at 11:02 PM.",
+        "Audio recovered from the studio hard drive reveals forty minutes of intense, consensual sex on the mixing console—Nova's cock pounding the victim until she climaxed loudly—all secretly routed through a live condenser microphone to capture 'authentic vocal stems.'",
+        "At 12:18 AM, the sedative peaked; Nova sealed the soundproof booth and cranked his industrial sub-bass rig to lethal decibels to mask the victim's final breaths. Victim was recovered deceased behind the acoustic foam and officially eliminated from Swipah."
       ],
-      "title": "Blown Away by the Drop with Jax Nova..."
+      "title": "Vocal Stems & Foul Play: Jax Nova"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Jax got you onto the warehouse rave guest list, which felt promising until he refused to remove his sunglasses indoors at 2am. Back at his Basement Studio, you kissed his neck and reached for his fly, only for your knuckles to get snagged for five agonizing minutes on the frayed threads of his $800 ripped jeans.",
-        "Right as you finally got both of your boxer briefs pushed down, Jax killed the mood entirely. He slapped your hand away from his dick, grabbed his laptop, and insisted you listen to an unmastered forty-five-minute track of \"post-industrial ambient trap dubstep\" while staring dead-eyed behind dark lenses.",
-        "When he paused mid-makeout to ask if you'd opened the Spotify link he DM'd you three days ago and rated his snare EQ, your erection vanished into another dimension. You zipped your jeans, revoked his aux cord privileges, and bolted for late-night tacos alone."
+        "You should have bolted the second Jax Nova tried to barter his Soundcloud follower count for VIP bottle service—instead you stood there mortified while he climbed onto the warehouse bar top in $800 ripped jeans.",
+        "Refusing to leave until the resident DJ played his unreleased 'ambient trap dubstep' track, Jax yanked the club's aux cord mid-set, tripped backward into a pyramid of plastic cups, and screamed at a 260-pound bouncer that nobody in this city understands sonic architecture.",
+        "Security marched him straight onto the wet alley pavement while he tried to hand them QR code stickers, leaving you hiding behind a potted palm and quietly calling a solo Lyft home."
       ],
-      "title": "No Aux Cord, No Nut with Jax Nova"
+      "title": "Aux-Cord Meltdown with Jax Nova"
     },
     "good": {
       "paragraphs": [
-        "Jax hit you with his Spotify link in his very first DM, so you already knew his ego was loud. Still, his elite playlist curation set a surprisingly hot mood back at his Basement Studio, and soon you two were stripping off your shirts and grinding hard on his studio futon.",
-        "He kept his sunglasses on indoors at 2am like a total dork, and your elbow knocked over a MIDI cable mid-stroke, looping a bizarre air-horn sample across the speakers. Thankfully, once you two got down to trading enthusiastic blowjobs and rubbing dicks together, the rhythm carried you both home.",
-        "You both finished sweaty, breathless, and laughing over the absurdly loud 808 loop still thumping from his monitors. Ignoring the obvious red flags paid off for one goofy, satisfying night—though you definitely grabbed the aux cord before letting him drive you home."
+        "Shoving you gently out of the rain and into his cluttered basement studio, Jax trips over a tangle of XLR cables and lands squarely on top of you on his plush studio rug. You're both laughing so hard his indoor sunglasses finally slide off—and underneath them, his dark eyes go wickedly intense.",
+        "He kisses you hard, grinding his stiffening cock against your thigh before yanking your joggers down and taking your dick deep into his throat. His lips stay tight and wet, bobbing with surprising hunger while his fingers tease your hole until you're groaning into the acoustic foam.",
+        "Flipping him onto his back, you slick up and sink your cock deep into his tight ass, holding his ankles over your shoulders as you pound him fast and filthy until he shoots across his own stomach and pulls you over the edge."
       ],
-      "title": "Bass-Boosted Blowjobs with Jax Nova"
+      "title": "Tangled Cables, Filthy Finish with Jax Nova"
     },
     "great": {
       "paragraphs": [
-        "Using his free guest list to a packed warehouse rave turned into the ultimate aphrodisiac. Between strobe lights and Jax's elite playlist curation, you two were grinding bulges together in a dark VIP corner before bolting back to his Basement Studio to properly unleash the tension.",
-        "Once the door locked, Jax ditched his $800 ripped jeans and dropped to his knees, sucking your cock like a starving man before pulling you onto the studio couch. You flipped him over, rimmed him silly, and pounded him deep in sync with an unreleased 8-hour trap mix.",
-        "Sweat-drenched and shamelessly tangled in acoustic foam blankets, you traded filthy compliments and another sloppy morning round before noon. Ignoring every single red flag together felt downright transcendent—pure 10/10 Soundcloud Trap DJ decadence."
+        "★★★★★ 5/5 STARS — \"Went for one pre-rave drink in Jax's basement studio Friday night, did not resurface until Sunday at 4 PM. Would get trapped in his sub-bass bunker again.\"",
+        "\"Pros: Zero chill in the absolute best way. The guy rims like he's trying to win a Grammy, rides my cock with terrifying hip stamina, and flipped me over his studio bench at 3 AM to fuck my hole so deep I forgot my own zip code. Four rounds Saturday, two more Sunday morning between leftover Thai food.\"",
+        "\"Cons: My ass is wrecked, I missed two family texts, and I'm now emotionally attached to a man who owns three pairs of indoor sunglasses. Elite playlist curation, even better dick.\""
       ],
-      "title": "8-Hour VIP Bang Set with Jax Nova"
+      "title": "Five-Star Bunker Weekend with Jax Nova"
     },
     "murdered": {
       "paragraphs": [
-        "\"Come be my muse for an 8-hour marathon,\" Jax purred, leading you into his soundproofed Basement Studio. Within ten minutes, you were both down to boxer briefs on his leather sofa, trading filthy kisses and pressing your hard cocks together while strobe lights pulsed overhead.",
-        "Wearing his sunglasses indoors at 2am, Jax whispered that he wanted to hook your ankles into his \"bass-reactive\" stage rig for an unforgettable climax. Horny and dangerously oblivious to every red flag, you grinned and let the Soundcloud Trap DJ work his magic.",
-        "The moment he slammed his laptop to launch his unreleased drop, sparks erupted from a bootleg fog machine wired straight into his subwoofer amp. Ten thousand volts surged through the rig, frying your naked ass like a defective rave glowstick. Permanently eliminated from Swipah!"
+        "Neon purple glow hums across the soundproof walls of Jax's basement studio while you catch your breath on his leather couch, your ass pleasantly sore from him pounding your hole to a filthy, shuddering finish.",
+        "Slipping barefoot into the back storage closet to grab your boxers, you nudge a rolling flight case open—and freeze at the sight of six missing local club promoters' IDs pinned beside a jar of clear liquid and a pair of heavy zip-ties. A tiny red recording light blinks right above your head.",
+        "Before you can lunge for the stairs, Jax steps into the doorframe with his indoor shades back on, calmly drops a heavy studio subwoofer directly onto your skull from the overhead shelf, and sighs that you ruined his mastering session. You're dead on the concrete floor—officially eliminated from Swipah."
       ],
-      "title": "Fried on the Bass Rig by Jax Nova..."
+      "title": "Wrong Flight Case at Jax Nova's Studio"
     }
   }
 };

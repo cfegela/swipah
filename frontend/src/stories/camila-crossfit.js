@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for camila-crossfit
+// Bespoke Swipah date recaps for camila-crossfit
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Dinner in East Austin went downhill the second Camila squeezed your handshake, scoffed at your forearm grip strength, and whipped out a pocket digital scale to weigh her ribeye down to the half-gram. Still, you held out hope when she invited you back to her place—assuming your hard-on under the table meant you'd at least score some cardio.",
-        "Wrong. As soon as you unbuttoned her jeans and tried pulling her toward the bedroom, Camila glanced at your fitness watch and gasped in disgust. \"Sixty-eight bpm resting?\" she snapped, batting your hand off her tit. \"That indicates cardiovascular weakness—how the hell are you supposed to spot my 260-pound back squat?\" Suddenly, she demanded twenty strict pushups on the rug to \"earn foreplay.\"",
-        "Sweating bullets and panting by rep twelve with a rapidly shriveling boner, you failed to hit chest-to-floor depth. Camila shook her head in quiet disappointment, logged three almonds into her phone, and calmly sent you home with a foam roller instead of a blowjob. Mortified, sore, and bone-dry."
+        "Chalk dust hangs thick in the humid East Austin air as Camila Reyes locks the roll-up door of her CrossFit box and shoves you backward onto a stack of padded plyo boxes. Her thighs are rock-solid around your waist, your cock is already throbbing against her spandex shorts, and she's biting your collarbone like a starving wolf.",
+        "Right as you slide a hand into her sports bra and pinch her hard nipple, the side door bangs open and her meathead training partner, Bryce, stomps in yelling about needing a midnight spot for a 400-pound deadlift. Instead of kicking him out, Camila's eyes light up, she hops off your lap, and starts barking form cues while you sit half-naked on a foam mat.",
+        "Forty minutes later, Bryce is still grunting through reps, Camila is logging his splits on a whiteboard, and you quietly zip your jeans and slip out to your car smelling like magnesium chalk and shattered pride."
       ],
-      "title": "Macro-Blocked and Heart-Rate Shamed by Camila Reyes"
+      "title": "Spot-Blocked at Midnight with Camila Reyes"
     },
     "good": {
       "paragraphs": [
-        "After surviving a sweaty ten-mile trail run around East Austin without Camila breaking stride once, you followed her home for a \"recovery ice bath\" that instantly turned X-rated. Stripping down beside the backyard plunge tub, you spent twenty freezing, thrilling minutes sucking her hard nipples and fingering her underwater before your balls practically retreated into your chest.",
-        "Sprinting indoors dripping wet, you tackled her onto a leather sofa already coated in lifting chalk. Camila gripped your shaft with calloused Olympic-lifter precision, sank down onto your hard dick, and rode you relentlessly until the cushions squeaked like dying seals. The tiny hiccup? Mid-thrust, you grabbed her chalk-covered ass and left two massive bright-white handprints across both your chest and her antique rug.",
-        "Neither of you cared enough to pause—she kept slamming down until you blew your load deep inside her and she came shuddering right after. Sure, your dick looked like it had been powdered for a gymnastics meet, but she gave you a killer deep-tissue leg rub afterward. Worth every smudge."
+        "Do not let the bone-crushing handshake fool you—getting pinned under Camila Reyes is the best cardio you'll ever survive. Dinner starts rough when she pulls out a pocket scale to weigh her ribeye to the half-gram, leaving you convinced you're about to be graded on your resting heart rate.",
+        "Back at her bungalow, though, she offers a quick deep-tissue shoulder rub that turns filthy in ninety seconds flat. Her strong hands knead right down your spine until she flips you over, yanks your jeans down, and takes your hard cock deep in her mouth with relentless, athletic rhythm.",
+        "When she climbs on top and sinks her wet pussy onto your shaft, her thighs grip your hips like a vise while she rides you breathless. You bury your face between her sweaty breasts as she slams down faster, shuddering around you in a loud climax that leaves your legs shaking for an hour."
       ],
-      "title": "Chalk Dust and Climax with Camila Reyes!"
+      "title": "PR in the Bedroom with Camila Reyes"
     },
     "great": {
       "paragraphs": [
-        "Camila met you outside her East Austin CrossFit box after locking up for the night, casually hoisting your gym bag and fourteen whole-food groceries in one trip like it was nothing. When your calloused hand gripped hers firmly enough to pass her forearm test, her eyes flashed pure hunger and she dragged you straight onto the rubber gym mats.",
-        "First came a deep-tissue massage on your shoulders that turned into her straddling your lower back, stripping off her sports bra, and backing her sculpted ass right onto your throbbing cock. Soon you were fucking her hard against the chalk-dusted plyo box, her tits bouncing and chalk clouds swirling off your thighs while she growled dirty encouragement like you were hitting a 260-pound back squat PR.",
-        "After shattering her headboard—and nearly your hips—with three relentless rounds, Camila collapsed across your chest, grinning while your resting heart rate finally dipped back toward 52 bpm. She rubbed out your sore calves, kissed your neck, and promised tomorrow's recovery day meant trail runs, ice baths, and eating her pussy for breakfast. Pure 10/10 perfection."
+        "One post-workout mezcal on East Sixth turns into Camila dragging you through her front door by your belt loops and stripping you naked before the lock even clicks. She drops straight to her knees, grips your ass with calloused hands, and sucks your cock so hard your knees buckle against the doorframe.",
+        "You lose all track of the clock after that—pounding her dripping pussy against the kitchen counter at midnight, licking her clit until she screams into a throw pillow at three, and waking up Saturday afternoon only for her to straddle your face before you can even blink. Even her backyard ice bath turns into a dare that ends with you warming her up from behind on the cedar deck.",
+        "By Sunday evening, thirty-eight hours have vanished, your thighs are bruised from her grip, and she's already tossing you a protein shake while grinning that you might actually be strong enough to keep around."
       ],
-      "title": "A New Bedroom PR with Camila Reyes!"
+      "title": "Thirty-Eight Hours of Cardio with Camila Reyes"
     },
     "murdered": {
       "paragraphs": [
-        "Camila lured you back into her closed East Austin gym at midnight, promising a filthy post-workout quickie if you'd help her load one final heavy set first. Naked from the waist down, she straddled your lap on the weight bench, grinding her dripping pussy over your rock-hard cock until you agreed to literally anything she asked.",
-        "\"Lie back on the bench, babe—let's see what happens when you spot me,\" she purred, locking your wrists to the steel uprights with heavy lifting straps before mounting your dick reverse-cowgirl. You were moaning uncontrollably, thrusting up into her tight heat, completely distracted as she reached above your head and unhooked the safety pins on a loaded barbell.",
-        "\"PR or ER, sweetheart,\" Camila grinned darkly, leaning forward to kiss your jaw right as 260 pounds of cold iron Olympic plates plummeted straight onto your ribcage. Your final gasp sounded suspiciously like a blown gasket as she logged the lift in her macro app. Permanently eliminated from Swipah!"
+        "\"Don't tap out yet—my heart rate's barely over one-twenty,\" Camila purrs, bracing her palms on your chest as she grinds her soaked pussy down onto your cock at a blistering pace. You grip her sculpted hips, thrusting up deep until she cries out and collapses sweaty and laughing onto your ribs.",
+        "Still buzzing in the afterglow, you wander naked into her garage recovery room looking for cold water and crack open the chest freezer she keeps beside her ice bath. Staring back at you from beneath bags of frozen berries is the neatly vacuum-sealed head of the rival gym owner who vanished from South Congress last spring.",
+        "A heavy forty-five-pound bumper plate whistles through the air before you can even inhale, cracking cleanly into the back of your skull. Camila wipes the chalk from her knuckles, logs your body weight on her clipboard, and calmly clears space in the freezer—officially dead and eliminated from Swipah."
       ],
-      "title": "Spotted Straight to the Morgue by Camila Reyes..."
+      "title": "Cold Plunge Closure by Camila Reyes"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Your East Austin date started with a warning sign when Camila gripped your hand across the brunch table, frowned at your wrist, and muttered that your forearm strength needed \"serious rehab.\" Things somehow got worse when she pulled out a jeweler's scale to weigh her egg whites down to the half-gram while checking her watch every three minutes.",
-        "Hoping the bedroom would salvage the afternoon, you followed her home and pushed her onto the chalk-covered sofa, kissing down her neck and sliding a hand toward her wet sports shorts. Instantly, Camila grabbed your wrist, checked your fitness tracker, and sneered. \"Sixty-four bpm resting? That's pathetic—you couldn't even survive ten minutes of scissoring without cramping up.\"",
-        "Instead of unclasping your bra, she tossed you a heavy hand-gripper and told you to hit fifty reps before she'd let you near her clit. Twenty agonizing squeezes later, your forearm gave out, your pussy went completely dry, and Camila ushered you out to go \"fix your macros.\" Brutally humbling."
+        "Two minutes into Camila convincing you to try her backyard cold plunge naked under the Austin stars, your nipples could cut glass and her tongue is already tracing down your shivering collarbone. She lifts you effortlessly out of the tub, kisses you breathless, and backs you toward the patio French doors.",
+        "Only problem: the heavy latch clicked shut behind you when you stepped out, her phone is charging on the kitchen island, and the spare key is buried somewhere under forty pounds of decorative river rock. What starts as giggling quickly turns into two soaked, naked women furiously digging through wet gravel while mosquitos feast on your bare asses.",
+        "When a neighbor flips on a floodlight and asks if he needs to call animal control, Camila vaults the fence in a borrowed beach towel while you huddle behind a potted agave, completely out of the mood and praying for an Uber."
       ],
-      "title": "Out-Gripped and Half-Grammed by Camila Reyes"
+      "title": "Locked Out and Shivering with Camila Reyes"
     },
     "good": {
       "paragraphs": [
-        "You barely made it through the door after helping Camila haul groceries—well, watching her effortlessly carry all fourteen bags in one trip while you carried the ice—before she pinned you against the East Austin kitchen island. Within ninety seconds, your shorts were around your ankles and her tongue was buried eagerly between your thighs.",
-        "Camila hurried to her bedroom closet and returned wearing a serious silicone strap-on harness, grinning like a kid on PR day. She bent you over the chalk-dusted ottoman and fucked you hard and fast, hips snapping with terrifyingly steady Olympic rhythm—right until the ottoman leg buckled under her quad power, dumping both of you onto a pile of kettlebells mid-climax.",
-        "Laughing so hard she nearly pulled a hamstring, Camila simply dragged you onto the floor mat and finished eating you out until your vision went white. You left with a weird bruise on your hip and white chalk all over your black leggings, but hey—best cardio you've had all year."
+        "\"Wait—don't drop the avocados, I've got all fourteen bags!\" Camila laughs as you try to prove you can haul her Trader Joe's run in one trip, immediately tripping over a kettlebell in her hallway and sending organic limes rolling everywhere.",
+        "She catches you cleanly around the waist before you hit the hardwood, her laugh dropping into a husky growl as she presses your back against the wall and kisses the smirk right off your mouth. Before you can even kick off your sneakers, she lifts you onto her dining table, peels your leggings down, and buries her face between your thighs.",
+        "Her tongue works your clit with fierce, focused stamina while two strong fingers curl deep inside your wet pussy until you're arching off the wood and soaking her chin. Returning the favor on the living room rug, you lick and stroke her until her powerful thighs clamp around your ears in a loud, trembling finish."
       ],
-      "title": "Chalk, Groceries, and Strap-On Bliss with Camila Reyes!"
+      "title": "Spilled Limes, Wrecked Sheets with Camila Reyes"
     },
     "great": {
       "paragraphs": [
-        "Most dates complain halfway up one East Austin hill, so when you matched Camila stride-for-stride and flashed calloused hands from the rock gym, she practically tore your sports bra off before the front door clicked shut. Effortlessly lifting you against the foyer wall by your thighs, she devoured your mouth with dizzying strength.",
-        "Camila put every ounce of her Olympic weightlifter core to filthy use. She dropped you onto the chalk-dusted couch, slid two calloused fingers deep inside your pussy while flicking your clit with her tongue, and didn't stop until your thighs shook like jelly. Then you flipped her onto her back, pressed your breasts tight against hers, and ground hard until you both screamed.",
-        "After three rounds that left chalk handprints from headboard to baseboards, Camila worked every knot out of your lower back with a god-tier deep-tissue massage. Resting her cheek on your chest, she smiled at your 51 bpm pulse and declared you officially worthy of spotting her 260-pound squat. Absolute 10/10."
+        "Voice note to your best friend at 9:42 AM: \"Girl, stop whatever you're doing because Camila Reyes just ruined me for mortal women. We didn't even make it past her foyer before she tore my blouse open, sucked my tits like she was training for Nationals, and dropped me onto her couch.\"",
+        "\"She ate my pussy until I literally saw the face of God, then strapped on this sleek black harness and folded me in half over the armrest. I swear her core strength is illegal—she pounded into me for forty straight minutes while gripping my throat and whispering filthy praise until I came so hard I pulled a hamstring.\"",
+        "\"I'm currently naked on her porch drinking iced coffee while she foam-rolls my calves and asks if I want round four before brunch. Cancel my whole week, I live in East Austin now.\""
       ],
-      "title": "Olympic-Grade Orgasms with Camila Reyes!"
+      "title": "Voice Note from East Austin: Camila Reyes"
     },
     "murdered": {
       "paragraphs": [
-        "After a brutal ten-mile trail run through East Austin, Camila promised a steaming deep-tissue massage followed by hot ice-bath sex back at her gym's recovery suite. Naked and aching in the best way, you let her knead oil into your shoulders before sliding down to eat her pussy right on the tiled bench.",
-        "Gasping as your tongue worked her clit, Camila grabbed a fistful of your hair, pulled you dripping wet into the outdoor stainless-steel plunge tub, and straddled your lap underwater. Pressing her breasts hard against yours, she ground her slick pussy down onto your clit while wrapping those steel-cable forearms playfully around your throat.",
-        "\"PR or ER, babe—let's test that resting heart rate,\" she whispered against your ear, locking the insulated cryo-lid shut over your head with effortless weightlifter strength. Too bad she dialed the chiller to minus-twenty and casually wandered inside to log her protein macros. Your heart rate hit a crisp zero bpm. You were tragically eliminated from Swipah!"
+        "TRAVIS COUNTY MEDICAL EXAMINER — INCIDENT REPORT #4418: Subject was last seen entering the East Austin residence of Camila Reyes at 9:10 PM following dinner. Witness texts sent by subject at 10:45 PM described 'the best tongue and strap-on session of my entire life' and 'a woman who could bench-press me to heaven.'",
+        "According to smart-watch telemetry recovered at the scene, subject's heart rate peaked at 168 bpm during multiple consecutive climaxes before dropping steadily during a shared post-coital recovery shake prepared by Reyes. Toxicology subsequently detected a lethal dose of veterinary tranquilizer blended cleanly into the whey protein.",
+        "Reyes calmly loaded the unconscious subject into her backyard chest freezer, later informing responding detectives that anyone whose resting heart rate exceeded 60 bpm was 'biologically obsolete.' Subject is pronounced deceased and permanently removed from Swipah."
       ],
-      "title": "Submerged in Recovery with Camila Reyes..."
+      "title": "Coroner's File #4418: Camila Reyes"
     }
   }
 };

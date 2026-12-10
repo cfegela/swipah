@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for violet-vintage-revival
+// Bespoke Swipah date recaps for violet-vintage-revival
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Your Hawthorne dinner with Violet Montgomery stalled instantly when she demanded the waiter flip over your table's chairs to verify authentic Herman Miller stamps. Once she confirmed they were cheap reproductions, she spent forty furious minutes ranting about particle board insults instead of flirting back.",
-        "Hoping a nightcap at her loft would spark some heat, you nervously set your beer bottle on an antique Danish teak side table. Violet lunged across the room like a linebacker, screaming about your coaster violation within a five-meter radius while your erection instantly vanished into thin air.",
-        "Any slim chance of a hookup died when she dragged you to her cramped storage unit just to admire seventy vintage lamps she flat-out refuses to sell. You went home blue-balled and exhausted, smelling strongly of handmade linseed oil polish and zero physical affection."
+        "\"Hold on—lift your knee two inches so I can slide this cork under your glass,\" Violet interrupts, freezing mid-kiss on her Hawthorne loft sofa right as your hand finally slips beneath her silk blouse. You laugh it off and reach for her skirt zipper, eager to get her naked before the wine cools.",
+        "Instead, she pulls back, frowns at your belt buckle, and launches into a dead-serious lecture announcing she refuses to have sex on any piece of furniture manufactured after 1964—and insists you move your jeans completely off her vintage Danish teak bench lest the brass rivets leave a micro-scratch.",
+        "By the time she breaks out a jeweler's loupe to check whether your watch strap is authentic mid-century leather, your hard-on has quietly retired for the evening. You politely excuse yourself while she's still buffing an invisible smudge with linseed oil."
       ],
-      "title": "Herman Miller Inspection Flop with Violet Montgomery!"
+      "title": "Coaster Patrol with Violet Montgomery"
     },
     "good": {
       "paragraphs": [
-        "Violet Montgomery charmed you silly in Hawthorne, bragging about thrifting a jaw-dropping luxury living room set for under $250 before dragging you back to her loft. With handmade linseed oil polish perfuming the air, you quickly unbuttoned her dress and pinned her gently against an authentic 1958 Danish teak credenza.",
-        "She dropped to her knees, teasing your hard dick with playful tongue flicks before hopping onto the pristine leather sofa and pulling you deep inside her. Her tits bounced deliciously as you pumped hard, careful not to knock over a single vintage lamp crowding the room.",
-        "Just as you neared a wild finish, Violet paused mid-thrust to slide a coaster under your abandoned whiskey tumbler four meters away, muttering about provenance. Once the mahogany was safe, she pulled you back down and rode you cleanly to a loud, grinning climax."
+        "Warm linseed oil and old cedar scent the cramped back of Violet's cargo van, parked in a dim Hawthorne alley outside an estate sale you never even walked into. Skipping dinner altogether, she pulls the side door shut, shoves you back against a quilted moving blanket, and drops straight onto her knees to unzip your jeans.",
+        "She takes your hard cock deep between her painted lips, bobbing eagerly between two bubble-wrapped 1958 credenzas while her fingertips dig into your thighs. Barely pausing for air, she hikes her wool skirt over her waist, climbs onto your lap, and sinks her dripping pussy all the way down onto your shaft.",
+        "Gripping her hips as the van springs creak rhythmically in the dark, you thrust up into her until she bites your shoulder to muffle a breathless orgasm and milks you completely dry. Who needs a reservation when you have cargo space?"
       ],
-      "title": "Mid-Thrust Coaster Rescue with Violet Montgomery!"
+      "title": "Back-of-the-Van Quickie with Violet Montgomery"
     },
     "great": {
       "paragraphs": [
-        "After Violet Montgomery sweetly grilled your Hawthorne waiter about original Herman Miller chair stamps, her playful smirk promised an unforgettable night. Back at her loft, the warm aroma of handmade linseed oil furniture polish mixed with pure heat as she pushed you onto her thrifted luxury couch and unzipped your jeans.",
-        "Violet treated your cock like a priceless museum artifact—stroking, sucking, and licking every inch with archival devotion before straddling your lap to ride you raw and breathless. You gripped her hips, kissing her neck and squeezing her tits until she screamed your name against the wall.",
-        "Spent and grinning like maniacs, you collapsed beneath the warm glow of thirty glowing vintage lamps while she traced your chest and recited the exact provenance of her bedframe. You left the next morning exhausted, worshipped, and forbidden from ever buying IKEA again."
+        "8:00 PM: Cocktails at a dimly lit Hawthorne lounge, where Violet slides her stockinged heel up your inner thigh under the table while whispering filthy things between critiques of the bar's knockoff stools. 10:30 PM: She unlocks her dimly lit storage unit packed with glowing vintage lamps, backs you against a velvet chaise, and pulls your stiff cock straight into her mouth.",
+        "11:15 PM: Still inside the amber-lit unit, you flip her over the padded armrest, peel her panties down, and bury yourself deep inside her soaked pussy—pounding her with steady, breathless rhythm while brass lampshades rattle softly overhead until she screams your name.",
+        "1:45 AM: Back at her loft, you eat her out slow on the woven wool rug until her thighs clamp around your ears, then let her ride you straight through sunrise. Easily the finest archival marathon in Portland."
       ],
-      "title": "Archival-Grade Fucking with Violet Montgomery!"
+      "title": "Three-Stop Mid-Century Marathon with Violet Montgomery"
     },
     "murdered": {
       "paragraphs": [
-        "Things got wildly electric in Violet Montgomery's Hawthorne loft after she showed off her $250 thrifted living room score. Intoxicated by handmade linseed oil polish and reckless lust, you stripped naked and bent her over an authentic 1958 Danish teak credenza, driving your hard cock deep inside her from behind.",
-        "Moaning wildly, you reached out to steady yourself against a nearby table—accidentally knocking your sweaty water glass onto raw walnut without a coaster. Violet gasped in icy rage, clinching tight and snarling, \"That's an unforgivable insult to my ancestors!\"",
-        "Mid-thrust, she grabbed a jagged, weighted brass tripod from her unsellable vintage lamp hoard and drove it straight through your ribcage, leaving you impaled like an off-brand IKEA floor display. She then wiped down the teak with linseed oil and listed your watch on eBay. Eliminated from Swipah!"
+        "9:05 AM Group Chat (from your best friend): \"WAIT STOP EVERYTHING—DID YOU GUYS JUST SEE THE PORTLAND LOCAL NEWS?! That vintage furniture curator our friend went home with last night? Their last text to me at midnight was 'She's riding my dick naked under a giant 1958 brass chandelier, pray for me.'\"",
+        "\"Apparently she rewired the sixty-pound Sputnik fixture herself with period-authentic cloth cord and zero grounding. Right as they both climaxed on the daybed below it, the antique ceiling mount snapped, sending a live brass spear straight down onto our friend's skull.\"",
+        "\"Firefighters said the loft smelled like linseed oil and burnt ozone—pronounced dead on the Danish rug before the paramedics even climbed the stairs. Rest in peace to a real one, officially eliminated from Swipah.\""
       ],
-      "title": "Impaled for a Water Ring by Violet Montgomery!"
+      "title": "Sputnik Chandelier Incident: Violet Montgomery"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Dinner in Hawthorne with Violet Montgomery went sideways before the menus arrived when she dropped to her hands and knees to inspect the dining chair undersides for manufacturer stamps. When the waiter admitted they were reproduction mid-century knockoffs, Violet audibly gagged and accused the restaurant of insulting her ancestors.",
-        "Back at her loft, things didn't get any hornier. You set your cocktail down on a vintage credenza for two seconds, and Violet shrieked about your lack of a coaster within a five-meter radius—killing your buzz faster than particle board furniture kills her libido.",
-        "When you tried steering her toward the bedroom, she got distracted organizing her hoarded storage unit of unsellable vintage lamps and lecturing you on 1958 Danish teak provenance. You left completely unsatisfied, smelling faintly of handmade linseed oil polish and deep, unfulfilled sexual frustration."
+        "Never invite Violet Montgomery to a trendy Hawthorne bistro without verifying the seating provenance first. Ten minutes into your first Negroni, things are delightfully flirty—until she notices a subtle curve on her chair leg, drops completely to her hands and knees under the tablecloth, and flips her seat upside down to inspect the underside.",
+        "Rising with furious eyes, she confronts your bewildered waiter at full gallery volume, calling the restaurant's dining set 'blasphemous particleboard knockoffs masquerading as Herman Miller' and demanding to see the owner's invoice while neighboring tables stare in stunned silence.",
+        "When the manager politely asks you both to settle your check and leave, Violet is still lecturing the busboy about mid-century joinery. You slip out the side door alone, grateful you didn't invite her back to your IKEA-furnished apartment."
       ],
-      "title": "Coaster Violation Disaster with Violet Montgomery!"
+      "title": "Table-Flipping Provenance Fit: Violet Montgomery"
     },
     "good": {
       "paragraphs": [
-        "After Violet Montgomery impressed you in Hawthorne by thrifting an entire luxury mid-century lounge setup for under $250, the two of you headed back to her loft. The handmade linseed oil polish smelled incredible, and soon you were passionately making out beside an authentic 1958 Danish teak credenza.",
-        "Things got wonderfully spicy once you slipped off her vintage jumpsuit. You kissed down her stomach and buried your tongue between her thighs, eating her out with eager, swirling strokes while she arched against the cushions and pulled you up to grind your wet pussies together.",
-        "Right as you both approached a slick, breathless climax, Violet gasped—not from your fingers, but because your discarded wine glass was sitting three feet away without a coaster. Once you slid a cork disc underneath it, she grinned, dropped straight between your legs, and finished the job cleanly."
+        "2:15 PM: Rain drums gently against Violet's tall Hawthorne loft windows while she rubs warm, fragrant linseed oil into a teak tabletop and pours two spiced whiskeys. No rush, no pressure—just low vinyl jazz and her sharp, teasing smile as she pulls you onto the deep velvet sofa.",
+        "4:00 PM: Lazy kissing melts into peeling off chunky sweaters and palming each other's bare breasts while rain streaks the glass. Violet eases your jeans down your hips, kisses the hollow of your belly, and circles your swollen clit with unhurried, museum-grade precision.",
+        "5:30 PM: After she licks and fingers you through a long, shivering climax that leaves you gasping into the cushions, you pull her thighs over your shoulders and return the favor until her wet pussy pulses hard against your tongue. Rainy afternoons never felt so filthy."
       ],
-      "title": "Teak & Cork Coaster Foreplay with Violet Montgomery!"
+      "title": "Rainy-Day Linseed & Velvet with Violet Montgomery"
     },
     "great": {
       "paragraphs": [
-        "Violet Montgomery drove 500 miles on a whim for rare Danish teak, yet tonight her wildest road trip was straight down your body in her Hawthorne loft. Surrounded by museum-grade vintage lamps and the warm scent of handmade linseed oil polish, you tore each other's clothes off with ravenous urgency.",
-        "With archival precision, Violet traced every curve of your hips before strapping into a sleek vintage-leather harness and sliding smoothly inside you. You gripped her ass, breasts pressed tight together, grinding hard until both of you shattered into back-to-back, leg-shaking climaxes across her pristine rug.",
-        "Afterward, drenched in sweat and thoroughly worshipped, you sipped chilled champagne—strictly on cork coasters, obviously—while Violet whispered the exact historical provenance of every toy in her nightstand. You woke up tangled in silk sheets, officially promoted to her favorite priceless heirloom."
+        "\"Don't touch the upholstery—just lie back and let me curate you,\" Violet purrs, unlocking a fantasy you didn't even know you had the moment she locks her loft door. Stripping you completely naked onto her restored 1959 daybed, she orders your hands behind your head like a priceless exhibit.",
+        "She takes her time inspecting every inch of your skin with warm lips and teasing teeth, licking down your breasts and lapping at your dripping pussy until you're squirming and begging to break the rules. Then she slides into a sleek leather harness, hooks your knees over her forearms, and drives deep inside you with slow, maddening strokes that escalate into breathless, bed-shaking thrusts.",
+        "Three staggering orgasms later, you flip the script and eat her breathless against the teak headboard—discovering that her strict curator energy is pure rocket fuel behind closed doors."
       ],
-      "title": "Authentic 1958 Ecstasy with Violet Montgomery!"
+      "title": "Curated to Perfection by Violet Montgomery"
     },
     "murdered": {
       "paragraphs": [
-        "After confirming the Hawthorne bistro chairs were genuine Herman Miller originals, Violet Montgomery whisked you back to her loft, smelling intoxicatingly of handmade linseed oil polish. Soon you were naked against her 1958 Danish teak credenza, trading breathless kisses, grinding clits, and digging your nails into her shoulders.",
-        "Wrapped in pure sapphic euphoria, you reached blindly for your water glass on the nightstand—setting it straight onto bare wood without a coaster. Violet froze mid-moan, her eyes darkening in horror as she hissed, \"Within five meters? You're worse than particle board.\"",
-        "Grabbing a heavy brass 1962 sputnik chandelier from her hoarded storage collection, she swung it cleanly into your skull, then lovingly restored your corpse with three coats of glossy polyurethane for her living room display. You are permanently eliminated from Swipah!"
+        "Golden amber glow fills Violet's loft after an unforgettable, sweat-slicked hour of tangled tongues and trembling fingers on her wool rug. Breathless and parched, you reach blindly from the cushions and set your sweating glass of ice water straight down onto her prized 1958 Danish teak credenza—no coaster in sight.",
+        "Violet freezes mid-smile, staring at the faint pale ring blooming across the hand-rubbed wood. Her breath hitches, all warmth drains from her eyes, and she rises silently from the rug without speaking a single word.",
+        "Before you can grab a napkin to wipe it dry, she lifts a heavy, solid-brass 1956 table lamp off the corner and brings the weighted base crashing cleanly across the back of your skull. You collapse dead beside the credenza—eliminated from Swipah over a water stain."
       ],
-      "title": "Bludgeoned by a Sputnik Lamp via Violet Montgomery!"
+      "title": "No Coaster, No Mercy: Violet Montgomery"
     }
   }
 };

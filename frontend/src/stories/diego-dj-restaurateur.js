@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for diego-dj-restaurateur
+// Bespoke Swipah date recaps for diego-dj-restaurateur
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Diego insisted 11:30 PM was an \"early dinner,\" leaving you starving in a Brickell lounge while he spent half an hour kissing every South Beach bouncer on both cheeks. By the time complimentary cava hit your VIP table, your buzz had turned pure homicidal.",
-        "Back at his condo, you still tried to salvage the night, straddling his lap in lacy lingerie while he murmured about his July residency in Ibiza. Just as his hands slid up your thighs, he froze to critique the ambient house tempo and lecture you on why standard espresso kills tapas digestion.",
-        "He spent forty-five minutes meticulously carving paper-thin Iberian jamón instead of touching your clit, then fell asleep on the leather sofa with a churro in his hand. You ordered an Uber at 3 AM, completely dry, frustrated, and questioning every life choice."
+        "Diego Alvarez has you pressed against the velvet wall of his private Brickell lounge, his warm tongue tracing your collarbone while his hand hikes your mini-dress up past your wet panties. Your thighs are practically trembling—right up until a six-foot-five South Beach bouncer bursts through the curtain yelling \"Hermano!\"",
+        "Instead of waving him off, Diego beams, plants a lingering kiss on both of the bouncer's cheeks, and invites him—plus four bottle-service promoters trailing behind—to sample a fresh leg of Iberian jamón right next to the booth. Within sixty seconds, ambient deep house is blasting and a guy named Rico is explaining cryptocurrency to you.",
+        "Diego keeps winking at you over the crowd while slicing ham at 1:30 AM like you're not sitting there half-undressed and furious. You slip past the velvet rope and hail an Uber home solo."
       ],
-      "title": "Starved & Unsatisfied by Diego Alvarez"
+      "title": "Jamón & Promoters Crash Diego Alvarez's Booth"
     },
     "good": {
       "paragraphs": [
-        "Your night with Diego kicked off with free VIP cava and a whirlwind salsa-to-deep-house spin around a Brickell rooftop where he knew every bartender by their middle name. Once his hands gripped your waist on the dance floor, his incredible rhythm had your panties soaked before midnight.",
-        "Back in his glass-walled penthouse, he peeled off your dress and went down on you like a man starving for Michelin recognition, sliding two fingers inside while his tongue worked overtime. The sex was hot, sweaty, and slightly hilarious when his smart-home alarm blasted ambient breakfast house tracks right as you started riding his cock.",
-        "Somehow the goofy beat drop pushed you both over the edge into loud, breathless climaxes. Afterward, Diego cooked garlic shrimp in nothing but boxers and promised to fly you to Barcelona next Tuesday—not bad at all for a chaotic Miami Tuesday."
+        "\"Careful, mi amor, that cava is twenty years older than your roommate,\" Diego laughs—right before his heel catches a stray olive on his penthouse marble and he dumps half a chilled magnum straight down the front of your silk dress. You gasp at the icy splash, and he drops to his knees apologizing with a bar towel.",
+        "Blotting your thighs quickly turns into his warm lips licking sparkling wine straight off your soaking skin. He peels the sticky silk over your head, parts your legs right on his white leather sofa, and eats your pussy with filthy, rhythmic skill until you're arching off the cushions and clutching his hair.",
+        "Sliding his thick cock deep inside you, he fucks you to the throb of his own bassline through two sweaty, champagne-slick rounds—proving a ruined dress is a tiny price to pay for hips that move like that."
       ],
-      "title": "Midnight Tapas & Beat Drops with Diego Alvarez"
+      "title": "Champagne Spill & Filthy Cleanup with Diego Alvarez"
     },
     "great": {
       "paragraphs": [
-        "Diego treated you like an absolute queen from the moment you stepped onto his sunset yacht in Biscayne Bay. After champagne toasts and hand-fed Iberian jamón, he swept you across the teak deck in a breathless dance that ended with you pressed hard against the cabin door, his tongue deep in your mouth.",
-        "Downstairs on velvet cushions, Diego proved why he's a Brickell legend—teasing your pussy until you begged, then sliding his thick cock deep inside and pounding you in flawless deep-house cadence. Every thrust hit the exact spot, driving you through three dizzying, headboard-rattling climaxes while he whispered dirty Spanish praise against your neck.",
-        "You woke up tangled in satin sheets to ambient house music, freshly fried churros, and warm espresso on a silver tray. Diego kissed your bare shoulder and casually showed you two confirmed Tuesday flights to Barcelona. Easily the hottest, most spoiled 10/10 night of your life."
+        "★★★★★ VERIFIED REVIEW — BRICKELL'S FINEST NIGHTLIFE EXPERIENCE. Showed up at Diego Alvarez's penthouse at 11:30 PM expecting tapas and slow dancing; instead, my heels flew off in the elevator and his mouth was on my breasts before the foyer light finished dimming.",
+        "The man fucks like he spins an Ibiza closing set—relentless build, filthy tempo, and zero wasted motion. He pinned me against the floor-to-ceiling glass overlooking Biscayne Bay, drove his thick cock deep into my soaking pussy until the window fogged, then carried me to his king bed for two more breathless, hair-pulling rounds.",
+        "Pros: Unmatched stamina, whispered Spanish dirty talk that melts your knees, and midnight churros delivered to the bed at 3 AM. Cons: Literally every regular guy on Swipah now feels like elevator music."
       ],
-      "title": "Queen of Brickell Bay with Diego Alvarez"
+      "title": "Five-Star Penthouse Closing Set with Diego Alvarez"
     },
     "murdered": {
       "paragraphs": [
-        "Diego's \"generous host\" energy felt intoxicating when he whisked you into his private Brickell test kitchen after a 1 AM VIP tapas feast. Two bottles of free cava deep, you were giggling on the stainless-steel prep table while he kissed down your neck and slid his hands beneath your skirt.",
-        "Breathless and dripping wet, you wrapped your legs around his waist as he teased your clit, his Ibiza playlist rattling the copper pots above your head. He smiled wickedly, whispering that a true culinary mogul never lets a gorgeous muse leave before the final course.",
-        "Before you could ask what was simmering in the massive paella cauldron beside you, Diego shoved a silk napkin over your face and cranked the industrial broiler to 900 degrees. You were roasted, basted in saffron oil, and plated alongside midnight churros before sunrise. You were tragically eliminated from Swipah!"
+        "Nothing ruins a perfect Miami romance quite like realizing the midnight yacht cruise is one-way. Diego had swept you off your feet with VIP cava, sizzling tapas, and a private sunset ride across Biscayne Bay where he stripped you naked on the cabin bed and fucked you so thoroughly you forgot your own last name.",
+        "Afterward, glowing and naked in his oversized linen shirt, you step onto the teak stern deck to sip chilled bubbly under the stars while his deep house mix thrums softly from the speakers. Diego wraps his warm arms around your waist from behind, kissing your shoulder as the city skyline shrinks to a thin gold thread.",
+        "\"You know too many of my investors' names, cariño,\" he sighs smoothly—then sweeps your ankles cleanly off the deck and watches you plunge into the black chop with a weighted anchor chain clipped to your ankle strap. You sink without a sound, dead in Biscayne Bay and eliminated from Swipah."
       ],
-      "title": "Flambéed in the Tapas Kitchen by Diego Alvarez"
+      "title": "Last Track on Biscayne Bay: Diego Alvarez"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Diego picked you up for an \"early dinner\" in Brickell at 11:45 PM, then spent forty minutes kissing every bouncer in South Beach on both cheeks before you even saw a menu. By the time he slid into the VIP booth and poured warm cava, you were deliriously hangry and annoyed.",
-        "At 2 AM, he dragged you back to his condo to \"set the mood,\" which meant lecturing you about Ibiza vinyl pressings while slicing Iberian jamón at glacial speed. When you finally pulled down his boxers and knelt to suck his cock, he stopped you mid-stroke to adjust the EQ on his Pioneer mixer.",
-        "Your boner died faster than a Tuesday night dance floor while Diego hummed deep house basslines over lukewarm tapas. He offered you midnight churros to apologize, then ghosted to spin an after-hours yacht set on Biscayne Bay. Total blue-balled disaster."
+        "PANIC VOICE MEMO (03:12 AM): \"Bitch, come pick me up from Brickell right now—I am sitting on a marble bench outside Diego's building wearing a restaurant tablecloth like a toga because this night went straight to hell.\"",
+        "\"We were already naked in his kitchen making out like animals when he insisted on frying midnight churros in hot oil while his cock was still hard against my ass. A drop of scalding oil popped straight onto his inner thigh, he yelped, bumped the security door shut behind us on the balcony, and locked both of us outside naked on the twenty-fourth floor.\"",
+        "\"The concierge had to climb up with a master key while we hid behind a potted palm, and now my jeans are still trapped inside with a fire alarm blaring. Never dating a restaurateur again.\""
       ],
-      "title": "Cockblocked by the Booth with Diego Alvarez"
+      "title": "Locked Out Naked on Floor 24 with Diego Alvarez"
     },
     "good": {
       "paragraphs": [
-        "After cruising Biscayne Bay at sunset and breezing past a velvet rope where Diego kissed both colossal bouncers on the cheeks, you two demolished a VIP spread of free cava and smoky tapas. His hips on the dance floor practically promised an athletic night ahead, and your jeans felt dangerously tight.",
-        "Back at his Brickell high-rise, he kicked off his loafers and shoved you against the kitchen island, trading hungry blowjobs while a silky deep house track thumped overhead. When he bent you over the marble counter and pounded your ass raw, the rhythm was borderline hypnotic—even when he paused once to flip a sizzling pan of chorizo.",
-        "You both came hard against the backsplash, sweaty and laughing over spilled cava. By morning, Diego was flipping golden churros in an apron while ambient house music echoed through the penthouse. A bit chaotic, slightly greasy, yet undeniably satisfying."
+        "FIVE-STAR YELP RECAP: SKIP THE TAPAS, BOOK THE DJ BOOTH. Met Diego Alvarez at his Brickell club expecting a late dinner, and within twenty minutes he locked the soundproof green room behind the decks and dropped straight to his knees in front of my zipper.",
+        "With deep house bass rattling the door frame, he sucked my cock with slick, greedy precision before spinning me around against the leather banquette, spitting on his fingers, and easing his thick dick deep into my ass. Every hard thrust synced with the kick drum outside until I came all over the cushions and he buried himself to the hilt groaning in Spanish.",
+        "Pros: Zero wait time, elite acoustics for dirty moaning, and free vintage cava poured straight from the bottle afterward. Cons: My knees are bruised from that leather bench—and I'm already texting him for Friday."
       ],
-      "title": "Cava, Chorizo, and Chaos with Diego Alvarez"
+      "title": "Backstage Bassline Quickie with Diego Alvarez"
     },
     "great": {
       "paragraphs": [
-        "Diego swept you onto a chartered boat across Biscayne Bay at dusk, feeding you melt-in-your-mouth Iberian jamón and pouring bottomless cava like Miami royalty. One reckless slow-dance on the open deck turned into frantic, sloppy making out, your hard cocks grinding together through linen trousers under the neon Brickell skyline.",
-        "Below deck in the plush master cabin, clothes flew overboard—metaphorically—as Diego worshiped your body with filthy Spanish whispers and an ungodly talented tongue. He rimmed you breathless, rode your throbbing dick at 124 beats per minute, and flipped you over to fuck you senseless until your knees buckled against the mahogany wall.",
-        "You collapsed together in a tangle of sweat-soaked sheets, both completely spent and grinning like idiots. At dawn, Diego cooked a feast of espresso and warm Barcelona-style churros while soft Ibiza beats drifted through the speakers—already booking two first-class tickets for Tuesday night."
+        "Diego pulls you onto the crowded dance floor at midnight, grinding his hard cock shamelessly against your ass until you're both dizzy from cava and bass—then whisks you onto his private speedboat docked three blocks away before the song even fades.",
+        "Under the glowing Miami skyline, you drop to your knees on the leather bow seat and take his thick dick deep down your throat while warm bay spray hits your back. By 2 AM you're back in his Brickell penthouse, riding his cock raw and breathless on the balcony lounge before flipping him onto his back and pounding his tight hole until the sun cracks pink over the ocean.",
+        "At sunrise he pads out naked playing soft ambient house, feeding you warm churros dipped in dark chocolate between lazy kisses—the kind of wild, sun-up Miami marathon you brag about for years."
       ],
-      "title": "124 BPM Bliss on Biscayne Bay with Diego Alvarez"
+      "title": "Dance Floor to Sunrise Yacht with Diego Alvarez"
     },
     "murdered": {
       "paragraphs": [
-        "At 11:55 PM—practically brunch in Diego's Brickell schedule—he whisked you past kissing South Beach bouncers into the private walk-in curing cellar behind his flagship tapas bar. Surrounded by hanging jamón legs and chilled cava, you traded filthy kisses until both your cocks were aching through your pants.",
-        "Horny out of your mind, you happily dropped to your knees between crates of imported olive oil, eager to get him off while deep house throbbed through the floorboards. Diego groaned, gripped your hair, and purred that you were about to become his \"permanent co-diner\" in every sense.",
-        "Wait—why was the heavy vault door locking from the outside, and why was that vintage Ibiza meat slicer whirring to life? Before you could spit out a single protest, Diego dropped the blade like a sick beat drop and cured you right next to the prosciutto. Permanently eliminated from Swipah!"
+        "\"Hold still, guapo—Ibiza lighting makes everything twice as filthy,\" Diego grins, straddling your waist on his penthouse bed while his thick cock glides slick against yours. You're panting and rock-hard as he reaches up to trigger the custom motorized strobe rig he welded directly over his headboard.",
+        "As you flip him over and pound into his tight ass with wild, rhythmic thrusts, the bass-synced light bar starts sparking violently against the damp champagne mist floating off the ice bucket. Before you can pull out, a loose power cable snaps free and whips straight across the sweat-drenched sheets.",
+        "Four hundred volts of nightclub lighting surge through both of you mid-climax—lighting up the Brickell skyline like a disco ball and stopping your heart on the spot. Fried mid-stroke and dead on the mattress, you're eliminated from Swipah."
       ],
-      "title": "Cured to Perfection by Diego Alvarez"
+      "title": "High-Voltage Closing Set: Diego Alvarez"
     }
   }
 };

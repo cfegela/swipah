@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for maya-meditation
+// Bespoke Swipah date recaps for maya-meditation
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Things started promising at Maya's candlelit studio in Chautauqua, sipping golden milk lattes and talking dirty in hushed, mindful tones. Your cock was already rock-hard in your jeans when she had you lie shirtless on a yoga mat for \"energetic alignment,\" straddling your hips and grinding slowly enough to tease the absolute hell out of you.",
-        "Right as you reached up to grab her tits and pull her panties aside, Maya froze and squinted at your brow. \"Your eyebrow twitched,\" she whispered calmly. \"I'm reading defensive micro-expressions blocking your sacral chakra.\" With zero raised voices, she hopped off your throbbing boner, handed you a leather-bound notebook, and insisted you process your \"masculine urgency\" in silence.",
-        "Forty-five agonizing minutes later, your blue balls were practically humming in B-flat while you wrote feelings essays in crayon. Worse, when you zipped up to leave, Maya serenely tapped her iPad and Venmo-requested $800 for a \"guided journaling session.\" You paid out of sheer mortification and jerked off miserably in your car."
+        "Morning-after voice note to your best friend at 9:18 AM: \"Dude, you will never guess why I walked out of Maya Lin's yurt completely un-fucked last night. Everything was smoking hot—golden milk lattes, incense, her climbing onto my lap in a silk slip.\"",
+        "\"My cock was literally pressing against her thigh when she froze, stared at my forehead, and announced my 'root chakra micro-expression' was vibrating at a toxic scarcity frequency. She refused to let me touch her unless I paid her $800 Venmo coaching fee for a ninety-minute silent breathwork reset first.\"",
+        "\"I laughed thinking it was a joke until she actually held up a QR code right between her tits. Zipped my jeans, wished her namaste, and hiked straight back down Chautauqua trail.\""
       ],
-      "title": "Invoice for Zero Orgasms from Maya Lin"
+      "title": "Eight-Hundred-Dollar Chakra Block by Maya Lin"
     },
     "good": {
       "paragraphs": [
-        "Before Maya even stepped over your threshold after drinks in Chautauqua, she pulled a fist-sized sage bundle from her tote and smudged your entire entryway to clear out your exes' crusty aura. Once your chakras passed inspection, she flashed a serene smile, unzipped her linen jumpsuit, and pushed you straight onto the couch.",
-        "For an executive mindfulness coach, Maya fucked with delightfully unhinged enthusiasm. She wrapped her lips around your dick with practiced breathwork pacing—no gag reflex, just pure Rishikesh lung capacity—before sliding onto your cock cowgirl-style. Halfway through pounding her pussy against the throw pillows, a stray ember from her sage stick set off your smoke alarm, turning your dirty talk into rhythmic shouts over the shriek.",
-        "True to form, Maya never raised her voice or lost her cool, calmly waving a towel at the detector with one hand while riding you to a messy, glorious finish with the other. Sure, your living room smelled like a burned yoga studio, but you got off twice and drank scratch-made golden milk afterward. Solid B+."
+        "Thick curls of burning white sage drift through your living room as Maya Lin insists on smudging every corner before she'll even take off her coat—right until she waves the smoking bundle straight under your overly sensitive smoke detector.",
+        "The ear-splitting shriek sends both of you leaping onto the sofa waving dish towels like maniacs, dissolving her serene Rishikesh guru act into helpless, breathless laughter. When you catch her waist as she hops down, her eyes go wickedly dark and she kisses you hard enough to knock the sage stick into the sink.",
+        "Ten seconds later your jeans are around your ankles, her silk dress is pooled on the rug, and she's riding your hard cock right there on the couch cushions—her wet pussy clenching tight around your shaft while she abandons silent meditation completely to moan loud in your ear."
       ],
-      "title": "Saged and Laid by Maya Lin!"
+      "title": "Smoke-Alarm Foreplay with Maya Lin"
     },
     "great": {
       "paragraphs": [
-        "Maya whisked you up to a remote cliffside yurt outside Chautauqua for a \"72-hour silent retreat,\" and she wasn't joking about keeping quiet. Without uttering a single word, she poured two steaming homemade golden milk lattes, locked eyes across the sheepskin rug, and traced your jaw with zero emotional baggage and pure, unbothered calm.",
-        "What followed was transformative breathwork of the filthiest kind. Maya kept her serene 21-day Rishikesh composure even as you dropped to your knees and buried your face in her dripping pussy, making her legs tremble against the yurt canvas. Soon she was straddling your lap, riding your hard cock in slow, hypnotic circles while her tits bounced and your energetic frequencies synchronized at peak volume.",
-        "Neither of you broke the vocal vow—until you both exploded in a synchronized, soul-leaving climax that rattled the singing bowls off the shelf. Afterward, still serenely silent, Maya spooned against your chest, traced hearts on your ribs, and handed you a fresh turmeric latte with a filthy grin. Best $0 you ever spent."
+        "Forget seventy-two hours of silence—Maya Lin barely gets her Chautauqua front door latched before she rips your button-down open, drops to her knees on the hardwood, and takes your hard cock straight down her throat.",
+        "No breathwork lectures, just pure, uninhibited hunger: she sucks you wet and deep until your hips buck, then pulls you onto her low floor bed and sinks her dripping pussy onto your shaft with fierce, rhythmic grace. You flip her onto her back for round two, spreading her thighs wide to eat her clit until she shatters shaking against your tongue, then pound deep inside her until you both collapse drenched.",
+        "By sunrise you've lost count of the rounds, the golden milk lattes are cold on the counter, and neither of you has any intention of leaving the mattress before noon."
       ],
-      "title": "Silent Cliffside Filth with Maya Lin!"
+      "title": "Zero Silence, Maximum Heat with Maya Lin"
     },
     "murdered": {
       "paragraphs": [
-        "Maya invited you back to her private cliffside meditation loft above Chautauqua for \"advanced tantric breathwork\" she'd mastered during 21 silent days in Rishikesh. Naked within minutes, she straddled your waist, grinding her slick pussy smoothly along your hard cock while whispering soothing frequencies that had you completely hypnotized and begging for more.",
-        "\"Close your eyes and surrender your ego,\" Maya purred, tying a silk blindfold over your face and looping braided hemp ropes around your wrists under the guise of \"root-chakra grounding.\" You groaned happily as her mouth slid slowly down your shaft—until she calmly cinched an airtight Himalayan singing-bowl shroud over your entire head.",
-        "Without ever raising her voice or losing an ounce of serenity, Maya adjusted your oxygen tube to zero, calmly noting your panic micro-expressions as your throat chakra permanently collapsed. You tried screaming through the gag, totally fucked, as she sipped a golden milk latte over your twitching corpse. Permanently eliminated from Swipah!"
+        "Sinking deep inside Maya's warm, wet pussy beneath the starlit skylight of her remote Colorado cliffside yurt, you're completely hypnotized by her slow, steady breathing and the silky heat of her body wrapped around yours.",
+        "After a dizzying climax that leaves you boneless and smiling against her chest, she pours you a steaming mug of homemade golden milk latte, gently strokes your temple, and murmurs that you've finally reached pure stillness. Only when your eyelids turn to stone do you realize the turmeric hides a heavy dose of mountain monkshood.",
+        "Maya smiles serenely in the candlelight as your breath fades out completely, quietly noting in her leather journal that your 'energetic frequency' has been harvested for her next executive retreat. You're dead on the meditation cushions—officially eliminated from Swipah."
       ],
-      "title": "Breathless (Literally) with Maya Lin..."
+      "title": "Golden Milk Final Breath by Maya Lin"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You spent two hours lighting candles and shaving everything for Maya, only for her to halt at your doorway in Chautauqua with a burning bundle of sage. For twenty excruciating minutes, she waved smoke into your closets and whispered to your baseboards about \"stale ex-girlfriend frequencies\" while your silk slip practically dried up on your body.",
-        "Once you finally dragged her to the bedroom and started kissing down her collarbone, you made one tiny mistake: wincing when her elbow pressed your boob. Instantly, Maya froze and started analyzing your micro-expressions like a haunted HR rep. \"Your third-eye chakra is resisting intimacy,\" she murmured, unclasping your bra only to hand you a pastel journal instead of going down on you.",
-        "Completely unbothered and never raising her voice, Maya sat cross-legged on your bed watching you scribble feelings for an hour while you stayed frustratingly dry. Before gliding out the door, she cheerfully sent an $800 invoice for \"guided journaling\" and left zero tip—not even a finger. Mortifying."
+        "Never invite a self-proclaimed mindfulness guru to a crowded Boulder tea house—you learned that the hard way before your cups even cooled. When the table next to yours laughed a little too loudly over matcha, Maya didn't just frown; she stood up in the middle of the cafe and rang a pocket brass singing bowl inches from a stranger's ear.",
+        "In her calmest, creepiest whisper-voice, she lectured the stunned couple for ten straight minutes about 'violent vocal frequencies' and 'unhealed throat chakras,' refusing to sit back down even when the barista politely asked her to stop.",
+        "Mortified beyond recovery, you dropped a twenty on the table, mouthed an apology to the entire room, and sprinted to your car while Maya was still humming aggressively at the pastry case."
       ],
-      "title": "Saged, Audited, and Billed $800 by Maya Lin"
+      "title": "Singing-Bowl Spectacle with Maya Lin"
     },
     "good": {
       "paragraphs": [
-        "You took Maya up on her prompt and spent a weekend in a remote cliffside yurt outside Chautauqua, committed to 72 hours without spoken words. By hour three, the sexual tension was unbearable, so you silently tackled her onto the wool rug, ripped off her linen pants, and buried your face between her thighs.",
-        "Maya bit her lip to stay silent while you fingered her relentlessly, then strapped on a sleek silicone harness to return the favor. She slid inside you with maddeningly calm precision, breasts swaying over your face as your bodies slapped together—until your elbow knocked over a giant Tibetan singing bowl that boomed like a church bell, startling the yurt's resident mountain goat outside.",
-        "Neither of you cracked a single word—just muffled giggles into each other's necks as Maya kept thrusting smoothly until you came hard around the strap. A little weird locking eyes with a goat through the yurt flap, sure, but you both got off gloriously and toasted with golden milk afterward."
+        "Skipping the crowded Chautauqua trailhead entirely, Maya pulls you straight into a shadowed cedar meditation alcove behind the retreat center while twilight settles over the Flatirons. Her calm facade drops the instant her lips find your neck.",
+        "She hikes your skirt up against the warm wooden bench, slides two slick fingers deep inside your wet pussy, and works your clit with hypnotic, unhurried focus while her other hand cups your breast under your sweater. You bite her shoulder to stay quiet as a wicked, trembling orgasm hits you out of nowhere.",
+        "Before you even catch your breath, you spin her around, slide your hand straight into her silk panties, and finger her fast and filthy until she gasps against the cedar planks and goes weak in your arms."
       ],
-      "title": "Quiet Yurt, Loud Orgasms with Maya Lin!"
+      "title": "Trailhead Alcove Quickie with Maya Lin"
     },
     "great": {
       "paragraphs": [
-        "After one look at your aura over homemade golden milk lattes in Chautauqua, Maya skipped the small talk and ushered you straight onto her linen daybed. With zero emotional baggage and a gaze calm enough to melt glass, she slipped off your silk blouse and kissed down your sternum until your knees practically buckled.",
-        "Turns out 21 days of silent meditation in Rishikesh gives a woman Olympic-grade tongue stamina. Maya ate your pussy with rhythmic, transformative breathwork pacing—gentle swirls, deep suction, and two fingers curling effortlessly until you were gasping into her silk pillows. Then you flipped her over, pressed your breasts flush against hers, and ground your wet clits together in relentless, breathless friction.",
-        "You both came so hard your energetic frequencies practically shorted out the dimmer switch. Afterward, tangled in warm blankets without needing a single spoken word, Maya traced lazy circles over your hip, served fresh turmeric lattes in bed, and whispered that your pussy belongs in her daily mindfulness practice. Effortless 10/10 romance."
+        "\"Don't say a word—just feel this,\" Maya whispers over golden milk lattes in Boulder, her bare foot slipping out of her sandal under the table to press squarely between your thighs until you're flushed and aching.",
+        "By 10 PM you're making out furiously in the backseat of her SUV parked above Chautauqua, her tongue diving into your soaked pussy while mountain mist rolls across the windshield. Back at her cliffside yurt by midnight, she lights twenty beeswax candles, straps on a sleek silicone harness, and fucks you slow and relentlessly deep on the plush sheepskin rug—making you scream loud enough to wake the whole valley.",
+        "At dawn she's curled naked between your legs again, licking you through one last lazy sunrise climax before feeding you warm honey straight off her fingers."
       ],
-      "title": "Chakra-Shattering Bliss with Maya Lin!"
+      "title": "Flatirons to Cliffside Yurt with Maya Lin"
     },
     "murdered": {
       "paragraphs": [
-        "Maya invited you to a secluded Chautauqua retreat cabin for \"private energetic alignment,\" pouring warm golden milk lattes before guiding you naked into a candlelit cedar soaking tub. When she straddled your thighs underwater and pressed her wet tits against yours, sliding her slick pussy across your clit, you thought you'd died and gone to lesbian nirvana.",
-        "Breathless and arching against the cedar rim, you let Maya blindfold you with organic hemp and drizzle warm \"chakra-opening essential oil\" over your shoulders and chest. She murmured softly about releasing all earthly attachments, kissing down your stomach slowly before gently sliding a heavy raw-quartz crystal wand into your hands.",
-        "Too bad the \"oil\" was industrial lotus-scented napalm and the candles around the tub were rigged to a singing-bowl tripwire. With serene Rishikesh composure and zero raised voices, Maya tossed a burning sage bundle onto your chest, calmly cleansing your aura right down to ash. You were tragically eliminated from Swipah!"
+        "BOULDER COUNTY CORONER REPORT #7109: Victim accompanied Maya Lin to a private cliffside yurt in Chautauqua following a Swipah match. Physical evidence indicates an enthusiastic, consensual sexual encounter involving aromatic oils, sheepskin rugs, and multiple climaxes prior to the fatal incident.",
+        "During an experimental 'levitation tantra' finale, Lin suspended the victim in an untested antique macrame hammock anchored directly above a heavy decorative cast-iron Tibetan gong and three lit pillars of beeswax.",
+        "Mid-thrust, the dry-rotted hemp rope snapped cleanly—dropping the victim headfirst onto the razor-sharp bronze rim of the gong while the macrame tangled around her throat. Cause of death: freak blunt-force yoga fatality; victim pronounced deceased and eliminated from Swipah."
       ],
-      "title": "Cleansed to Death by Maya Lin..."
+      "title": "Macrame Tantra Fatality: Maya Lin"
     }
   }
 };

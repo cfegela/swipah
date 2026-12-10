@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for tyler-alpha-vance
+// Bespoke Swipah date recaps for tyler-alpha-vance
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "You arrive at Tyler Vance's Cold Plunge expecting hot hustle-bro dick, only to find your Motivational Hustle Coach submerged up to his nipples during a live Zoom call. He waves you over while shouting that sleep is a scam and promising \"high-value synergy\" once his webcam bros log off.",
-        "Shivering inside, you peel off your panties, but his shrink-wrapped ice-bath cock barely twitches while he refuses to ditch his 24/7 hustle mentality. He rubs your clit with the cold rhythm of someone tapping an Excel spreadsheet, lecturing that one podcast beats your college degree as you dry up completely.",
-        "Mortified and zero percent satisfied, you yank your jeans back on and bolt for the front door. Tyler casually calls the whole disaster \"productive romantic networking,\" reminds you he runs 15 miles before dawn, and AirDrops you a $250 invoice to monetize your hobbies."
+        "Straddling his lap on his minimalist leather sofa, you finally manage to shut Tyler's podcast voice up by grinding your soaked panties straight down onto his straining cock. He groans into your mouth, slides his hands under your top to palm your bare breasts, and for five seconds looks like he might actually chill out.",
+        "Then the unlocked loft door flies open and three shirtless twenty-somethings from his '4 AM Accountability Brotherhood' storm in holding ring lights and tripods to capture his sunrise cold-plunge vlog. Instead of telling them to leave, Tyler leaps up—still sporting a massive tent in his joggers—and starts shouting about seizing the morning.",
+        "You grab your heels off the rug while one of his disciples asks if you want to sign a content release form. You're out the stairwell before they even drop the ice cubes."
       ],
-      "title": "Invoiced by Tyler Vance Mid-Cold Plunge!"
+      "title": "Ambushed by the Accountability Bros: Tyler Vance"
     },
     "good": {
       "paragraphs": [
-        "Tyler Vance skips dinner entirely and invites you to his sleek apartment for \"romantic networking\" over sugar-free pre-workout shots. Between flexing his abs and claiming a 30-minute podcast outclasses a four-year degree, this Motivational Hustle Coach pulls off your dress and kicks open the patio door toward his steaming-cold Cold Plunge.",
-        "You skip the ice water and drag him onto his standing-desk mat, where his zero-chill energy turns wildly hot. He fingers your clit with relentless precision and pounds your pussy hard from behind, hyper-motivating you like a halftime coach—until his elbow knocks his podcast mic straight off the desk mid-thrust.",
-        "You still cum hard enough to rattle his ring light while he laughs it off and pitches ways to monetize your hobbies. At 4:45 AM sharp, he's already laced up for his 15-mile run, smacking your bare ass goodbye and leaving a fresh iced latte on your nightstand."
+        "\"Turn the phone face-down for two hours, or I'm leaving,\" you tease, dangling your coat by his loft door while rain hammers the industrial windows. To your complete shock, Tyler laughs, powers off his mic rig, and pulls you onto the thick rug beside the couch with zero hustle-bro posturing.",
+        "Without an audience to impress, he's warm, funny, and devastatingly patient. He peels your sweater off slowly, kisses a lingering trail from your collarbone down to your inner thighs, and spends twenty unhurried minutes circling your swollen clit with his tongue until your knees tremble and you're gasping into the cushions.",
+        "When he finally slides his thick cock deep inside your dripping pussy, his slow, heavy strokes match the rain outside until you both melt into a breathless, tangled climax. Turns out the alpha bro just needed a quiet afternoon."
       ],
-      "title": "Sweaty Romantic Networking with Tyler Vance!"
+      "title": "Off the Clock with Tyler Vance"
     },
     "great": {
       "paragraphs": [
-        "Tyler Vance greets you at his backyard Cold Plunge at 5:30 AM sharp, glistening from a 15-mile pre-dawn run and grinning like a Motivational Hustle Coach on espresso. He calls the date \"romantic networking,\" laughs that sleep is a scam invented by the weak, and bets a 30-minute podcast beats a college degree before daring you to strip down.",
-        "Once you're naked and shivering in the icy tub, Tyler hyper-motivates you straight onto his studio sofa for zero-chill worship. He buries his face between your thighs, eating your pussy like his net worth depends on it, then slams his thick cock deep inside you until your tits bounce and you climax screaming.",
-        "Instead of delivering a morning lecture, he wakes up early to cook protein pancakes, kisses your forehead, and whispers that your orgasm had unstoppable high-value synergy. He pulls your thighs back over his lap before your coffee even cools, proving his 24/7 hustle mentality knows exactly how to make you win."
+        "Crisp cedar steam drifts from Tyler's bathroom as he steps out in nothing but a towel, still flexing his runner's build—until you push him straight back onto the mattress, pin his wrists above his head, and tell him tonight he doesn't make a single decision. His eyes go dark, his jaw drops, and the relentless hustle coach melts instantly.",
+        "You straddle his face and order him to eat your wet pussy until you say stop, grinding against his eager mouth while he groans muffled praise between your thighs. After he makes you scream through a shattering climax, you sink down onto his rock-hard cock and ride him ruthlessly, slapping his chest whenever he tries to take control.",
+        "Three breathless rounds later, he's boneless, drenched in sweat, and begging to know when you're free to boss him around again. You didn't just unlock a fantasy—you broke the hustle algorithm."
       ],
-      "title": "High-Value Synergy in Tyler Vance's Cold Plunge!"
+      "title": "Breaking the Alpha: Tyler Vance"
     },
     "murdered": {
       "paragraphs": [
-        "At 5:00 AM after his 15-mile run, Tyler Vance lures you buck-naked into his backyard Cold Plunge, promising elite \"romantic networking.\" When his hands grip your tits and his hard cock presses against your wet thighs, you momentarily forgive him for claiming a 30-minute podcast beats a four-year college degree.",
-        "He hoists you onto the cedar ledge and slides deep into your pussy, hyper-motivating every breathless moan—until his 24/7 hustle mentality snaps. Yelling that sleep is a scam, Tyler reaches out mid-thrust to unmute a Zoom call, knocking his plugged-in podcast ring light and espresso machine straight into the water.",
-        "Thirty thousand volts of high-value synergy fry you both mid-orgasm as his motivational alarm blasts \"MONETIZE YOUR HOBBIES!\" across the patio. Paramedics find your charred bodies locked together in the ice bath while his Zoom team applauds his commitment. Permanently eliminated from Swipah!"
+        "8:15 PM: You meet Tyler for rare steaks and mocktails, where his intense eye contact and filthy banter over 'high-value chemistry' have your thighs pressed tight under the tablecloth. 11:00 PM: Back at his loft, he lifts you straight onto his power-rack bench, rips your panties aside, and fucks your wet pussy with wild, breathless stamina until you both collapse laughing onto the mats.",
+        "2:45 AM: His brutal digital alarm shrieks across the dark bedroom. Exhausted and sore, you roll over, slap snooze, and mumble that normal humans need eight hours of sleep.",
+        "Tyler's expression turns stone-cold—calling sleep a parasite that ruins his bloodline, he drags you naked onto the patio, shoves you into his 34-degree backyard cold plunge, and padlocks the insulated cedar lid shut so you can 'embrace discomfort.' By sunrise you're frozen solid—officially dead and eliminated from Swipah."
       ],
-      "title": "Electro-Plunged by Tyler Vance's Hustle!"
+      "title": "2:45 AM Cold Plunge by Tyler Vance"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Horny and optimistic, you show up at Tyler Vance's Cold Plunge expecting sweaty muscle worship—only to catch the Motivational Hustle Coach taking an ice bath during a loud Zoom call. He gestures for you to strip quietly while preaching that sleep is a scam and high-value synergy requires sacrifice.",
-        "The second your balls hit the 38-degree water, your cock shrivels like a frightened turtle. Tyler keeps glaring at his webcam with zero chill, giving you the driest, most distracted handjob of your life while lecturing that one 30-minute podcast outranks your college degree and urging you to monetize your hobbies.",
-        "Blue-lipped and utterly soft, you climb out, tug on your briefs, and walk straight past his motivational whiteboard. Tyler salutes you from the ice water, thanks you for the \"romantic networking,\" and schedules your next cock-coaching session for 4:45 AM sharp."
+        "Freezing mist curls off Tyler's backyard cold plunge as he grins and dares you to do a naked 'romantic networking' dip before moving to the bedroom. Your cock is already hard from his hands roaming your chest, so you foolishly climb into the icy tub right behind him.",
+        "Three seconds in, your hamstrings cramp violently. You lunge for the edge, knock over his massive open tub of extra-spicy cayenne pre-workout powder balanced on the railing, and watch a crimson cloud dump straight onto both of your wet, bare dicks and thighs.",
+        "What follows is forty-five minutes of two grown men screaming like banshees while fighting over the cold shower head, ending with you limping to your car wrapped in an ice pack and zero chance of a second date."
       ],
-      "title": "Frostbitten Balls in Tyler Vance's Ice Tub!"
+      "title": "Cayenne Pre-Workout Meltdown with Tyler Vance"
     },
     "good": {
       "paragraphs": [
-        "Tyler Vance invites you over for \"romantic networking\" beside his Cold Plunge, flexing his chest and insisting a 30-minute podcast beats a college degree while you unbutton his joggers. With zero chill, he drops to his knees on the patio deck and takes your thick cock halfway down his throat.",
-        "You hustle him inside and bend him over his leather studio chair, slapping his ass while his green-flag hype voice cheers \"MAXIMIZE THAT STROKE!\" Both of you are sweating and close to cumming when your elbow smashes his podcast record button, capturing thirty seconds of wet skin slapping.",
-        "You blow a massive load across his lower back anyway while Tyler cackles about monetizing your hobbies on Patreon. He crashes for three hours, pops awake at 4:30 AM for his 15-mile run, and leaves you a protein shake before jumping into his morning Zoom ice bath."
+        "4.5/5 STARS — SWIPAH VERIFIED REVIEW OF TYLER VANCE: Knocked off half a star because he called our first kiss 'synergistic,' then immediately gave four and a half back once his joggers came off. I braced for a loud podcast bro who'd finish in ninety seconds and ask me to subscribe to his newsletter.",
+        "Instead, this man has psychotic marathon cardio. He rimmed my hole for twenty relentless minutes without coming up for air, then flipped me onto my stomach and fucked me deep in four different positions while stroking my cock in perfect rhythm until I painted his headboard.",
+        "Afterward he handed me a chilled electrolyte bottle and offered a genuine, sweaty grin. Annoying on LinkedIn, elite in the bedroom—would ride again."
       ],
-      "title": "Live-Mic Hustle Bang with Tyler Vance!"
+      "title": "4.5-Star Cardio Review: Tyler Vance"
     },
     "great": {
       "paragraphs": [
-        "After matching Tyler Vance's 15-mile sunrise run, you follow the shredded Motivational Hustle Coach straight to his backyard Cold Plunge. Dripping sweat and laughing that sleep is a scam invented by the weak, he drops his shorts and grips your hard cock through the freezing mist with unapologetic high-value synergy.",
-        "Moving indoors, his 24/7 hustle mentality flips into pure, filth-mouthed worship. Calling it \"romantic networking,\" Tyler buries his tongue deep in your ass, trades sloppy blowjobs until your knees buckle, and pounds your hole on his podcast desk until both your cocks erupt in synchronized ropes across his abs.",
-        "Better yet, this early riser wakes up ahead of dawn with two iced espressos and a grin that screams he's ready to win round two. He even whispers that your dick beat any 30-minute podcast—though he still wants to monetize your chemistry."
+        "7:00 AM (Next Morning): You wake up tangled in charcoal sheets with sore hips, a grinning Tyler kissing your shoulder, and zero clue how your jeans ended up hanging from his pull-up bar. Piecing the night backward only makes your cock twitch all over again.",
+        "1:30 AM (Flashback): Both of you drenched in sweat after round two, Tyler bending you over his leather ottoman, burying his thick shaft deep inside your ass while his rough hand milks you straight onto the rug. 11:15 PM: Him on his knees in the tiled shower, gagging happily on your dick while hot water steams the glass.",
+        "9:45 PM (Where It Started): One cocky smirk over protein-spiked espresso martinis that turned into ripping each other's shirts off ten seconds past his front door. Sleep really might be overrated."
       ],
-      "title": "Alpha Synergy with Tyler Vance at Dawn!"
+      "title": "Reverse-Engineered Marathon with Tyler Vance"
     },
     "murdered": {
       "paragraphs": [
-        "Tyler Vance wakes you at 4:45 AM chanting that sleep is a scam, drags you beside his Cold Plunge, and drops to his knees to swallow your cock whole before his 15-mile run. With his Motivational Hustle Coach voice raspy and feral, he begs you to breed his ass right there.",
-        "You're hammering deep into him when his 24/7 hustle mentality goes full psycho. Determined to take a Zoom ice-bath call simultaneously, Tyler yanks a rusted overhead pulley holding his 250-pound commercial ice chiller to save five seconds—while bragging a podcast beats a college degree.",
-        "The rusted cable snaps mid-nut, sending the heavy compressor plummeting straight onto your skull as a podcast episode blares \"RISE AND GRIND!\" over your twitching legs. Tyler tries to monetize the crime scene footage for high-value synergy before sirens drown him out. You were tragically eliminated from Swipah!"
+        "\"Drink up—custom nootropic blend, hits cleaner than champagne,\" Tyler insists the moment you walk into his loft, handing you a neon-green tumbler before kissing you hard against the brick wall. Half an hour later, your pulse is racing with electric heat as he strips you bare, lubes up, and rides your throbbing cock into the mattress with frantic, feral intensity.",
+        "You cum harder than you ever have in your life, but as you collapse back against the pillows, your heart doesn't slow down—it hammers against your ribs at 220 beats a minute while your vision tunnels white.",
+        "Tyler doesn't call 911; he calmly pulls out a stopwatch and notes your exact seizure time in a leather journal—turns out his dates are unpaid clinical trials for his black-market hustle stimulant. Your heart gives out on his sheets, leaving you deceased and eliminated from Swipah."
       ],
-      "title": "Crushed by Tyler Vance's 24/7 Grindset!"
+      "title": "Unpaid Clinical Trial by Tyler Vance"
     }
   }
 };

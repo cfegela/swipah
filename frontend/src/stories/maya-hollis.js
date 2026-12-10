@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for maya-hollis
+// Bespoke Swipah date recaps for maya-hollis
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a sultry Raleigh bourbon evening, you instead spent an hour in a leather lounge booth watching Trooper Maya Hollis call out the exact make, model, and illegal window-tint percentage of every car passing the front window. Whenever you leaned in close, she gave you the steady trooper stare.",
-        "Back at her neat brick ranch home, she unclipped her duty belt and kissed you warmly in the kitchen, pressing her strong curvy 46-year-old chest against yours while your cock stiffened against your jeans. Sadly, the instant your hands slid down her hips, her highway patrol dispatch radio barked about a jackknifed rig on I-40.",
-        "Maya tucked her tie back into her uniform shirt, left a plate of pulled pork in the fridge for you, and rolled out—leaving you with throbbing blue balls and zero orgasms."
+        "7:30 PM: Smoky North Carolina pulled pork and neat bourbon at Maya Hollis's favorite Raleigh barbecue joint, where her warm laugh and confident curves have your cock half-hard under the booth before dessert arrives. 9:15 PM: Back at her quiet lake house, she kicks off her boots, straddles your lap on the sofa, and kisses you breathless.",
+        "9:28 PM: Just as she unbuttons your fly and guides your hand under her soft sweater to cup her heavy breasts, headlights sweep across the living room blinds—followed by her twenty-two-year-old nephew letting himself in with a laundry basket and a loud \"Aunt Maya, my dryer broke again!\"",
+        "10:40 PM: Two full loads of college gym socks tumbling in the hallway later, Maya shoots you an apologetic trooper stare, pours you a road coffee, and mutters that family keys are getting revoked tomorrow."
       ],
-      "title": "Pulled Over & Blue-Balled by Trooper Maya Hollis!"
+      "title": "Laundry-Basket Sabotage at Trooper Maya Hollis's"
     },
     "good": {
       "paragraphs": [
-        "After smoky neat bourbons in Raleigh, Maya drove you back to her quiet brick house and took command before your coat even hit the rack. Pushing you back onto the king bed, she dropped smoothly to her knees and wrapped her warm mouth around your hard cock.",
-        "Once you were slick and desperate, she peeled off her rust-red sweater, climbed astride your lap, and sank slowly all the way down onto your shaft. Holding onto her strong, curvy hips and squeezing her full breasts, you thrust upward into her wet pussy while she rode you with steady control.",
-        "Minor snag: right as you came hard inside her, her patrol charger in the driveway chirped its automatic alarm lock. Still, a commanding, thrilling B+ night."
+        "\"Pull over by that dark pine boat ramp—now,\" Trooper Maya Hollis murmurs with a wicked little smirk from your passenger seat, skipping dinner altogether as lake mist curls across the hood.",
+        "Before the engine even cools, she climbs smoothly across the console, straddles your thighs, and unzips your jeans to wrap her warm, commanding hand around your hard cock. Sliding her panties aside with zero hesitation, she sinks her wet pussy straight down onto your shaft and rides you slow and deep in the cramped cab, her generous curves pressing flush against your chest while she bites her lip to muffle her moans.",
+        "Gripping her lush hips, you thrust up hard into her slick heat until she shudders through a loud climax around you, then straightens her skirt, flashes a satisfied grin, and says you're free to go—for now."
       ],
-      "title": "Off-Duty Escort with Trooper Maya Hollis!"
+      "title": "Boat-Ramp Detour with Trooper Maya Hollis"
     },
     "great": {
       "paragraphs": [
-        "Maya spent Saturday afternoon with you on a quiet Jordan Lake boat dock, laughing in her navy one-piece swimsuit before pulling you inside the cedar lake cabin as dusk settled over the pines. Stripping naked with effortless confidence, she pressed your mouth straight onto her warm breasts.",
-        "You parted her strong, curvy thighs and licked her dripping pussy deeply until her hips lifted off the bed begging for your cock. Driving deep inside her, you fucked her in heavy, steady strokes while gripping her waist and watching her amber eyes stay locked onto yours.",
-        "She climbed on top to finish, rolling her hips smoothly until she clenched tight around your shaft in a breathless climax, pulling a massive orgasm deep inside her. Later you sipped bourbon on the dock listening to crickets."
+        "Warm Raleigh twilight and hickory barbecue smoke kick off the evening, with Maya's hand resting boldly on your inner thigh under the picnic table while she dares you to keep up with her neat bourbon pours. By 10 PM you're parked on her private lake dock under a canopy of stars, her mouth hot and wet around your cock while water laps gently against the pilings.",
+        "Stumbling inside her bedroom before midnight, she pushes you flat onto the quilt and takes total command—riding your throbbing dick with strong, rhythmic power until you're gripping her breasts and begging for mercy. Rolling her onto her hands and knees, you bury yourself deep inside her dripping pussy and pound her through two breathless, echoing climaxes.",
+        "At sunrise she wakes you naked on the porch swing with hot coffee and a slow, filthy round three that leaves your legs completely useless for the drive back to town."
       ],
-      "title": "Jordan Lake Sunset Bliss with Trooper Maya Hollis!"
+      "title": "Barbecue to Lake-Dock Sunrise with Trooper Maya Hollis"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a dark Raleigh bourbon lounge, Maya pulled you into an empty rural highway weigh-station inspection bay to keep things spicy after hours. Spreading a thick tactical blanket on the office cot, she wrapped her warm mouth around your cock until you groaned breathless.",
-        "Straddling your lap naked from the waist down, she rode your hard shaft smoothly with her dark wavy hair framing her flushed face. Right before finishing, you foolishly joked that state troopers mostly just hide behind billboards eating donuts.",
-        "Maya's smile vanished instantly. Before you could pull out, she snapped steel patrol cuffs onto both your wrists behind your back, cinched her black leather Sam Browne duty belt clean around your throat, and leaned all her weight down until the bay lights went dark. Permanently eliminated from Swipah!"
+        "Let this be a cautionary tale about letting a veteran State Trooper test out her antique radar-calibration laser during naked bedroom roleplay. Maya had just ridden your cock senseless on her lake-house bed, leaving you glowing, sweaty, and laughing on the pillows.",
+        "Playfully insisting she can clock your exact thrust speed, she grabs her heavy steel spare Maglite and an old surplus battery-pack speed gun from her closet—only for the frayed vintage cord to spark right against the spilled neat bourbon pooling on the nightstand.",
+        "The sudden blue flash ignites the high-proof whiskey, jolts Maya's elbow straight into the heavy Maglite, and sends four pounds of solid aircraft aluminum cracking squarely into your skull before you can roll clear. You're pronounced dead beside the flaming nightstand—eliminated from Swipah in Raleigh's weirdest house call."
       ],
-      "title": "Ticketed Permanently by Trooper Maya Hollis..."
+      "title": "Maglite Mishap with Trooper Maya Hollis"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You dressed up for a cozy Raleigh bourbon night, only for Trooper Maya Hollis to spend seventy uninterrupted minutes recounting high-speed I-95 pursuits over pulled pork. Every flirty touch on her knee earned a friendly reminder about defensive driving.",
-        "Inside her ranch home later, she finally pulled you close by the hallway arch, kissing your neck while your fingers slid under her rust sweater. Just as she gasped against your lips and your hand dipped inside her jeans, her sergeant radioed about an overturned tanker.",
-        "Maya clipped on her slate-gray uniform belt, apologized warmly from the porch, and sped off with lights flashing, leaving you completely unsatisfied with zero orgasms delivered."
+        "Still lake water reflects the golden Raleigh sunset as Maya Hollis leads you down her wooden dock with two neat bourbons, her warm hand sliding down your waist to pull your hips flush against her strong curves.",
+        "The kiss is electric—until you lean back playfully against the weathered cedar railing, hear a sharp crack of dry rot, and both of you pitch backward straight into four feet of freezing green lake muck. Your phone sinks immediately, your boots fill with silt, and Maya loses her favorite jacket to a snapping turtle.",
+        "Dripping mud and shivering uncontrollably on the grass, you both dissolve into hysterical laughter before she lends you dry sweatpants and drives you home smelling like a drainage pond."
       ],
-      "title": "Radar-Blocked by Trooper Maya Hollis!"
+      "title": "Lake-Dock Plunge with Trooper Maya Hollis"
     },
     "good": {
       "paragraphs": [
-        "After neat bourbons at a candlelit Raleigh booth, Maya brought you home and kissed you breathless against the front door before the lock even clicked. She peeled off her sweater, guided your mouth onto her warm, full breasts, and ground her curvy hips warmly against your thigh.",
-        "Sliding her jeans down, you settled between her strong thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped, gripped your shoulder, and came shuddering against your mouth. Then she flipped you cleanly beneath her and returned the favor with commanding skill.",
-        "Small flaw: halfway through your climax, a porch motion floodlight clicked on outside the bedroom blinds. Still, an intense, deeply satisfying B+ night."
+        "Zero rush and maximum heat—that's the Maya Hollis special once the badge comes off. With a warm summer storm tapping against her Raleigh porch roof, she poured two smooth bourbons, pulled you into her lap on the wide glider, and traded slow, teasing banter until your thighs were aching.",
+        "Carrying you inside to her soft quilt, she eased your shirt over your head, kissed every inch of your breasts, and parted your legs with steady, confident hands. Her tongue traced your wet clit in deep, unhurried strokes while two fingers curled firmly inside your pussy until you clutched her shoulders and came shaking against her mouth.",
+        "You slid straight down between her lush thighs to return the favor, licking and sucking her until her breath hitched and she clamped tight around your face in a long, blissful finish."
       ],
-      "title": "Raleigh After-Hours with Trooper Maya Hollis!"
+      "title": "Stormy Porch Slow Burn with Trooper Maya Hollis"
     },
     "great": {
       "paragraphs": [
-        "Maya cleared her whole weekend at a secluded Jordan Lake cabin where patrol radios stayed off in the trunk. After sunny dock swims in swimsuits, she led you straight into the cool bedroom at dusk and kissed every inch down your neck, breasts, and belly.",
-        "She parted your thighs and ate your pussy out deeply until your back arched off the sheets and you came gasping into the pillows. Reversing roles, you climbed between her lush, caramel-toned thighs and licked and fingered her relentlessly until she shuddered through two rolling orgasms.",
-        "You drifted off wrapped in each other's arms with warm Carolina pine air drifting through the window."
+        "Flashing that famous trooper stare the second her front door clicks shut, Maya backs you cleanly against the hallway wall and murmurs, \"Hands behind your back, ma'am—you're way over the limit tonight.\" Your knees go weak on the spot.",
+        "She marches you playfully into her dim bedroom, peels your jeans off, and eats your soaking pussy with commanding, relentless precision until you're squirming and pleading for more. Strapping on a sleek leather harness, she flips you onto your stomach, grips your hips with strong, protective hands, and drives deep inside you—setting a fierce, steady pace that wrings three dizzying orgasms straight out of your chest.",
+        "Collapsing tangled and drenched afterward, she drops the authority act completely, kisses your forehead with genuine warmth, and pulls the quilt over both of you."
       ],
-      "title": "Carolina Pines Bliss with Trooper Maya Hollis!"
+      "title": "Pulled Over & Commanded by Trooper Maya Hollis"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in Raleigh, Maya invited you into her spotless garage gym to show off her patrol cruiser's tactical gear trunk. Pushing you playfully onto a heavy rubber gym mat, she peeled off your top and traced her hot tongue down between your thighs until your knees buckled.",
-        "Just as her skilled mouth brought you hovering right at the crest of release, you carelessly joked that highway patrol troopers are basically just overpaid meter maids with fast cars.",
-        "Maya went ice cold, stood up smoothly, and snapped rigid hinged handcuffs around your wrists before locking you inside the cruiser's sealed rear K9 cage with the exhaust routed straight through the divider. Permanently eliminated from Swipah!"
+        "Group chat panic text from your best friend at 8:55 AM: \"BABE PLEASE TELL ME YOU'RE NOT THE SWIPAH DATE ON WRAL NEWS RIGHT NOW—RALEIGH POLICE JUST CORDONING OFF TROOPER HOLLIS'S LAKE DOCK!\"",
+        "Piecing together the chilling witness timeline in the chat: after a scorching hot night of sex in Maya's bedroom, you had casually laughed and admitted you were the mystery driver who blew past her speed trap at 104 mph on I-40 last month and got away clean. Turns out twenty years of highway pride is a line nobody crosses.",
+        "According to the coroner's brief, Maya smiled coldly, offered you a 'victory nightcap' spiked with heavy sedative, and calmly sank your car with you strapped into the driver's seat right off the deep end of her boat ramp. Your friends are horrified—you're officially deceased and eliminated from Swipah."
       ],
-      "title": "Booked & Sealed by Trooper Maya Hollis..."
+      "title": "I-40 Grudge Match with Trooper Maya Hollis"
     }
   }
 };

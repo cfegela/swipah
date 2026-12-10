@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for erin-becker
+// Bespoke Swipah date recaps for erin-becker
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a fiery Denver steakhouse date, you instead watched Capt. Erin Becker spend the entire appetizer scanning the dining room ceiling for sprinkler-head clearance violations. Every time you tried sliding closer in the booth, she critiqued the restaurant's emergency exit signage.",
-        "Back at her brick bungalow, she slipped off her navy uniform shirt and kissed you hard against the entryway wall, pressing her strong curvy 48-year-old chest against yours while your cock strained against your jeans. Sadly, the moment your hands cupped her hips, her battalion alert phone blared on the counter.",
-        "Erin zipped her tactical trousers, tossed a protein bar into your lap, and peeled out of the driveway toward a four-alarm warehouse fire—leaving you with raging blue balls and zero orgasms."
+        "MIDNIGHT GROUP TEXT (12:48 AM): \"Boys, pour one out for me—I was literally two seconds from getting my brains fucked out by Capt. Erin Becker at her mountain cabin when three drunk off-duty firefighters from Truck 12 kicked the porch door open yelling about a fantasy football draft.\"",
+        "\"Erin had my pants around my knees on the bear-skin rug and her gorgeous curvy body pressed right against my cock, and instead of throwing them out, she yelled 'Grab a beer, idiots!' and challenged her lieutenant to an arm-wrestling rematch on the kitchen island.\"",
+        "\"I sat there half-hard eating cold steak fries while four massive Denver firefighters cheered and broke a barstool. Eventually I sneaked out the mudroom and drove back down the mountain solo.\""
       ],
-      "title": "Alarm-Blocked & Blue-Balled by Capt. Erin Becker!"
+      "title": "Truck 12 Crashes Capt. Erin Becker's Cabin"
     },
     "good": {
       "paragraphs": [
-        "After sharing smoky bourbon and thick steaks in Denver, Erin brought you back to her bungalow and took command before the deadbolt even clicked. She pushed you back onto the bed, dropped effortlessly to her knees, and sucked your hard cock with confident, breathless intensity.",
-        "Once you were aching and slick, she stripped naked, climbed astride your hips, and sank all the way down onto your shaft. Holding onto her strong shoulders and squeezing her full, curvy breasts, you thrust upward into her wet pussy while she rode you with athletic stamina.",
-        "Minor snag: right as you came hard inside her, her bedside scanner squawked a false-alarm dispatch tone. Still, a commanding, wonderfully sweaty B+ night."
+        "\"Forget the steakhouse—come around back before I lose my patience,\" Capt. Erin Becker growls, grabbing your collar in the gravel lot behind a Denver dive bar and shoving you gently into the roomy backseat of her lifted pickup. Before the dome light even fades, her confident hands are already unzipping your jeans.",
+        "She drops her warm mouth straight onto your hard cock, sucking you with wicked, commanding rhythm until you're gripping the leather headrests and swearing under your breath. Then she hikes her denim skirt over her lush, curvy hips and slides straight down onto your shaft in one slick, breathless motion.",
+        "With the tinted windows fogging fast in the mountain air, she rides you hard and dirty until the truck shocks squeak, gripping your shoulders as you both come shaking in the dark."
       ],
-      "title": "Four-Alarm Ride with Capt. Erin Becker!"
+      "title": "Backseat Command with Capt. Erin Becker"
     },
     "great": {
       "paragraphs": [
-        "Erin drove you up to a secluded Colorado mountain lake dock on her day off, laughing barefoot in her burgundy swimsuit before hauling you inside the timber cabin before sunset. Stripping naked with zero hesitation, she pulled you onto the thick rug and pressed your mouth onto her breasts.",
-        "You settled between her strong, curvy thighs and licked her dripping pussy deeply until her hips bucked and she ordered you inside her. Driving your thick cock deep, you fucked her in heavy, slapping strokes while her strong legs locked tight around your waist.",
-        "Flipping her onto her knees to finish, you gripped her hips and pounded straight into a massive climax inside her right as she shuddered breathless against the cushions. You spent the night grilling steaks on the porch under crisp mountain stars."
+        "Woodsmoke and sizzling ribeye fill a tucked-away Colorado steakhouse where Erin's teasing grin and strong thigh pressed against yours under the booth make dinner feel like pure foreplay. By the time the check hits the table, you're already dragging her into the dim alley beside the patio for a breathless, hands-everywhere makeout.",
+        "Next stop is her parked SUV overlooking a quiet mountain lake, where she strips off her lace panties, straddles your lap, and rides your throbbing cock under the stars until your windows are completely steamed shut. Still hungry, she drives you straight back to her Denver loft.",
+        "Round three and four tear through her bedroom until sunrise—you burying your face between her soaking thighs until she cries out, then flipping her onto all fours to pound her curvy hips deep and steady until both of you collapse laughing in the dawn light."
       ],
-      "title": "Mountain Dock Heat with Capt. Erin Becker!"
+      "title": "Ribeye, Mountain Lake & Sunrise with Capt. Erin Becker"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in Denver, Erin unlocked the side door of an empty reserve apparatus bay after hours to give you a private tour atop a gleaming red pumper truck. Naked from the waist down on the padded crew bench, she wrapped her warm mouth around your cock until you groaned.",
-        "Straddling your lap, she rode your hard shaft fiercely with bright blue eyes locked onto yours. Right before finishing, you foolishly joked that fire captains mostly just sit in air-conditioned command SUVs while rookies do the work.",
-        "Erin's grin vanished instantly. Before you could pull out, she pinned both your wrists with one firefighter fist, grabbed a brass hose spanner wrench off the jump seat, and crushed your windpipe cleanly against the diamond-plate step. Permanently eliminated from Swipah!"
+        "Never underestimate a fire captain's enthusiasm for testing overhead load capacities—that's the dark-comedy lesson you learn right at the peak of an incredible hookup. Erin had just stripped naked in her Denver loft, straddling your hard cock with glorious, bouncing abandon while you gripped her strong hips.",
+        "Mid-thrust, she grins wickedly and reaches up to test a salvaged brass fire-station alarm bell she bolted directly above her headboard as a \"victory gong.\" The frantic rhythm of your hips shakes the drywall anchors loose with an ominous crunch.",
+        "You hit climax half a second before sixty pounds of solid cast bronze shears off the ceiling and drops squarely onto your forehead with a resonant BONG heard two blocks away. Ringed out mid-orgasm and dead on the mattress, you're eliminated from Swipah."
       ],
-      "title": "Extinguished Permanently by Capt. Erin Becker..."
+      "title": "Saved by Zero Bells: Capt. Erin Becker"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You dressed sharp for a hot Denver evening, only for Capt. Erin Becker to spend seventy minutes testing your knowledge of Colorado wildfire evacuation routes over bourbon. Every flirty touch on her forearm earned a lecture on hydration packs.",
-        "At her bungalow later, she finally pulled you flush against her curvy, strong chest in the kitchen, kissing you hard while your hands slid under her black sweater. Just as she gasped and your fingers dipped inside her damp panties, her battalion radio crackled urgently.",
-        "Erin grabbed her turnout gear bag, apologized briskly, and bolted out into the night, leaving you completely unsatisfied on her kitchen stool with zero orgasms delivered."
+        "Crisp Denver pine air drifts through the open balcony of Erin's mountain Airbnb as she kisses down your throat, her warm, strong hands slipping beneath your sweater to cup your breasts while your thighs press together in anticipation. You're thirty seconds from dragging her straight into bed.",
+        "That's when Erin freezes, squints at the ceiling, and insists on testing the loft's hardwired smoke detector with a rolled-up piece of burning newspaper \"just to be thorough.\" Not only does the alarm scream at ear-splitting volume, it automatically triggers the cabin's smart-security alert and locks the master bedroom pocket door.",
+        "By the time the frantic property manager arrives in pajamas with a crowbar while both of you stand freezing on the porch in mismatched bathrobes, the sexual tension has completely evaporated into the Rockies."
       ],
-      "title": "Dispatched Out by Capt. Erin Becker!"
+      "title": "Smoke-Detector Sabotage with Capt. Erin Becker"
     },
     "good": {
       "paragraphs": [
-        "After neat bourbons at a cozy Denver booth, Erin dragged you into her bungalow bedroom and kissed you breathless before the lights even came on. She peeled off her sweater, guided your mouth onto her warm, full breasts, and ground her curvy hips hard against your thigh.",
-        "Sliding her jeans down, you settled between her strong thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped, gripped your hair, and came shuddering against your mouth. Then she flipped you cleanly onto your back and returned the favor with commanding skill.",
-        "Small flaw: halfway through your climax, her golden retriever barked at a raccoon outside the bedroom window. Still, an intense, deeply satisfying B+ hookup."
+        "I walked into Capt. Erin Becker's cabin expecting bossy shift-commander energy, and instead got the most delicious, unhurried afternoon seduction of my life. While snow dusted the Denver foothills outside, we stretched out by her woodstove trading dry jokes until her strong hand slipped lazily under my shirt.",
+        "She took her sweet time peeling off my jeans, kissing every inch of my stomach before parting my thighs and burying her face in my soaking pussy. Her tongue was slow, steady, and wildly attentive—building me up until my hips bucked off the rug and I came shivering against her mouth.",
+        "Pulling her up, I eased her curvy body onto the cushions and worked my fingers and lips between her thighs until the unflappable fire captain was breathless, flushed, and tangling her fingers in my hair."
       ],
-      "title": "Off-Duty Command with Capt. Erin Becker!"
+      "title": "Woodstove Slow Burn with Capt. Erin Becker"
     },
     "great": {
       "paragraphs": [
-        "Erin booked a private cabin beside a high Colorado lake where you swam all afternoon before locking the cedar doors at dusk. Stripping out of her burgundy swimsuit, she pinned you gently to the flannel quilt and kissed every inch down your neck, chest, and stomach.",
-        "She parted your thighs and ate your pussy out relentlessly until your legs trembled and you came crying out against the pillows. Reversing roles, you climbed between her lush, strong thighs and worked her clit with your tongue and fingers until she arched off the mattress through two rolling orgasms.",
-        "Later you drifted off tangled together with mountain pines humming outside."
+        "Erin pins your wrists effortlessly to the kitchen table during a playful arm-wrestling rematch, smirking down at you with pure, commanding heat. \"You lost,\" she murmurs, her voice dropping an octave as she lifts you straight onto the oak surface and spreads your thighs wide.",
+        "Watching a strong, curvy fire captain switch into full shift-commander mode unlocks a filthy submissive streak you never knew you had. She barks crisp, dirty instructions while strapping on a sleek harness, ordering you to arch your back as she slides deep into your soaking pussy with powerful, relentless strokes.",
+        "Every time you gasp, she grips your hips harder and drives you through three dizzying, leg-shaking orgasms across the table and then the bedroom—proving that losing an arm-wrestling match to Capt. Erin Becker is the best win of your life."
       ],
-      "title": "High-Country Heat with Capt. Erin Becker!"
+      "title": "Shift Commander's Orders: Capt. Erin Becker"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a Denver tavern, Erin led you into the quiet gear-drying room behind an empty firehouse annex. Pushing you gently onto a heavy canvas hose bed, she peeled off your top and traced her hot tongue down between your thighs until your knees weakened.",
-        "Just as her skilled mouth brought you hovering right on the edge of release, you cracked a joke that municipal firefighters mostly just lift weights and nap between false alarms.",
-        "Erin stopped dead, stood up smoothly, and whipped a charged two-inch canvas fire hose loop cleanly around your neck and waist before cracking the brass hydrant valve wide open. Permanently eliminated from Swipah!"
+        "DENVER CORONER INCIDENT REPORT #514: Scene investigation confirms the victim and Capt. Erin Becker engaged in passionate, consensual intimacy at Becker's residence following a steak dinner, with evidence of multiple rounds across the bedroom.",
+        "According to Becker's calm post-arrest confession, while cuddling afterward the victim jokingly bragged about beating Becker's hated Station 9 rival at arm-wrestling last summer—triggering an immediate, unhinged territorial spiral over \"disrespecting Truck 12's undisputed champion.\"",
+        "Before the victim could dress, Becker retrieved a polished ceremonial parade axe mounted above the dresser and delivered a single decisive strike. Victim was pronounced deceased at the scene and eliminated from Swipah."
       ],
-      "title": "Hydrant-Silenced by Capt. Erin Becker..."
+      "title": "Case Report #514: Undisputed Champion Capt. Erin Becker"
     }
   }
 };

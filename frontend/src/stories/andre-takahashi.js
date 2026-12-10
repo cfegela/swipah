@@ -2,70 +2,70 @@
 export default {
   "straight": {
     "bad": {
+      "title": "Vital Signs Killed the Vibe with Andre Takahashi",
       "paragraphs": [
-        "Hoping for a dreamy Honolulu lanai evening, you instead watched Andre Takahashi spend seventy minutes calmly analyzing everyone's airway Mallampati score across the Waikiki patio.",
-        "Back at his airy Kailua home, he poured cold pineapple-rum highballs, slipped off your silk sundress, and traced velvet hands down your thighs until your pussy soaked through. Just as you slid his linen shorts down, his surgical call pager buzzed for an emergency midnight C-section anesthesia consult.",
-        "Andre kissed your forehead softly, threw on his scrubs, and headed over the Pali—leaving you wet and completely stranded."
-      ],
-      "title": "On-Call Scrubbed & Left Wet by Andre Takahashi!"
+        "\"Hold still, your resting heart rate is spiking into the nineties and that's terrible for your endothelium,\" Andre Takahashi murmurs right as your sundress hits his Honolulu bedroom floor. You blink at him, half-naked and dripping, while he clips a portable pulse oximeter onto your index finger instead of reaching for your breasts.",
+        "Turns out this velvet-voiced nurse anesthetist has a strict personal rule about keeping his bedroom \"hemodynamically balanced\" before penetration. Every time you arch your hips or moan as his hand grazes your clit, he pauses, checks the little glowing red readout on your finger, and makes you lie completely flat for two minutes until your numbers drop.",
+        "By the third clinical timeout, your pussy is drier than a Waikiki beach towel, so you unclip the monitor, slide back into your dress, and let him monitor his own pulse solo."
+      ]
     },
     "good": {
+      "title": "Velvet Hands on the Lanai with Andre Takahashi",
       "paragraphs": [
-        "After grilled mahi and cold sake in Honolulu, Andre brought you back to his quiet Kailua bedroom and undressed you with soothing, unhurried hands. Dropping between your thighs, he licked your clit with hypnotic, gentle precision until your legs trembled.",
-        "Sliding his hard cock deep into your soaked pussy, he fucked you in smooth, rolling strokes while ocean tradewinds stirred the sheer curtains.",
-        "Minor hiccup: a gecko chirped loudly from the window screen right as he finished inside you. Still, a silky, deeply satisfying B+ night."
-      ],
-      "title": "Kailua Tradewinds with Andre Takahashi!"
+        "Warm Oahu trade winds rattle the palms outside Andre's lanai, carrying the scent of grilled mahi and sweet pineapple rum while you brace yourself for him to talk shop all night. Instead, that eerie surgical calm you worried would feel clinical turns into the most hypnotic foreplay of your life.",
+        "He peels off your swimsuit cover-up with unhurried, steady hands, reading every tiny shiver along your ribs without asking a single clumsy question. Lowering you onto the cushioned daybed, he kisses down your stomach and works your clit with velvety, relentless precision—never speeding up too soon, holding you right on the razor's edge until your thighs shake and you soak his chin.",
+        "When he finally slides his thick cock into your slick pussy, his easy dad-bod presses warm and solid over yours, thrusting slow and deep until you climax again with the ocean rain drumming softly on the tin roof."
+      ]
     },
     "great": {
+      "title": "No Regrets in Honolulu with Andre Takahashi",
       "paragraphs": [
-        "Andre grilled miso butterfish on his candlelit lanai while ocean rain tapped the palms, then carried you straight to bed and spent twenty velvet minutes kissing every inch of your skin before eating your pussy into a trembling first climax.",
-        "Pulling you straddling across his lap, he guided his thick cock all the way inside and rolled his hips deep until a second, blinding orgasm washed over you right as he came warm and deep.",
-        "You fell asleep wrapped in his quiet arms listening to island rain."
-      ],
-      "title": "Oahu Lanai Heaven with Andre Takahashi!"
+        "Waking up tangled in Andre's damp cotton sheets with a cold pineapple highball on the nightstand and a delicious ache between your thighs is officially your new favorite Oahu pastime. You can barely walk to the bathroom, and every sore muscle tells a filthy story from the night before.",
+        "Piecing it backward makes you blush all over again: sunset outrigger paddling that ended with him pulling your bikini bottoms aside in the boathouse shadows, his velvet voice groaning as he buried his face between your legs. Back on his lanai, he bent you over the wooden railing under the tropical rain and fucked your wet pussy deep and steady until your moans echoed down the hillside, then carried you inside for two more breathless rounds.",
+        "Now he wanders in wearing nothing but linen shorts, holding a plate of warm kalua pork and grinning like a man who knows you're canceling your flight home."
+      ]
     },
     "murdered": {
+      "title": "Last Pineapple Highball with Andre Takahashi",
       "paragraphs": [
-        "After sunset drinks near Waikiki, Andre drove you up a quiet Pali Lookout turnaround shrouded in mist and reclined the passenger seat of his SUV, kissing between your thighs until your breath hitched and you begged for him inside you.",
-        "Sliding his thick cock deep into your wet pussy, he held your hips smoothly. Right before climax, you laughed and teased that CRNAs are just anesthesia nurses pretending to be real anesthesiologists.",
-        "Andre's velvet calm turned glassy cold. Pressing one smooth palm firmly over your mouth, he reached into his console clinical kit for a pre-filled succinylcholine syringe and drove it cleanly into your neck vein, paralyzing your lungs in thirty seconds flat. Permanently eliminated from Swipah!"
-      ],
-      "title": "Anesthetized Permanently by Andre Takahashi..."
+        "10:45 PM audio memo to your best friend: \"Girl, Honolulu just peaked. Andre Takahashi is forty-nine, built like a warm bear, and just ate my pussy on his lanai until I saw Honolulu's entire skyline spin. He's mixing us a second round of pineapple-rum highballs right now and I might never leave Oahu.\"",
+        "Voice note at 11:08 PM: \"Okay wait... my tongue feels super heavy and my legs won't lift off the daybed. Andre's smiling so calmly while he uncaps a little glass vial on the bar cart, saying he picked my Swipah profile weeks ago because I have the exact quiet build he likes for his private collection.\"",
+        "Voice note at 11:11 PM—nothing but the hiss of tropical rain hitting a tin roof and Andre's velvet voice softly counting backward from ten as the sedative stops your heart. You're dead on the lanai before the ice even melts, cleanly eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Poke Counter Meltdown with Andre Takahashi",
       "paragraphs": [
-        "You met Andre Takahashi in Honolulu expecting a soothing island night, only for him to spend dinner lecturing you on propofol titration curves while your drinks melted.",
-        "Back at his Kailua house, he kissed you deeply on the lanai and slid his warm hand into your shorts, getting your cock hard while you pulled off his aloha shirt. Just as you dropped to your knees, his hospital call tone chimed for an emergency trauma OR.",
-        "Andre apologized softly, grabbed his scrub bag, and drove off—leaving you hard and stranded."
-      ],
-      "title": "OR-Called & Left Hard by Andre Takahashi!"
+        "Getting banned from a Honolulu poke market before appetizers wasn't on your bingo card, yet Andre Takahashi pulled it off without ever raising his voice above a whisper. Five minutes into your date, you were already hard in your shorts just listening to his velvet murmur and watching his strong hands gesture across the table.",
+        "Then he takes one bite of the shoyu ahi, sets his chopsticks down with terrifying serenity, and walks straight behind the seafood counter to lecture the terrified teen clerk on sesame-oil ratios and limu hydration. When the manager steps in, Andre calmly reorganizes three display trays of raw tuna to prove his point until security escorts both of you into the humid parking lot.",
+        "Standing beside a dumpster smelling faintly of raw fish while Andre mutters about \"tragic sodium imbalance,\" your erection evaporates completely and you bail into the nearest cab."
+      ]
     },
     "good": {
+      "title": "Saltwater Soak to Bedroom Stroke with Andre Takahashi",
       "paragraphs": [
-        "After poke and cold sake in Honolulu, Andre led you into his breezy bedroom and kissed you breathless. Dropping smoothly to his knees, he sucked your cock with calm, velvet skill until your knees went weak.",
-        "Guiding you onto the bed, he slicked up his thick cock, eased smoothly into your tight hole, and fucked you in hypnotic, rolling strokes.",
-        "Minor hiccup: his bamboo wind chimes clattered loudly in a sudden gust right before he came inside you. Still, a smooth, sexy B+ night."
-      ],
-      "title": "Velvet Island Calm with Andre Takahashi!"
+        "Tipping an outrigger canoe fifty yards off Waikiki leaves you coughing up Pacific saltwater and clutching a bruised shin while Andre hauls you onto the sand laughing so hard his curls bounce. You're convinced the night is toast until he pulls you into his outdoor cedar shower to rinse the sand off your skin.",
+        "Under the warm spray, his big, soothing hands glide over your chest and down your waist, peeling off your wet trunks and wrapping firmly around your stiffening cock. He drops to his knees on the wooden slats, taking you deep down his throat with unhurried, wet suction while his fingers tease your hole until you're braced against the fence groaning.",
+        "Dragging you dripping onto his bedroom floor, he slicks up his thick shaft and sinks deep inside you, his heavy hips rolling slow and rhythmic until you shoot across his chest hair and he shudders deep inside your ass."
+      ]
     },
     "great": {
+      "title": "Forty-Eight Hours on Oahu Time with Andre Takahashi",
       "paragraphs": [
-        "Andre poured pineapple-rum highballs on his lanai while tradewinds cooled the night, stripped off your shirt slow in the bedroom, and rimmed your hole until you whimpered out loud. Sliding his thick cock all the way inside you, he moved with effortless, deeply attentive rhythm.",
-        "He fucked you deep and steady while stroking your cock in crisp sync until you shot hot ropes across the sheets right as he groaned and flooded deep inside.",
-        "You fell asleep listening to soft Pacific surf down the lane."
-      ],
-      "title": "Honolulu Velvet Bliss with Andre Takahashi!"
+        "Sunday 4:20 PM text to your best friend: \"Update—I am STILL at Andre's house, I haven't worn underwear since Friday sunset, and my hole is officially on island time.\" You're sprawled naked across his lanai hammock while he grills fresh mahi ten feet away in nothing but a sarong.",
+        "Friday started with one cold rum drink and spiraled straight into him pinning you against his sliding glass doors, rimming you breathless before sliding his thick cock deep inside and fucking you slow until midnight. Saturday was a hazy marathon of shower blowjobs, nap-sex while ocean rain tapped the tin roof, and you riding his cock on the sofa until your thighs gave out.",
+        "Your phone buzzes with your friend begging for details, so you snap a blurry pic of two empty highball glasses and text back: \"Send clean shorts and ibuprofen, I'm not leaving until Monday.\""
+      ]
     },
     "murdered": {
+      "title": "Wrong Cooler on the Lanai: Andre Takahashi",
       "paragraphs": [
-        "After late drinks in Honolulu, Andre parked at a secluded North Shore beach turnout after midnight and pulled your shorts down across the folded backseat of his SUV, sucking you hard before pushing deep inside your hole.",
-        "His steady thrusts rocked the car gently. Right as climax built, you chuckled and teased that CRNAs just babysit sleeping patients while surgeons do the real work.",
-        "Andre went dead silent. Pressing your face flat into the leather seat, he clamped a loaded medical anesthesia mask connected to a portable nitrous tank tightly over your nose and mouth until every breath faded forever. Permanently eliminated from Swipah!"
-      ],
-      "title": "Put Under Forever by Andre Takahashi..."
+        "The scent of grilled mahi and plumeria drifts through Andre's breezy Honolulu bedroom as he finishes fucking you slow and deep against the headboard, his big hands gripping your waist until you both collapse breathless into the sheets. Glowing and thirsty, you pad naked into his spotless garage to grab another cold beer from the gleaming steel chest freezer.",
+        "You pop the heavy lid expecting frosty bottles—and stare straight into row after row of vacuum-sealed glass jars labeled with dates, blood types, and neat surgical notes, nestled right beside a pair of human kidneys packed in dry ice.",
+        "Before your scream even clears your throat, Andre's calm, velvet hand clamps gently over your mouth from behind and a cold pinch slides into the side of your neck. Your knees fold silently onto the concrete floor—officially deceased, neatly packed on ice, and eliminated from Swipah."
+      ]
     }
   }
 };

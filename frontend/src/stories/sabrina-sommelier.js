@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for sabrina-sommelier
+// Bespoke Swipah date recaps for sabrina-sommelier
 export default {
   "straight": {
     "bad": {
+      "title": "Palate-Shamed Out of Bed by Sabrina Vance",
       "paragraphs": [
-        "Your night with Sabrina goes downhill at a casual St. Helena pizza parlor when she loudly sniffs the plastic screw-cap off a cheap house Chianti and spends twenty minutes rank-ordering the neighboring table's palate sophistication. When she asks you to blind-taste a mystery pour and you confidently guess \"grape juice,\" she sighs like you just insulted her ancestors.",
-        "Miraculously, she still comes back to your place, letting you unbutton her silk blouse while your cock strains hard against your jeans. You're seconds away from pulling off her panties when Sabrina spots your cheap wooden wine rack tucked right next to your hissing bedroom radiator. She recoils off your lap mid-kiss like she just caught you murdering kittens.",
-        "Delivering a blistering ten-minute lecture on cooked tannins and the ruined terroir of a 2014 Bordeaux, Sabrina snaps her bra back shut while your erection withers into pure humiliation. She snatches her $4,000 Austrian stemware travel case off your coffee table, pronounces you irreconcilably incompatible, and storms out into the St. Helena night."
-      ],
-      "title": "Cork-Sniffing Catastrophe with Sabrina!"
+        "You have never seen a hard-on vanish faster than when a sommelier grades your tongue like a corked bottle of Merlot. Everything is electric back at Sabrina's St. Helena cottage—her silk slip pooling at her ankles, your cock throbbing against her hip—until she pauses mid-kiss and frowns.",
+        "\"Did you eat garlic bread at lunch, or is that residual cheap supermarket Prosecco on your breath?\" she asks, pulling back to sniff the air like a bloodhound. Before you can answer, she announces that she has a strict personal rule against sleeping with anyone who scores below a 'Tier Two Palate' on her mental dinner-guest leaderboard.",
+        "She hands you a glass of room-temperature sparkling water to 'cleanse your profile' and suggests you try again after taking a wine fundamentals course—leaving you zipping your fly and heading straight for the Napa highway."
+      ]
     },
     "good": {
+      "title": "Barrel-Room Quickie with Sabrina Vance",
       "paragraphs": [
-        "True to form, Sabrina shows up to your St. Helena cabin bearing an unforgettable vintage bottle and refuses to let you open the dusty supermarket prosecco hiding in your fridge. She builds an architectural masterpiece of a charcuterie board on your counter, playfully forgiving the fact that your modest wine rack sits dangerously close to the radiator once you start kissing her neck.",
-        "Things turn filthy fast between the prosciutto and aged Manchego. Sabrina hikes up her sundress and straddles your lap on the kitchen island, guiding your throbbing cock into her wet pussy while you suck hard on her nipples. She rides your dick with fierce, wine-flushed enthusiasm, though you have to stretch one arm out mid-thrust to rescue two pieces of her $4,000 hand-blown Austrian stemware from wobbling off the edge.",
-        "Glassware safely spared, you flip her over onto the farmhouse rug and pound her from behind until she shudders through a loud orgasm and you bust across her lower back. Still naked and sticky with sweat, Sabrina sniffs a leftover fig, ranks your bedroom stamina above her sommelier peers, and passes out happily curled against your chest."
-      ],
-      "title": "Charcuterie & Chill with Sabrina!"
+        "Sabrina's fingers are already fumbling with your belt buckle behind a towering row of French oak barrels before the St. Helena tasting room even finishes locking up. Skip the three-hour charcuterie lecture—she flashes a wicked smirk, drops to her knees on the cool stone floor, and swallows your hard cock with bold, velvety enthusiasm.",
+        "Hearing footsteps on the gravel outside only makes her wetter; she stands up, hikes her fitted skirt past her hips, and braces her palms against a vintage Bordeaux cask while murmuring for you to hurry. You slide straight into her dripping pussy from behind, gripping her narrow waist and thrusting hard in the dim amber shadows.",
+        "Both of you finish stifling loud, breathless moans against the oak staves, smoothing your clothes just in time to stroll past the vineyard manager like you were only admiring the cellar humidity."
+      ]
     },
     "great": {
+      "title": "Five-Star Napa Crawl with Sabrina Vance",
       "paragraphs": [
-        "Sabrina brings a rare 2014 Bordeaux to a sunlit St. Helena vineyard terrace, casually greeting the estate owner by his first name before pouring you a blind flight. When you swirl the golden Jura vin jaune, grin, and correctly name the Savagnin grape on the first sniff, her jaw drops—you just shot straight to number one on her palate sophistication rankings.",
-        "Ten minutes later she drags you into the cool private barrel room, kicks off her heels, and drops straight to her knees to worship your hard cock like it's a priceless Grand Cru. Once you're aching, you hoist her onto an oak wine barrel and drive your dick deep into her dripping pussy, gripping her ass while her tits heave with every breathless, echoing thrust.",
-        "You bury your face between her thighs to eat her out until she screams across the cellar, then finish deep inside her as she claws down your back. Afterward, she pops a real vintage Champagne—refusing to let you near cheap sparkling wine—and feeds you artisanal triple-cream brie off her naked stomach while whispering you're invited back forever."
-      ],
-      "title": "Savagnin & Sin with Sabrina!"
+        "Five glorious stars — Started with blind-tasting a rare Jura vin jaune on a sun-drenched St. Helena terrace where Sabrina's bare foot slid straight up my thigh under the tablecloth. By sunset, we'd ducked into a private vineyard gazebo where she straddled my lap, sank her wet pussy onto my aching cock, and rode me hard while the Napa hills turned gold.",
+        "Round two relocated to her stone cottage kitchen amid a glorious wreck of artisanal cheeses and spilled Cabernet—I bent her over the marble island, ate her dripping clit until her heels clattered against the cabinets, and then pounded her deep until she cried out and soaked my thighs.",
+        "Finished at sunrise tangled in crisp Egyptian cotton with a third slow, dreamy climax and zero cheap sparkling wine in sight. Best multi-location vintage of my life."
+      ]
     },
     "murdered": {
+      "title": "Austrian Stemware Disaster with Sabrina Vance",
       "paragraphs": [
-        "Sabrina lures you down into her candlelit St. Helena stone cellar, pouring velvety 2014 Bordeaux straight onto her bare breasts and daring you to lick every drop off. Drunk on lust and fine tannins, you tear off your clothes, slam her gently against the cool stone wall, and slide your hard cock deep into her slick, eager pussy while she moans in your ear.",
-        "As your hips drive faster and her tits bounce wildly against your chest, Sabrina handcuffs your wrists to an iron barrel rack—promising a kinky grand finale before you cum. Suddenly, she catches a whiff of cheap radiator-warmed box wine you brought as a gag gift, and her sultry smirk twists into the dead-eyed rage of a purist certified sommelier.",
-        "\"Irreconcilably incompatible,\" Sabrina hisses, smashing one of her $4,000 hand-blown Austrian wine glasses against the stone and holding the jagged crystal stem to your carotid artery. Before your stunned erection can even soften, she slices cleanly, calmly decanting your blood into a crystal carafe to inspect its legs and terroir. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Decanted to Death by Sabrina!"
+        "8:30 PM: Three flights of velvet St. Helena Pinot Noir and Sabrina is purring against your neck, pulling you straight onto her antique mahogany dining table surrounded by her prized four-thousand-dollar Austrian crystal stemware.",
+        "10:15 PM: Clothes are scattered across the Persian rug and you're buried deep inside her wet pussy, thrusting hard enough to make the heavy table rock while she arches her back and screams your name. In a wild surge of passion, her heel kicks a towering decanter, sending a cascade of razor-thin hand-blown crystal shattering across the tabletop.",
+        "10:17 PM: You lose your footing on a puddle of vintage Bordeaux, slip forward mid-thrust, and land throat-first directly onto a jagged shard of hand-blown Austrian stemware. Sabrina stares in horror at the ruined decanter as you bleed out on the mahogany—officially dead and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Cork-Sniffing Meltdown with Sabrina Vance",
       "paragraphs": [
-        "Dinner starts off bumpy in St. Helena when Sabrina takes one whiff of your Pinot Grigio, scoffs about its weak terroir compared to a 2014 Bordeaux, and spends half an hour condescendingly grading the waiter's palate sophistication. When she blindfolds you to taste a Jura vin jaune and you blurt out \"expired apple cider,\" her tight smile drops straight to zero.",
-        "Hoping physical chemistry can save the evening, you take her back to your apartment and start making out furiously against the hallway wall. You've got one hand sliding inside her lace panties and her nipple between your teeth when Sabrina peeks past your shoulder—and spots your cheap wine rack resting flush against a blasting hot radiator.",
-        "Sabrina shrieks as if she just witnessed a war crime, shoving your damp fingers out of her underwear before you even reach her clit. Delivering a frosty sermon on cooked bottles and irreconcilable incompatibility, she scoops up her charcuterie knife and marches out the door—leaving you stranded, horny, and banned from every St. Helena tasting room."
-      ],
-      "title": "Radiator Ruin with Sabrina!"
+        "\"This cork smells like wet cardboard and existential failure!\" Sabrina announces at full volume inside a casual St. Helena pizza parlor, holding a screw-top bottle cap under the teenage server's nose like it's a crime scene exhibit. Ten minutes ago she was flirting shamelessly across the booth, her thumb tracing your wrist.",
+        "Now the entire restaurant is dead silent as she launches into a fifteen-minute theatrical meltdown about Napa tourism, improper cellar storage, and the travesty of chilling red wine next to garlic knots. You try to tug her sleeve and whisper that you can just go back to her place, which only inspires her to grade the owner's palate out loud.",
+        "When the manager finally comps your pizza just to get you out the door, your attraction has curdled faster than bad Chardonnay, and you call it a night on the curb."
+      ]
     },
     "good": {
+      "title": "Five-Star Rainy-Day Tasting with Sabrina Vance",
       "paragraphs": [
-        "You knew Sabrina was intense when she shamelessly sniffed the cork at a casual St. Helena pizza dinner, then casually rank-ordered your mutual friends' palate sophistication over garlic knots. Still, she brought an outrageous vintage Burgundy to your place and refused to let you pour cheap celebratory sparkling wine, melting any lingering snobbery with one filthy, wine-stained kiss against your front door.",
-        "Clothes fly off across your living room rug as you push Sabrina back onto the sofa and bury your face in her soaked pussy. She bucks wildly against your tongue, tugging your hair while her other hand frantically fingers you to a dizzying, toe-curling climax. Things only briefly pause when your thrashing elbow nearly sends her $4,000 hand-blown Austrian stemware tumbling off the side table.",
-        "Catching the crystal goblet mid-air with one hand while keeping two fingers buried inside her with the other earns you an instant standing ovation. Breathless and grinning, Sabrina licks spilled cabernet off your collarbone, bumps you straight up her guest hierarchy, and stays until morning feeding you leftover brie in bed."
-      ],
-      "title": "Tasting Notes & Tangled Thighs with Sabrina!"
+        "Rating: 5/5 — Sometimes skipping the hype for a lazy rainy afternoon on a St. Helena sofa beats every fancy bar in California. Sabrina opened a silky 2014 Bordeaux, fed me figs and triple-cream brie off her fingertips, and spent an hour teasing my thighs with featherlight touches until I was practically begging.",
+        "When she finally eased me back against the velvet cushions, her mouth was pure luxury—licking slow, deliberate strokes over my swollen clit while two skilled fingers curled deep inside my wet pussy until I arched off the couch in a loud, shuddering climax.",
+        "I returned the favor right there on the rug, tasting wine and slick heat on her skin until her legs trembled around my shoulders. Unhurried, filthy, and worth every sip."
+      ]
     },
     "great": {
+      "title": "Blind-Tasting Marathon with Sabrina Vance",
       "paragraphs": [
-        "Sabrina greets you at a private St. Helena estate she has VIP access to through first-name vineyard owner ties, unveiling a breathtaking charcuterie board and a rare bottle of grower Champagne. When you blind-taste her Jura vin jaune and smoothly identify the Savagnin grape, her eyes darken with pure lust—she immediately declares your palate sophistication number one in Napa Valley.",
-        "Back in the vineyard guest villa, you undress each other slowly until your bare breasts press flush together on cool linen sheets. Sabrina dives between your legs, licking broad, slow circles over your aching clit while sliding two skilled fingers deep inside your dripping pussy. You return the favor by straddling her face, grinding wetly against her mouth until you both gasp through back-to-back orgasms.",
-        "After catching your breath, you strap on a silky silicone toy and fuck her deep and steady from behind while gripping her hips in the candlelight. Sabrina cries out into the pillows, trembling hard before pulling you down into a messy, champagne-soaked cuddle—already planning a 2014 Bordeaux tasting breakfast in bed."
-      ],
-      "title": "Vintage Climax in St. Helena!"
+        "Turns out being blindfolded by a bossy Napa sommelier unlocks a whole kink you never saw coming. Sabrina ties a silk scarf over your eyes in her candlelit St. Helena bedroom, announcing that tonight's tasting menu consists entirely of her body—and if you guess wrong, you owe her a forfeit.",
+        "She drags a chilled strawberry across your hard nipples, then lowers her dripping pussy straight onto your mouth so you can drink her down until her thighs lock around your face and she moans out loud. For your 'forfeit,' she straps on a sleek harness, flips you onto your hands and knees on the velvet ottoman, and fucks you deep and relentless while whispering filthy tasting notes in your ear.",
+        "By the time the blindfold finally comes off three hours later, you're drenched, breathless, and convinced Sabrina Vance deserves a Michelin star for bedroom service alone."
+      ]
     },
     "murdered": {
+      "title": "Radiator Sacrilege by Sabrina Vance",
       "paragraphs": [
-        "Sabrina invites you to her secluded St. Helena farmhouse for an after-hours charcuterie and blind-tasting night, greeting you in sheer black lingerie with zero intentions of staying dressed. Within twenty minutes, you're pressed naked onto her massive marble butcher block, moaning helplessly as she sucks your nipples and grinds her slick, warm pussy hard against your thigh.",
-        "Drunk on lust and rare vintages, you slide down to eat her out on the cool kitchen tile, licking her clit furiously until she arches her back and grabs a nearby stainless-steel cheese wire for leverage. Just as she's trembling on the brink, your flailing heel accidentally shatters two goblets from her $4,000 hand-blown Austrian stemware collection across the floor.",
-        "Her orgasmic gasp instantly turns into an icy, terrifying whisper about unforgivable palate sins. Before you can scramble off the tile, Sabrina loops that razor-thin steel charcuterie wire cleanly around your throat, pulling tight until the vineyard moonlight fades to black while murmuring notes on your final bouquet. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Cellar Terroir Trap with Sabrina!"
+        "Sabrina's silk robe is already on your bedroom floor and her tongue is working magic on your clit, bringing you to a dizzying, breathless climax that leaves your thighs shaking against her shoulders. Still glowing, you reach up to grab a celebratory bottle from the wooden rack beside your radiator.",
+        "Sabrina freezes mid-kiss, her gaze locking onto the lukewarm bottles humming three inches from the iron heating pipes. A terrifying, glassy calm washes over her face as she whispers that storing Bordeaux beside a radiator isn't a mistake—it's a moral crime against terroir.",
+        "Before you can laugh it off, she grabs a heavy cast-iron wine press from your shelf and brings it down squarely across your temple, muttering about saving the remaining vintages from your negligence. You're pronounced deceased beside the radiator—officially eliminated from Swipah."
+      ]
     }
   }
 };

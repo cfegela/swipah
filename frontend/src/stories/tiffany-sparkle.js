@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for tiffany-sparkle
+// Bespoke Swipah date recaps for tiffany-sparkle
 export default {
   "straight": {
     "bad": {
+      "title": "Bravo-Con Confession Killer with Tiffany Sparkle",
       "paragraphs": [
-        "Tiffany Sparkle drags you from the Rooftop Mimosa Lounge at hour six of bottomless brunch, three spicy passionfruit margaritas deep and screaming Bravo network spoilers over every table. You endure three straight hours of reality TV dissection just hoping that once you reach her apartment, she'll slip out of her matching loungewear and let you near her pussy.",
-        "You start a thriller at her place and finally lean in to kiss her neck and cup her tits, only for Tiffany to shove a blinding ring light in your face and record a loud TikTok lip-sync during the movie's climax. When you tug her shorts down anyway, she smacks your hand away because your half-hard dick ruins her framing.",
-        "Before you can recover your dignity, her group chat erupts with a blurry rumor about a BravoCon divorce, which she treats like breaking national news. She kicks you onto the sidewalk mid-boner, screaming into her phone while you trudge home alone, stone-cold sober and permanently banned from her unmatched restaurant recommendations."
-      ],
-      "title": "Killed Your Boner for TikTok: Tiffany Sparkle!"
+        "2:00 PM: Bottomless mimosas at the Rooftop Mimosa Lounge kick off with Tiffany Sparkle looking dangerously hot in matching pastel loungewear, flirting shamelessly while her manicured fingers trace your forearm under the umbrella.",
+        "6:15 PM: Back at her sunlit condo, she's straddling your lap in lace lingerie, grinding against your rock-hard cock while you kiss her throat—until she suddenly stops, holds up one glossy finger, and demands you swear on a ring light that you'll let her live-stream your post-sex 'date recap confessional' to her eighty thousand TikTok followers.",
+        "6:22 PM: When you laugh thinking she's joking, she unveils a tripod already aimed at the bed and a printed NDA covering 'Bravo-adjacent relationship drama.' Your erection flatlines instantly, so you zip your jeans and bail before you end up as trending content."
+      ]
     },
     "good": {
+      "title": "Spilled Margarita, Filthy Payoff with Tiffany Sparkle",
       "paragraphs": [
-        "Brunch with Tiffany Sparkle at her unmatched hidden-gem bistro turns into a six-hour bottomless mimosa endurance marathon, fueled by nonstop Bravo gossip and three spicy passionfruit margaritas. Slightly buzzed and glowing, she leads you back to your couch in plush matching loungewear, throwing on a movie while immediately sliding her warm hand down your zipper to stroke your dick.",
-        "Just as she pulls your cock out and starts sucking it with hungry, sloppy enthusiasm, a push notification flashes a juicy reality-TV cheating rumor. Tiffany freezes mid-bob, announces 'Breaking news!' like a cable anchor, and forces you to wait while she records a frantic twenty-second TikTok reaction right over your throbbing erection as the movie plays unnoticed.",
-        "Once the clip posts, she tosses her phone across the sofa, straddles your lap, and slams her dripping pussy all the way down onto your shaft to make up for lost time. Her tits heave in your face as she rides you to a giggly, intense climax, leaving you spent, sticky, and weirdly invested in Cabo drama."
-      ],
-      "title": "Breaking News Blowjob with Tiffany Sparkle!"
+        "Spicy passionfruit margarita splashes straight across Tiffany's matching silk loungewear the second you bump elbows reaching for the guacamole on her rooftop patio. For half a beat you brace for a full reality-TV meltdown—instead, she bursts out laughing, looks down at her sheer, sticky top clinging to her hard nipples, and pulls you straight into her hallway.",
+        "Stripping the ruined set off with a wicked grin, she drops to her knees on the plush rug and takes your throbbing cock deep between her glossy lips, sucking you sloppy and enthusiastic while her eyes sparkle up at you. Still sticky with lime and heat, she hops onto her vanity counter, wraps her toned legs around your waist, and guides your dick into her soaking pussy.",
+        "You fuck her hard against the mirror while she watches herself bounce on your shaft, moaning loud and breathless until you both climax in a messy, giggling tangle."
+      ]
     },
     "great": {
+      "title": "Threshold Fireworks with Tiffany Sparkle",
       "paragraphs": [
-        "You score instant hero status at the Rooftop Mimosa Lounge by greeting Tiffany Sparkle with a pitcher of spicy passionfruit margaritas and two shiny VIP passes to BravoCon. True to form, she is the life of the party, dishing unmatched restaurant recommendations while you two dissect three glorious hours of Bravo network drama until the tension under the table explodes.",
-        "By hour five of her endurance-sport brunch, Tiffany sprints you to her hotel suite, peeling off her silky matching loungewear the second the door clicks shut. She drops straight onto your lap, grinding her wet pussy over your straining jeans before yanking out your rock-hard cock and swirling her tongue around the tip like she's auditioning for a reunion special.",
-        "You toss her onto the king bed, eat her out until her toes curl, and slide your dick deep inside her while her tits bounce in glorious slow motion. She screams louder than a Real Housewives table flip as you both climax together, collapsing breathless before ordering truffle fries to bed like true reality-TV royalty."
-      ],
-      "title": "BravoCon VIP Penthouse Bang with Tiffany Sparkle!"
+        "Nobody warned you that a Bravo-obsessed influencer fucks like the finale of a five-season slow burn. The exact second Tiffany Sparkle's penthouse door clicks shut behind you, she kicks off her heels, shoves you back onto the velvet entryway bench, and yanks your belt open with zero hesitation.",
+        "Her mouth is pure sin around your aching cock—teasing, swirling, and swallowing you to the base before hiking her mini-dress up and slamming her dripping pussy down onto your shaft. Round one leaves you gasping on the foyer rug; round two moves to her king bed where you bend her over the silk pillows, grip her hips, and pound her deep until she screams loud enough to rattle her ring lights.",
+        "By 3 AM you've survived three breathless climaxes, split cold truffle fries naked under the sheets, and officially forgiven every single TikTok she's ever filmed."
+      ]
     },
     "murdered": {
+      "title": "Final Confessional by Tiffany Sparkle",
       "paragraphs": [
-        "After closing down the Rooftop Mimosa Lounge, Tiffany Sparkle lures you into a glittering penthouse suite using your gifted VIP passes to BravoCon as bait. Drunk on spicy passionfruit margaritas and bottomless mimosas, she rips off her matching loungewear, pins you against the glass balcony, and sucks your hard cock until your knees nearly buckle.",
-        "You hoist her onto the marble bar island, spreading her legs to eat her dripping pussy before driving your dick deep inside her while the skyline spins below. Mid-thrust, her tits bouncing wildly against your chest, she starts filming a shadowy TikTok over your shoulder—until you accidentally groan that reality TV drama is completely scripted.",
-        "Tiffany's jaw unhinges in pure influencer fury right as a breaking celebrity rumor chimes on her phone. Howling that you disrespected the Bravo network, she bludgeons you with a frozen margarita blender and drives a snapped brass ring light straight through your chest, filming an urgent 'My Date Was Fake' TikTok over your corpse. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Blended & Broadcast by Tiffany Sparkle!"
+        "Tiffany's manicured nails are digging blissfully into your shoulders as you thrust deep inside her wet pussy on her plush penthouse bed, both of you breathless and slick with sweat after six hours of mimosas and nonstop chemistry. She collapses giggling onto your chest, tracing your jawline and calling you her 'favorite plot twist all season.'",
+        "Glowing and half-asleep, you sip the celebratory pink passionfruit shot she brings from the bar, smiling as she adjusts her glossy hair in the vanity mirror. Only when your tongue goes heavy and your chest locks tight do you notice the tiny hidden webcam blinking red beside her perfume tray.",
+        "Tiffany leans in close as your eyes glaze over, whispering sweetly that a tragic 'mystery bachelor overdose' is going to triple her engagement metrics overnight. You're dead on the silk sheets before the livestream even peaks—officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Six-Hour Brunch Meltdown with Tiffany Sparkle",
       "paragraphs": [
-        "Tiffany Sparkle treats brunch at the Rooftop Mimosa Lounge like a six-hour endurance sport, downing bottomless mimosas while forcing you through three straight hours of Bravo network gossip without letting you speak. Exhausted but hopeful, you follow her home when she flashes matching loungewear and promises spicy dessert between the sheets.",
-        "The second you slip off your bra and lean in to kiss her breasts and reach for her pussy, Tiffany snaps on a blinding ring light and records a loud TikTok dance right over the movie you picked. Every time you guide her hand toward your aching clit, she bats you away to fix her lighting angle and check comments.",
-        "Suddenly a breaking news alert about a reality star's lip filler hits her screen, and she leaps off the bed like the building is on fire. She tosses your shirt in your face, declares your vibe isn't BravoCon VIP material, and locks you outside—leaving you sexually frustrated, mimosa-bloated, and missing her unmatched restaurant list."
-      ],
-      "title": "Ghosted for a Ring Light by Tiffany Sparkle!"
+        "There is a thin line between being the life of the party and getting banned from a rooftop lounge before 4 PM, and Tiffany Sparkle sprints straight across it. Brunch starts flirty and electric—spicy margaritas, her bare ankle rubbing yours under the table, and wicked whispers about what she wants to do to you later.",
+        "Then a minor reality-TV cast member walks past the VIP cabanas, and Tiffany completely loses the plot. She leaps onto her booth cushion filming a screaming TikTok commentary, knocks over an entire carafe of prosecco onto a bachelorette party, and gets into a loud, finger-wagging argument with the floor manager over 'her journalistic rights.'",
+        "As security gently escorts her toward the elevator while she's still live-streaming her outrage, you quietly pay for your eggs benedict and slip down the fire stairs alone."
+      ]
     },
     "good": {
+      "title": "VIP Cabana Quickie with Tiffany Sparkle",
       "paragraphs": [
-        "You survive six glorious hours of bottomless mimosas with Tiffany Sparkle at the unmatched brunch spot she gatekeeps, bonding over spicy passionfruit margaritas and savage Bravo network recaps. Back at her place in cozy matching loungewear, you cue up a rom-com and waste zero time sliding your hand beneath her waistband to tease her soaking-wet clit.",
-        "She moans into your neck and tugs off your top to suck your breasts—only to whip out her phone mid-movie and record a thirty-second TikTok lip-sync right above your bare chest. Before you can protest, she squeals over a breaking celebrity rumor online, pausing your fingers inside her pussy for a breathless two-minute news bulletin.",
-        "Laughing at her sheer chaos, you tug the phone out of her grip, shove her into the cushions, and bury your tongue between her thighs until she drops the gossip entirely. She grabs your hair and finishes in a loud, trembling rush, then dutifully returns the favor with her fingers until you both pass out happy."
-      ],
-      "title": "Brunch Buzz & Bravo Interruptus with Tiffany Sparkle!"
+        "Tiffany's hand is already sliding up your skirt behind the billowing white curtains of a secluded rooftop cabana while the DJ drops bass ten feet away. Skip the six-hour brunch gossip—she flashes a filthy grin, pins your back against the cushioned daybed, and kisses your neck until your pulse hammers.",
+        "Peeling your lace panties to one side, she drops smoothly to her knees between your thighs and goes straight to work on your swollen clit, licking fast, slick circles while two skilled fingers curl deep inside your wet pussy. You bite your lip to muffle a loud groan as she drives you straight over the edge in a dizzying, breathless climax.",
+        "Pulling her up onto your lap, you slide your hand under her matching loungewear shorts and rub her soaked heat until she shudders against your chest—fixing her lip gloss two minutes later like you two only stepped away for fresh mimosas."
+      ]
     },
     "great": {
+      "title": "Mimosa-to-Midnight Crawl with Tiffany Sparkle",
       "paragraphs": [
-        "At the Rooftop Mimosa Lounge, Tiffany Sparkle crowns you her co-star, ordering spicy passionfruit margaritas while dazzling the terrace as the life of the party. After three exhilarating hours dissecting Bravo network drama and trading unmatched restaurant picks, she grabs your chin, flashes two VIP passes to BravoCon, and whispers that the real afterparty is inside your panties.",
-        "Back in her suite, you peel off your matching loungewear together, pressing your bare breasts flush against hers while her hands slide eagerly between your soaked thighs. She pushes you back onto satin sheets and dives between your legs, licking your clit with shameless, dizzying stamina until you're gasping and arching off the mattress.",
-        "Flipping positions, you hook your leg over hers and scissor clit-to-clit while sliding two fingers deep inside her dripping pussy, both of you screaming through waves of synchronized, earth-shaking climaxes. Afterward, you order a decadent late-night feast to bed, feeding each other truffle pasta naked while planning your matching BravoCon outfits."
-      ],
-      "title": "VIP Suite Scissoring Fireworks with Tiffany Sparkle!"
+        "\"Forget the gossip—tell me how loud you get when nobody's watching,\" Tiffany purrs over spicy passionfruit margaritas at the Rooftop Mimosa Lounge, her manicured fingers grazing your inner thigh until your knees go weak. An hour later you're making out furiously in the back of a tinted black car, her hand sliding inside your dress to tease your wet clit while city lights blur past.",
+        "The moment you stumble into her candlelit condo, clothes vanish in a glorious trail to the sunken living room rug. She eats your pussy with fearless, intoxicating enthusiasm until your thighs shake around her ears, then straps on a sleek harness and fucks you deep and breathless against the velvet sofa while whispering filthy praise.",
+        "Round three stretches past 2 AM in her giant soaking tub—both of you slick, laughing, and tangled in bubbles until you shudder through one last unforgettable finish."
+      ]
     },
     "murdered": {
+      "title": "Ring-Light Electrocution Debrief: Tiffany Sparkle",
       "paragraphs": [
-        "Tiffany Sparkle turns the Rooftop Mimosa Lounge into your private playground, feeding you spicy passionfruit margaritas before pulling you into a velvet VIP booth stacked with BravoCon swag. She yanks down your matching loungewear top to lick your nipples while you slide two fingers deep inside her wet pussy, rocking her hips against your palm in frantic secrecy.",
-        "Soon she's hiking her skirt onto the marble bar, begging you to eat her out beside the glowing bottomless mimosa fountain while she films a sneaky close-up TikTok over your shoulder. Just as your tongue pushes her toward a screaming climax, a breaking celebrity rumor flashes across her screen—and you clumsily laugh that the gossip sounds fake.",
-        "Enraged by your betrayal of Bravo truth, Tiffany shoves your face straight into the electrified mimosa fountain and wraps a heavy tripod cable around your throat to film a viral true-crime reel. Sparks fly across the champagne puddle as your heels kick the air and she shrieks 'Breaking news, bitch!' into her mic. Permanently eliminated from Swipah!"
-      ],
-      "title": "Mimosa Fountain Execution by Tiffany Sparkle!"
+        "Group chat voice note from your roommate, 10:15 AM: \"OMG guys, did you see the news?! Our girl went back to Tiffany Sparkle's penthouse last night after bottomless mimosas and apparently they were having the wildest bubble-bath hookup of all time.\"",
+        "\"According to the paramedics, Tiffany had her giant plugged-in LED ring light balanced on the edge of the marble tub so she could 'check the lighting' while straddling our friend's face in the water. Mid-orgasm, Tiffany's heel kicked the tripod leg straight into the bubbles.\"",
+        "\"The whole bathroom lit up like a Bravo reunion stage and fried her on the spot—Tiffany only survived because she was wearing rubber spa slides. Our poor girl is officially deceased in a pile of rose petals, eliminated from Swipah.\""
+      ]
     }
   }
 };

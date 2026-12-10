@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a classic South Philly dinner, you instead watched Lt. Frank McAllister sit with his back to the brick wall and scan every delivery driver entering the trattoria like a grand-jury witness.",
-        "Back at his rowhouse, he poured two neat bourbons, loosened his tie, and pinned you warmly against the oak banister, his experienced hands slipping under your dress until your pussy soaked through. Just as you unbuckled his holster-worn belt, his precinct phone buzzed with a late-night Kensington shooting callout.",
-        "Frank sighed, clipped his shield back on, and kissed your cheek before heading out—leaving you completely stranded on the stairs."
+        "Sharp provolone, garlicky broccoli rabe, and stiff rye whiskey perfume Lt. Frank McAllister's brick South Philly rowhouse, setting a surprisingly cozy mood after dinner. Frank pulls you onto his worn leather sofa, his silver-gray hair brushing your cheek as his broad, warm hands slide up under your skirt and make your pussy throb.",
+        "Just as he unbuttons your blouse and murmurs something filthy against your collarbone, the front storm door flies open without a knock. His retired precinct buddy Sal barges straight into the living room waving a six-pack of Yuengling and a dog-eared true-crime paperback, demanding Frank explain how the author botched a chain-of-custody scene on chapter four.",
+        "Instead of kicking him out, Frank pours Sal a bourbon, pulls on his reading glasses, and launches into a forty-minute forensic rant while you sit there half-buttoned and completely dry until you quietly slip out the front door."
       ],
-      "title": "Precinct-Called & Left Hanging by Lt. Frank McAllister!"
+      "title": "Outranked by Sal at Lt. Frank McAllister's"
     },
     "good": {
       "paragraphs": [
-        "After South Philly roast pork and stiff bourbons, Frank led you upstairs to his neat bedroom and undressed you with calm, unhurried authority. Dropping between your thighs, he licked your clit with steady, knowing rhythm until your back arched off the sheets.",
-        "Sliding his thick cock deep inside your wet pussy, he fucked you in deliberate, heavy strokes while his silver-haired head rested beside your shoulder, whispering filthy praise in your ear.",
-        "Minor hiccup: his police radio on the dresser squawked a routine shift-change tone right as he came inside you. Still, a thrilling, rugged B+ night."
+        "Never judge a fifty-six-year-old Philly homicide lieutenant by how stiffly he sits facing the restaurant door during dinner. All through drinks Frank looks like he's scanning the room for a mob hit, leaving you convinced the night is going to end with a polite handshake on the sidewalk.",
+        "The second his South Philly front door clicks shut behind you, though, that deadpan composure melts into pure, commanding heat. He pins you gently against the hallway wainscot, kisses you deep and slow with bourbon on his lips, and lifts you onto his dining table to peel your panties down your thighs.",
+        "His tongue works your clit with patient, devastating precision until you're gripping his silver hair and gasping, before he unzips his trousers and sinks his thick cock deep inside your wet pussy—steady, heavy thrusts that leave your legs trembling long after he pours you a nightcap."
       ],
-      "title": "South Philly Command with Lt. Frank McAllister!"
+      "title": "Off-Duty Heat with Lt. Frank McAllister"
     },
     "great": {
       "paragraphs": [
-        "Frank poured smoky bourbon while classic soul spun on vinyl, then carried you straight to bed and peeled your clothes off like he had all night to memorize every inch. Eating your pussy with patient, maddening focus, he brought you to a trembling orgasm before sliding inside.",
-        "Pulling your legs high around his waist, he sank his thick cock to the hilt and drove deep with commanding, steady rhythm, his thumb circling your clit until a second, blinding climax tore through you right as he finished deep.",
-        "You fell asleep tucked safely under his arm while Philly streetcars hummed outside."
+        "Billie Holiday crackles on Frank's turntable as he slides your dress off your shoulders and eases you back onto his quilted bed, already half-naked himself at eleven on a Friday night. What started as one quick bourbon after roast pork sandwiches turns into him licking your soaked pussy until your hips buck off the mattress and you soak his chin.",
+        "Frank fucks you with an unhurried, commanding rhythm that makes every inch of his thick cock hit your deepest spot, flipping you onto your stomach for round two while his steady dad-bod presses you blissfully into the pillows. Saturday morning blurs into slow blowjobs under a hot shower, greasy corner-deli sandwiches eaten naked on the rug, and him dragging you right back between the sheets before the vinyl even finishes side B.",
+        "By the time you finally locate your heels near his radiator late Sunday afternoon—sore, glowing, and smelling like cedar soap and bourbon—you realize thirty-six hours vanished without you checking your phone once."
       ],
-      "title": "Bourbon, Vinyl & Bliss with Lt. Frank McAllister!"
+      "title": "Thirty-Six Hours on Vinyl with Lt. Frank McAllister"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a quiet Center City speakeasy, Frank drove you out to a deserted Schuylkill River boat pier to watch the city reflections. Pulling you onto the back bench of his unmarked cruiser, he kissed between your thighs until you gasped and begged for him inside you.",
-        "Sliding deep into your soaked pussy, he gripped your waist tightly. Right as climax built, you laughed and teased that homicide lieutenants just sit behind desks taking credit for patrol cops' work.",
-        "Frank's expression went dead flat. Pinning your wrists behind your back with steel handcuffs from his console, he drew his suppressed backup snub-nose from his ankle rig and fired once behind your ear before weighting you into the river channel. Permanently eliminated from Swipah!"
+        "\"Stay put, sweetheart—I'm grabbing us two fresh bourbons from the cellar,\" Frank murmurs, kissing your flushed shoulder after pounding your dripping pussy against his headboard until you saw stars. Still tingling and naked in his oversized flannel shirt, you pad downstairs a minute later looking for your phone charger.",
+        "The cellar door stands ajar, warm amber light spilling across a workbench that has nothing to do with whiskey. Taped neatly along the brick wall are a dozen women's Pennsylvania driver's licenses arranged beside yellowing South Philly cold-case clippings—and a blank nail waiting right at the end of the row.",
+        "The heavy oak door swings shut behind you with a quiet click before you can spin around. Frank's dry voice stays calm as he slips a thin leather cord tight around your throat from behind, whispering that thirty years on the force taught him how to make a body vanish cleanly; you're dead on the cellar floor, permanently eliminated from the Swipah roster."
       ],
-      "title": "Case-Closed Permanently by Lt. Frank McAllister..."
+      "title": "Cold Case Thirteen by Lt. Frank McAllister"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Lt. Frank McAllister in Philadelphia expecting a commanding silver-fox night, only for him to spend seventy minutes critiquing every street cop walking past the patio window.",
-        "Back at his rowhouse, he poured bourbon, pulled you onto his lap on the leather armchair, and got your cock rock-hard while his big hand worked your thighs. Right as you unzipped his slacks, his duty phone rang for a homicide scene in North Philly.",
-        "Frank pulled his belt tight and bolted into the night—leaving you aching and completely unsatisfied."
+        "Stumbling onto Frank's brick back stoop completely naked at midnight to grab a cold bottle of bourbon from his porch cooler seems hilarious right after he bends you over the kitchen island and fingers your hole open. Then a crisp Philly gust slams the heavy storm door shut behind you—and the antique brass deadbolt flips itself locked.",
+        "For twenty agonizing minutes you and a butt-naked homicide lieutenant crouch behind two potted hydrangeas trying to jimmy a basement window with a rusted barbecue skewer while your cocks shrivel in the October breeze. Worse, Mrs. Kowalski next door flicks on her floodlight, opens her second-story sash, and yells down to ask if Frank is conducting an undercover sting.",
+        "By the time a sleepy locksmith finally lets you both back inside, the romance has frozen solid, your ass is numb from the concrete steps, and Frank hands you a pair of sweatpants and a cab fare with a sheepish sigh."
       ],
-      "title": "Scene-Called & Left Hard by Lt. Frank McAllister!"
+      "title": "Locked Out on the Stoop with Lt. Frank McAllister"
     },
     "good": {
       "paragraphs": [
-        "After whiskey and steaks in Philly, Frank guided you upstairs and pushed you gently onto the bed. Dropping to his knees, the 56-year-old lieutenant sucked your cock with slow, confident skill until your hips bucked.",
-        "Flipping you onto your stomach, he slicked up his thick cock, eased smoothly into your tight hole, and fucked you in steady, authoritative strokes.",
-        "Minor hiccup: his stiff leather belt buckle clanked noisily against the footboard right before he came inside you. Still, a hot, commanding B+ night."
+        "\"Hold everything—this idiot author just let a rookie touch the shell casings barehanded,\" Frank groans, slapping his paperback onto the coffee table right as you lean in to kiss his neck. Laughing, you snatch the book out of his reach, straddle his broad lap, and tell him he's only allowed to correct one thing tonight—your posture.",
+        "That dry Philly smirk breaks wide open as his big hands grip your ass, grind your hardening cock against his bulge, and flip you straight onto your back across the leather cushions. He strips your jeans down in one confident tug and swallows your shaft down to the root, humming low around you until your toes curl.",
+        "When he slicks up his thick cock and eases deep into your hole, his patient, commanding thrusts hit your prostate dead-on while he jerks you fast in time with his hips, sending hot ropes across your stomach right before he groans and finishes deep inside you."
       ],
-      "title": "Precinct Authority with Lt. Frank McAllister!"
+      "title": "Book Club Gone Filthy with Lt. Frank McAllister"
     },
     "great": {
       "paragraphs": [
-        "Frank poured neat bourbon over vinyl jazz, stripped off your shirt slowly, and kissed down your chest before turning you around and rimming your hole until you were breathless and begging. Pushing your knees apart, he slid his thick cock all the way inside.",
-        "He fucked you in slow, deep, commanding strokes, one big hand gripping your throat lightly while the other stroked your cock in crisp rhythm until you shot across the sheets right as he flooded deep inside you.",
-        "Both of you lay tangled in warm sweat drinking cold water afterward."
+        "8:30 PM: Two stiff bourbons at a dimly lit South Philly corner tavern, where Frank's steady knee presses between yours under the booth and his low, dry teasing has your cock aching before the tab even lands. 9:45 PM: His rowhouse door barely latches before he backs you against the plaster wall, tears your shirt open, and drops to his knees to suck you sloppy and breathless.",
+        "11:15 PM: Upstairs under warm lamp light, Frank spreads your cheeks wide and rims your hole with slow, filthy enthusiasm until you're begging him to fuck you. He drives his thick cock deep inside you on all fours, gripping your hips with those strong, protective hands and pounding your prostate until you shoot all over his sheets without even touching yourself.",
+        "1:45 AM: Round three happens face-to-face with your legs hooked over his broad shoulders, both of you drenched in sweat and grinning like teenagers as classic soul spins quietly in the corner."
       ],
-      "title": "Philly Silver-Fox Perfection with Lt. Frank McAllister!"
+      "title": "Three-Round South Philly Sweep with Lt. Frank McAllister"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in South Philly, Frank parked down a quiet Delaware River warehouse alley and pulled your jeans down across the backseat of his sedan, sucking your cock until you groaned before sinking deep inside your hole.",
-        "His experienced hips drove hard against you. Right as you neared climax, you chuckled and teased that old-school Philly cops are all talk and pension checks.",
-        "Frank froze instantly. Snapping steel cuffs onto your wrists in one practiced motion, he pressed a heavy canvas evidence bag tightly over your head and held you down until every struggle stopped. Permanently eliminated from Swipah!"
+        "Voice note to your best friend, 1:12 AM: \"Okay, drop everything—I am hiding in Frank's bathroom catching my breath because this silver-fox lieutenant just wrecked my hole twice on his leather couch and then carried me to bed like I weighed ten pounds. Zero drama, thick cock, and he even poured me this crazy smooth vintage bourbon while I showered.\"",
+        "Voice note, 1:19 AM: \"Wait, why is my tongue totally numb right now? Haha I think that whiskey was way stronger than I thought, my legs just gave out on the bathmat and—hold on, Frank's unlocking the bathroom door from the outside with a little brass key, why is he wearing black nitrile gloves?\"",
+        "The final seconds of the voice note capture Frank's calm, familiar murmur telling you not to fight the sedative, followed by the soft hiss of a heavy plastic tarp unfolding across the tile. By sunrise your phone is wiped clean at the bottom of the Schuylkill River and you're officially deceased—eliminated from Swipah without leaving a trace."
       ],
-      "title": "Cuffed & Silenced by Lt. Frank McAllister..."
+      "title": "Last Voice Note from Lt. Frank McAllister's"
     }
   }
 };

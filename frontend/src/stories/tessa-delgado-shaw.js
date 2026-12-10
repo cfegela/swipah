@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for tessa-delgado-shaw
+// Bespoke Swipah date recaps for tessa-delgado-shaw
 export default {
   "straight": {
     "bad": {
+      "title": "One-Star Tacoma Third-Wheel Disaster with Tessa Delgado-Shaw",
       "paragraphs": [
-        "Hoping for a fun Tacoma neighborhood tavern night, you instead watched Tessa Delgado-Shaw spend forty minutes inspecting the brass foot-rail welds under the barstool and groaning at lazy slag cleanup. Every time you tried sliding closer, she teased you about your soft city hands.",
-        "Back at her industrial loft, she tossed her denim work shirt aside and kissed you hard against the brick wall, pressing her warm fit 39-year-old body close while your cock stiffened against your jeans. Unfortunately, the instant you slipped a hand under her white tank, a foreman called about a cracked steam flange on night shift.",
-        "Tessa strapped on her leather welding apron, handed you a cold stout from the fridge, and headed back to the waterfront yard—leaving you with raging blue balls and zero orgasms."
-      ],
-      "title": "Flange-Blocked & Blue-Balled by Tessa Delgado-Shaw!"
+        "★☆☆☆☆ — Terrible luck, zero climax. Tessa Delgado-Shaw and I had instant, sarcastic sparks over cold stouts by the Tacoma waterfront, and within twenty minutes she had me pinned against her kitchen counter, her calloused thumb hooked in my belt loop while my cock strained hard against my jeans.",
+        "That exact second, her ex-husband's loudmouth brother Dave let himself in through the unlocked back porch carrying a broken lawnmower deck he wanted her to weld 'real quick.' Instead of tossing him out, Tessa grabbed a beer, started roasting his terrible DIY patch job, and invited him to pull up a stool.",
+        "Watching Dave eat all the leftover pretzels while my hard-on died a slow, awkward death killed every ounce of heat in the room. Slipped out to my truck before the torch even came out."
+      ]
     },
     "good": {
+      "title": "Driftwood Cove Quickie with Tessa Delgado-Shaw",
       "paragraphs": [
-        "After cold stouts at a Tacoma corner pub, Tessa dragged you back to her brick loft and unbuckled your belt before your jacket even hit the sofa. Dropping to her knees with a wicked crooked grin, she took your hard cock straight down her warm, eager throat.",
-        "Once you were slick and desperate, she peeled off her olive overshirt, climbed astride your lap on the rug, and sank smoothly down onto your shaft. Tangling your hands in her thick curly hair and gripping her waist, you thrust upward into her wet pussy while she rode you with fiery stamina.",
-        "Minor snag: right as you came hard inside her, her heavy welding boots tipped over with a loud thud by the door. Still, a gritty, thrilling B+ hookup."
-      ],
-      "title": "Tacoma Loft Heat with Tessa Delgado-Shaw!"
+        "\"Skip the restaurant—I know a quiet cove where nobody cares how loud you get,\" Tessa smirks, grabbing a six-pack of dark Tacoma stout and pulling you toward her battered pickup truck. Ten minutes later you're parked behind a towering wall of Pacific Northwest driftwood with mist rolling off Puget Sound.",
+        "She climbs straight across the bench seat into your lap, unzips your fly with fearless, calloused fingers, and strokes your throbbing cock until you groan against her curly hair. Dropping her shorts to one ankle, she sinks her slick pussy straight down onto your shaft inside the foggy cab, bracing her palms on the dashboard as she rides you fast and filthy.",
+        "Gripping her firm hips while the truck springs creak in the dark, you thrust up deep inside her until she bites her lip, shudders hard around you, and pulls a breathless, explosive finish right out of your chest."
+      ]
     },
     "great": {
+      "title": "Tacoma Dusk-to-Dawn Marathon with Tessa Delgado-Shaw",
       "paragraphs": [
-        "Tessa took you beachcombing along a misty Tacoma driftwood cove at low tide, laughing in her burnt-orange tank top before pulling you into the back of her converted cargo van once the beach cleared. Stripping naked on thick wool blankets, she pulled your mouth straight onto her warm breasts.",
-        "You settled between her golden-tan thighs and licked her dripping pussy deeply until her hips bucked and she grabbed your hair begging for your cock. Flipping her onto her knees, you gripped her hips and pounded deep inside her from behind while rain pattered softly on the van roof.",
-        "Rolling onto your sides to finish, you fucked her in slow, deep strokes until she clenched tight around you in a fierce orgasm, pulling a massive climax straight out of you inside her. Later you shared cold stouts watching tugboats cross the bay."
-      ],
-      "title": "Driftwood Cove Bliss with Tessa Delgado-Shaw!"
+        "Salt air and dark stout warm your blood on a driftwood log overlooking Puget Sound as Tessa's sharp sarcasm gives way to a slow, devastating kiss that leaves your cock aching in your jeans. Before the sun even drops behind the Olympics, she drags you behind a weathered boathouse wall, drops to her knees on her flannel jacket, and swallows you deep until your knees nearly fold.",
+        "Round two explodes back at her Tacoma bungalow amid a trail of boots and t-shirts—you pin her against the bedroom dresser, eat her dripping pussy until her curly hair tangles in your fists and she screams, then lift her onto the mattress and pound her deep and relentless until she comes shaking around you.",
+        "By sunrise you're still tangled naked under heavy wool blankets, lazily stroking into her wet heat for a slow, dreamy third climax while rain taps softly on the glass."
+      ]
     },
     "murdered": {
+      "title": "Homemade Firepit Mishap with Tessa Delgado-Shaw",
       "paragraphs": [
-        "After late beers in Tacoma, Tessa brought you inside her quiet fabrication shop after hours to show off a custom steel sculpture. Laying you back across a padded canvas welding blanket beside the worktable, she wrapped her warm mouth around your cock until you groaned breathless.",
-        "Straddling your lap naked from the waist down, she rode your hard shaft with fierce intensity and hazel eyes locked onto yours. Right before finishing, you foolishly joked that pipefitters mostly just stand around watching sparks fly.",
-        "Tessa stopped moving instantly. Before you could roll clear, she flipped a heavy cast-iron pipe vise shut across your forearm, cinched a steel ground clamp onto your ankle, and dropped a live 300-amp arc-welder stinger straight onto the frame beneath you. Permanently eliminated from Swipah!"
-      ],
-      "title": "Arc-Welded Forever by Tessa Delgado-Shaw..."
+        "Mixing wild outdoor sex with an untested scrap-steel welding project turns out to be a fatal lapse in judgment. Everything starts scorching hot in Tessa's Tacoma backyard—cold stouts, glowing embers in her brand-new custom steel firepit, and Tessa straddling your hard cock on a thick wool blanket right beside the roaring flames.",
+        "She's riding you so fiercely that you accidentally kick the heavy iron leg of her unfinished pressurized propane manifold tucked under the pit's base. A hairline seam she hadn't finished TIG-welding hisses sharply, then blows wide open in a blinding blue-orange fireball right between your thighs.",
+        "The shrapnel and blast wave catch you square in the chest before either of you can roll clear, launching your jeans into a Douglas fir and leaving you dead on the wet grass—officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Locked-Out Naked in Tacoma with Tessa Delgado-Shaw",
       "paragraphs": [
-        "You dressed sharp for a Tacoma tavern evening, only for Tessa Delgado-Shaw to spend eighty minutes debating stainless-steel TIG filler rods with the bartender while your pint went warm. Every flirty touch on her forearm earned a sarcastic smirk.",
-        "Inside her brick loft later, she finally pulled you close by the steel staircase, kissing your jaw while your fingers slid under her olive overshirt. Just as she gasped and your hand dipped inside her cutoff shorts, her union hall steward called about an emergency overnight pipeline call.",
-        "Tessa grabbed her welding hood, squeezed your hip apologetically, and vanished out to her truck, leaving you completely unsatisfied with zero orgasms delivered."
-      ],
-      "title": "Arc-Blocked by Tessa Delgado-Shaw!"
+        "Cold Puget Sound drizzle patters onto your bare shoulders the instant Tessa's heavy steel shop door swings shut and locks automatically behind you. Moments earlier you were half-naked on her sofa, her hazel eyes dark with lust as her tongue teased your nipples—until you both stepped onto the back deck wearing just oversized tees to grab the stout cooler.",
+        "A sudden gust slams the deadbolt home, trapping you both barefoot on wet cedar planks with zero keys, zero phones, and a nosey raccoon eyeing your ankles from the fence. Tessa swears creatively, tries to pry the bathroom window with a rusted pipe wrench, and succeeds only in shattering a potted fern straight onto your toes.",
+        "After thirty shivering minutes waiting for her grumpy neighbor to bring over the spare key, your pussy is frozen solid and you call it a night the second you get your jeans back."
+      ]
     },
     "good": {
+      "title": "Rainy-Day Slow Burn with Tessa Delgado-Shaw",
       "paragraphs": [
-        "After rich dark stouts in Tacoma, Tessa brought you back to her brick loft and kissed you breathless before the front door even clicked shut. She peeled off her tank top, guided your mouth onto her warm golden-tan breasts, and rocked her hips hard against your hand.",
-        "Sliding her cutoff shorts down her thighs, you settled between her legs and licked her wet clit steadily while curling two fingers deep inside her until she gasped, tangled her fingers in your hair, and came trembling against your mouth. Then she flipped you cleanly beneath her and returned the favor.",
-        "Small flaw: halfway through your climax, a freight train horn blasted from the nearby Tacoma rail yard. Still, a fierce, genuinely hot B+ night."
-      ],
-      "title": "Brick Loft Sparks with Tessa Delgado-Shaw!"
+        "Nobody tells you how devastatingly tender a tough-as-nails Tacoma pipefitter can be once the sarcasm drops. On a gray Pacific Northwest afternoon, Tessa brews dark coffee, spins old rock records, and spends an unhurried hour trading wicked jokes on her couch while her calloused thumb traces slow circles along your inner knee.",
+        "When she finally pulls you onto her lap and peels your sweater over your head, every touch feels deliberate and electric. She lays you back against the cushions, parts your thighs, and licks your swollen clit with steady, patient devotion—curling two strong fingers deep inside your soaking pussy until you arch off the sofa and moan her name.",
+        "You return the favor right there as rain sheets down the windowpanes, tasting her sweet heat until her legs lock tight around your shoulders in a loud, breathless climax."
+      ]
     },
     "great": {
+      "title": "Shop-Floor Fantasy Unlocked with Tessa Delgado-Shaw",
       "paragraphs": [
-        "Tessa cleared her whole Sunday along Puget Sound, starting with driftwood beach walks before pulling you back to her warm loft bedroom as dusk settled over the bay. Naked under heavy flannel, she kissed every inch down your neck, breasts, and stomach with unhurried intensity.",
-        "She parted your thighs and ate your pussy out deeply until your back arched off the mattress and you came gasping into the pillows. Reversing roles, you pinned her strong hips down and worked her clit with your tongue and fingers until she climaxed twice in breathless waves.",
-        "You drifted off tangled together with harbor foghorns humming softly in the distance."
-      ],
-      "title": "Puget Sound Loft Bliss with Tessa Delgado-Shaw!"
+        "Tessa's leather welding apron is the only thing she's wearing as she lifts you effortlessly onto the steel worktable in her heated Tacoma garage, her hazel eyes flashing with playful command. Watching her snap the buckle tight around her waist unlocks a filthy fantasy you didn't even know you had—especially when her calloused hands slide up your bare thighs and yank your panties straight down.",
+        "She eats your pussy right there on the cool steel until your heels drum against the edge and you come shivering against her tongue, then straps on a sleek harness without breaking eye contact. Flipping you onto your stomach over a thick shop blanket, she grips your waist and fucks you deep, steady, and relentless until you're gasping and begging for more.",
+        "Two breathless rounds later, you flip her onto her back on the bench and devour her dripping clit until she grabs your hair and screams across the empty garage."
+      ]
     },
     "murdered": {
+      "title": "Rival Flame in Tacoma by Tessa Delgado-Shaw",
       "paragraphs": [
-        "After closing down a Tacoma pub, Tessa led you into her quiet waterfront welding bay to show off a custom copper firepit. Pushing you gently back onto a thick leather welding blanket, she peeled off your top and traced her hot tongue down between your thighs until your knees buckled.",
-        "Just as her skilled mouth brought you hovering right at the crest of release, you carelessly joked that commercial pipefitters basically just glue metal pipes together like grown-up Legos.",
-        "Tessa stopped dead, stood up smoothly, and clamped heavy steel pipe-chain tongs around your wrists to the workbench before opening two full argon-shielding cylinders inside the sealed booth. Permanently eliminated from Swipah!"
-      ],
-      "title": "Argon-Purged by Tessa Delgado-Shaw..."
+        "8:40 PM: Dark stouts and fierce chemistry at Tessa's Tacoma bungalow quickly turn into tearing each other's clothes off on her living room rug, her mouth devastating your clit until you're dizzy and breathless.",
+        "10:15 PM: Tangled naked in the afterglow, your phone lights up on the coffee table with a flirty text from an old flame—who just happens to be the exact woman who stole Tessa's ex and broke her heart two years ago. Tessa's hazel eyes lock onto the screen, her jaw sets like forged steel, and every trace of warmth evaporates.",
+        "10:22 PM: Before you can explain it's ancient history, Tessa calmly grabs her heavy-duty stainless pipe clamp from the hallway bench, pins your throat to the floorboards, and cranks the handle tight with cold, silent precision. You're pronounced deceased on the rug—officially eliminated from Swipah."
+      ]
     }
   }
 };

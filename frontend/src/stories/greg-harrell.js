@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for greg-harrell
+// Bespoke Swipah date recaps for greg-harrell
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a cozy Knoxville roadhouse night, you instead spent seventy minutes listening to Deputy Greg Harrell wave at every truck driver in the room and explain Tennessee bass-spawning depths. Every time you bumped knees under the table, he reached into his pocket to show you a bait lure.",
-        "Back at his neat brick cabin, he tossed his flannel aside and pulled you into a warm kiss in the kitchen, his sturdy dad-bod pressing close while you unbuckled his belt and got wet against his thigh. Sadly, the instant you pulled his thick cock free, county dispatch crackled about a black bear stuck inside a diner dumpster.",
-        "Greg buckled his belt back up, apologized earnestly, and headed out in his patrol pickup—leaving you completely dry and frustrated on his kitchen stool with zero orgasms."
+        "Nothing dries up a bedroom faster than a grown man pausing foreplay to lecture you on treble-hook organization. Everything on Deputy Greg Harrell's Knoxville porch starts warm and promising—cold whiskey, easy laughs, and his broad hands sliding up your thighs under your sundress.",
+        "The second you guide him into the living room and reach for his belt buckle, though, Greg spots a stray plastic crankbait on the coffee table and freezes. Within three minutes he has hauled four of his twenty meticulously sorted tackle boxes onto the couch, earnestly laying out his non-negotiable house rules about keeping synthetic worms away from topwater lures.",
+        "You sit there with your blouse half-unbuttoned while he color-codes spinnerbaits by water clarity, eventually realizing his bass gear is getting way more action tonight than you are, and quietly call yourself a ride back to town."
       ],
-      "title": "Bear-Dispatched & Left Dry by Deputy Greg Harrell!"
+      "title": "Outranked by Tackle Box #14 with Deputy Greg Harrell"
     },
     "good": {
       "paragraphs": [
-        "After mason-jar whiskey sours at a Knoxville roadhouse, Greg brought you back to his quiet cabin and carried you straight into the bedroom before his boots even hit the mat. Stretching you back across the quilt, he dropped between your thighs and licked your clit with patient, unhurried skill.",
-        "Once your pussy was soaked and trembling, he lined up his thick cock and pushed deep inside you with a warm sigh. Holding onto his comfortable dad-bod shoulders and wrapping your legs around his waist, you fucked steadily until he groaned into your neck.",
-        "Minor snag: right as he finished deep inside you, his hound dog thumped its tail so hard against the nightstand it knocked over a water glass. Still, a sweet, genuinely hot B+ night."
+        "7:45 PM: Dimly lit East Tennessee roadhouse with cold whiskey and surprisingly awkward small talk as Greg fiddles nervously with his coaster. 9:15 PM: Out on his quiet back porch overlooking the trees, his easy laugh finally loosens him up—and when you lean in to kiss his sandy beard, his warm hands grip your waist like he's been waiting all night.",
+        "10:05 PM: Inside the kitchen, Greg lifts you cleanly onto the butcher-block counter, pushes your knees apart, and drops his mouth straight to your wet pussy. His tongue works your clit with patient, unhurried rhythm until your heels drum against the cabinets and you cry out.",
+        "10:30 PM: Sliding his thick cock deep inside you right there between the skillet and the whiskey glasses, he fucks you slow and heavy until you both finish breathless and grinning like fools."
       ],
-      "title": "Norris Lake Cabin Quickie with Deputy Greg Harrell!"
+      "title": "Roadhouse to Butcher Block with Deputy Greg Harrell"
     },
     "great": {
       "paragraphs": [
-        "Greg took you out on a sunlit Norris Lake dock for lazy afternoon fishing before dragging you straight inside the cedar cabin as twilight settled over the Tennessee hills. Stripping off his damp khaki shorts with an easy grin, he spread your thighs wide on the cool cotton sheets.",
-        "His sandy beard grazed your inner thighs while his warm tongue and steady fingers worked your pussy until you came hard, gasping his name. Pulling you onto your knees on the bed, he gripped your hips tight and fucked you deep from behind with long, steady strokes.",
-        "He finished buried to the hilt inside you right as a second wave of orgasm rolled through your core, both of you collapsing tangled and grinning as lake water lapped below."
+        "Sunday 3:40 PM voice note to your best friend: \"Send clean underwear to Norris Lake immediately because I came out here for one Friday night drink with Deputy Greg and I have not put pants on since.\"",
+        "\"Every time I think we're actually going to leave the bed, his sandy beard slides back down between my thighs and he eats my pussy until my toes curl into the quilt. Then he fucks me slow with that sturdy dad-bod pressing me into the mattress until I'm literally seeing stars—and afterward he fries up campfire skillet trout like some kind of dirty country fairy tale.\"",
+        "\"Hold on, he's walking back onto the porch naked with two iced sweet teas and that wicked grin, so I'm officially extending my weekend through Monday.\""
       ],
-      "title": "East Tennessee Dusk Bliss with Deputy Greg Harrell!"
+      "title": "No Pants on Norris Lake with Deputy Greg Harrell"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a quiet Knoxville roadhouse, Greg pulled his patrol cruiser down a dark wooded boat-ramp lane beside Norris Lake for a thrilling backseat hookup. Laying you back across the vinyl bench seat, he kissed between your thighs until your legs shook and you begged for him inside you.",
-        "Pushing his thick cock deep into your soaked pussy, he held your hips tightly. Right before climax, you foolishly chuckled that county sheriff's deputies mostly just nap in speed traps waiting for speeding tourists.",
-        "Greg's friendly smile vanished immediately. Keeping one hand pinned across your chest, he snapped steel patrol cuffs onto your wrists behind the seat cage, slipped out smoothly to slam the cruiser doors locked, and put the truck in neutral to roll straight down the dark concrete boat ramp into forty feet of lake water. Permanently eliminated from Swipah!"
+        "Woodsmoke, warm whiskey, and pine needles perfume Greg's secluded Norris Lake cabin after a dizzying round of him pounding your wet pussy against the cedar headboard. Glowing and naked in his flannel shirt, you step out to the boathouse shed a few minutes later looking for a flashlight to see the water.",
+        "Pushing past a wall of spotless fishing rods, your boot kicks an unlocked steel cooler tucked behind the bait tanks. Inside sit six waterlogged driver's licenses, a tangled pile of silver jewelry, and a heavy brass-hilted filet knife stained dark near the bolster.",
+        "The boathouse latch clicks softly behind you before you can gasp. Greg's easy country drawl never even wavers as he steps in with a coil of braided anchor line, apologizing politely that you wandered past the trout coolers—ten minutes later you're weighted down in forty feet of dark Tennessee water, dead and eliminated from Swipah."
       ],
-      "title": "Boat-Ramped by Deputy Greg Harrell..."
+      "title": "Deep Cove Secret of Deputy Greg Harrell"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You showed up in Knoxville ready for a laid-back evening, only for Deputy Greg Harrell to spend eighty uninterrupted minutes comparing bass boat trolling motors over roadhouse peanuts. Every flirty touch on his knee led to another fishing story.",
-        "At his cabin later, he finally pulled you close against his sturdy dad-bod chest by the porch rail, kissing you warmly while your hands rubbed his shoulders and reached for his belt. Just as your cock got hard against his jeans, a neighbor called about stray cattle blocking the gravel road.",
-        "Greg grabbed his flashlight, muttered a sincere sorry, and drove off down the lane, leaving you aching with blue balls and zero orgasms."
+        "7:10 PM: Cruising a winding East Tennessee two-lane in Greg's pickup where he stops mid-sentence every thirty seconds to wave solemnly at every passing truck. 7:35 PM: A lifted Chevy roars past without a single finger lifted off the steering wheel, and Greg's easygoing grin vanishes into righteous rural outrage.",
+        "7:50 PM: Spotting the same truck parked outside your roadhouse dinner spot, Greg marches across the gravel lot and launches into a loud, booming twenty-minute sermon about Appalachian road etiquette while the baffled driver just tries to unload his cooler. Half the patio pours outside holding beers to watch the county deputy melt down over an unreturned wave.",
+        "8:20 PM: Cringing so hard your spine hurts, you quietly slip out the side alley and summon an Uber back to Knoxville while Greg is still demonstrating proper steering-wheel wave posture."
       ],
-      "title": "Cattle-Blocked by Deputy Greg Harrell!"
+      "title": "Unreturned Wave Meltdown with Deputy Greg Harrell"
     },
     "good": {
       "paragraphs": [
-        "After mason-jar cocktails in Knoxville, Greg brought you back to his quiet cabin and kissed you deep before the screen door even clicked shut. Dropping smoothly to his knees beside the bed, he unbuckled your fly and took your hard cock into his warm, enthusiastic mouth.",
-        "Once you were slick and aching, he braced his hands on the mattress edge and let you slide straight into his tight ass from behind. His sturdy frame pushed back eagerly into every thrust until you gripped his hips tight and came hard inside him.",
-        "Small flaw: halfway through you finishing, a whippoorwill started calling loudly right outside the open window. Still, an authentic, deeply satisfying B+ hookup."
+        "Cool Norris Lake breeze and the sizzle of buttered skillet trout drift across Greg's back deck when he leans too far over the dock railing to net a floating beer koozie and drops his entire flannel shirt straight into the water. Watching him climb back up onto the planks shirtless, dripping, and laughing at himself flips an instant switch in your jeans.",
+        "You walk over with a towel, slide your hands down his broad, warm chest, and drop smoothly to your knees on the weathered cedar planks. Popping open his damp fly, you take his thick cock deep down your throat until his big hands tangle in your hair and his hips buck against your mouth.",
+        "Pulling you inside onto the living room rug, Greg slicks up his shaft, folds your legs back over his shoulders, and fucks your hole with steady, bruising depth—stroking your cock in time until you shoot across your stomach and he groans deep inside you."
       ],
-      "title": "Smoky Mountain Quickie with Deputy Greg Harrell!"
+      "title": "Wet Flannel, Warm Hands: Deputy Greg Harrell"
     },
     "great": {
       "paragraphs": [
-        "Greg cleared his whole weekend at a secluded Norris Lake cabin where radios stayed shut off in the truck. After sunny afternoon fishing on the dock, you stripped naked inside the cool bedroom and kissed every inch of each other's sun-warmed skin.",
-        "He sucked your cock slowly until your toes curled, then climbed astride your lap and rode you with deep, steady grinds while kissing your chest and neck. Flipping him onto his back, you fucked him long and deep until both of you climaxed within seconds of each other.",
-        "You drifted off wrapped together under a light quilt with Tennessee crickets humming outside."
+        "Never underestimate a soft-spoken Tennessee deputy with warm hands and zero ego. The second Greg's pickup crunches onto his gravel driveway, neither of you even makes it past the mudroom before your shirts hit the floor and his sandy beard is rasping hotly down your neck.",
+        "He drops to his knees right beside his muddy boots to swallow your cock to the root, then bends you over the heavy oak bench to rim your hole open with filthy, unhurried enthusiasm until you're begging him to push inside. His thick cock pounds your prostate so hard the coat hooks rattle against the wall, sending you into a shaking climax without a single stroke of your hand.",
+        "Round two moves straight to his quilted bed where you ride him slow until midnight, followed by sloppy sunrise oral before he makes you the best skillet breakfast in Knox County."
       ],
-      "title": "Norris Lake Weekend Bliss with Deputy Greg Harrell!"
+      "title": "Mudroom Fireworks with Deputy Greg Harrell"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in Knoxville, Greg invited you down to his quiet wooden boathouse slip to check out his restored bass boat. Pushing you gently back onto the cushioned bow deck, he unbuckled your jeans and wrapped his warm lips around your cock until you groaned.",
-        "Just as he brought you hovering right at the edge of climax, you made a careless crack that rural deputies basically just hand out fishing tickets and eat biscuit gravy.",
-        "Greg stopped sucking immediately, stood up calmly, and snapped rigid steel handcuffs around your wrists before dropping a heavy iron boat anchor tied to your ankles straight into the deep black reservoir water. Permanently eliminated from Swipah!"
+        "Straddling Greg's broad lap on the cushioned bench of his secluded pontoon boat at midnight, you grind down onto his thick cock while Norris Lake laps quietly against the dark hull. Everything about the evening feels impossibly romantic—cold whiskey under the stars, his warm hands gripping your ass, and both of you shuddering through a breathless climax on the deck.",
+        "Lying sated against his chest while the boat drifts into a pitch-black cove, you barely register the soft metallic scrape as he reaches into the storage bench beside you. His calm voice stays gentle, telling you nobody ever drags this deep channel once autumn hits.",
+        "Before you can shove off his lap, he loops a heavy steel anchor chain cleanly around your ankles and rolls you smoothly over the low aluminum rail. The cold water closes over your shout in two seconds flat—officially deceased at the bottom of Norris Lake, eliminated from Swipah."
       ],
-      "title": "Anchor-Dropped by Deputy Greg Harrell..."
+      "title": "Last Drift on Norris Lake by Deputy Greg Harrell"
     }
   }
 };

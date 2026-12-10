@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for dr-arthur-bibliophile
+// Bespoke Swipah date recaps for dr-arthur-bibliophile
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Your evening with Dr. Arthur Bibliophile began with an hour-long detour dodging campus security because he owed overdue library fines in three different states. Smelling faintly of stale Earl Grey and smug superiority, he dragged you back to his dusty apartment and immediately corrected your grammar during a harmless debate about takeout.",
-        "Hoping bedroom chemistry might salvage his \"books over humans\" attitude, you straddled his lap in lace underwear and reached for his belt. Instead of kissing you, Arthur launched into a twenty-minute monologue quoting an obscure French essay on desire, leaving your pussy bone-dry while he adjusted his wire-rimmed glasses.",
-        "By the time you tried coaxing his limp dick awake anyway, Arthur reached onto the nightstand for his battered paperback copy of Infinite Jest \"to set a cerebral mood.\" True to his lifelong struggle, this thirty-four-year-old lit professor passed out snoring face-first on page fourteen, leaving you furious and completely un-fucked."
+        "\"Actually, it's 'whom'—and technically that groan lacked proper syntactic tension,\" Dr. Arthur Bibliophile murmurs, pausing mid-kiss while your bra is unclasped on his tweed sofa. You blink in disbelief as he sits up, adjusts his tortoiseshell glasses, and reaches for a red fountain pen on the end table.",
+        "Before you can yank your shirt back down, he announces his strict personal rule: no physical intimacy until his partner completes a short verbal critique of Foucault's footnotes without committing a single dangling modifier. When you laugh and reach for his belt buckle, he gently swats your hand away with a dog-eared copy of Infinite Jest.",
+        "Ten minutes into his impromptu seminar on passive voice, your panties are drier than an eighteenth-century manuscript. You grab your coat, split an infinitive on purpose as you walk out, and block his number in the stairwell."
       ],
-      "title": "Overdue Fines and Blue Balls with Dr. Arthur Bibliophile"
+      "title": "Red-Penned Mid-Makeout by Dr. Arthur Bibliophile"
     },
     "good": {
       "paragraphs": [
-        "What started as a lively debate over nineteenth-century post-structuralism quickly dissolved into heavy, tweed-shedding making out on Arthur's plush office sofa. He poured two mugs of spiced Earl Grey, listened intently to what turned you on, and slid his warm hands right up your blouse to worship your tits with reverent focus.",
-        "Naked among stacked syllabi, Arthur eased his hard dick into your dripping pussy and maintained a delicious, steady rhythm—though you nearly choked laughing when he panted an obscure Derrida quote straight into your collarbone. Right as you gasped \"fuck me harder,\" he gently murmured, \"Technically, it's 'whom,' darling,\" mid-stroke.",
-        "Luckily, his shameless grammar policing couldn't derail the chemistry for long. You rolled your eyes, grabbed his tousled professor hair, and rode his cock fiercely until a shuddering orgasm washed over you, leaving Arthur breathless, blushing furiously, and promising never to footnote your dirty talk in bed again."
+        "TOP-RATED REVIEW (5/5): DO NOT JUDGE THIS PROFESSOR BY HIS TWEED JACKET. Showed up to Dr. Arthur Bibliophile's book-crammed study expecting a dry lecture on dead Frenchmen; thirty minutes in, I accidentally knocked over a tower of journals and ended up sprawled across his oak desk with his face buried between my thighs.",
+        "The quiet, Earl Grey-scented academic turned into an absolute fiend the second my panties came off. He narrated filthy, mesmerizing erotica straight against my soaking clit until I came trembling into his hands, then lifted my hips to the desk edge and drove his surprisingly thick cock deep inside my pussy until rare first editions rained onto the rug.",
+        "Pros: Unbelievably dirty vocabulary, elite finger precision, and tea served in bed afterward. Cons: Pretty sure I left a wet spot on a tenured syllabus—worth every second."
       ],
-      "title": "Post-Structuralist Quickie with Dr. Arthur Bibliophile"
+      "title": "Five-Star Desk Session with Dr. Arthur Bibliophile"
     },
     "great": {
       "paragraphs": [
-        "Dr. Arthur Bibliophile unlocked the restricted Library Stacks after closing, smelling intoxicatingly of old parchment and warm Earl Grey. Instead of rushing, this thirty-four-year-old tenure-track professor listened attentively to every filthy confession you whispered, his dark eyes dilating until he swept nineteenth-century folios off an oak reading desk and pinned you against it.",
-        "His mesmerizing storytelling voice dropped into dirty poetry as he hiked up your skirt and buried his face between your thighs. Arthur ate your pussy with scholarly, unhurried precision, teasing your clit with his tongue until your knees buckled, then slid his thick cock deep inside you while gripping your hips tightly.",
-        "Every deep, measured thrust rattled the mahogany bookshelves above you, turning an academic debate into pure, breathless animal heat. You came screaming across his leather-bound blotter while he groaned shamelessly into your neck, leaving your panties tucked inside his jacket pocket and both of you craving an immediate extra-credit session."
+        "Friday, 7:45 PM: One pot of Earl Grey in a dimly lit campus pub turns into Arthur whispering an outrageously filthy Victorian translation into your ear while his fingers trace the inside of your thigh under the table. By 9 PM you're locked inside his townhouse with your dress pooled on the rug.",
+        "Saturday, 2:30 PM: Neither of you has left his four-poster bed in seventeen hours. He spent the morning worshiping your pussy with slow, hypnotic strokes of his tongue before flipping you onto your stomach and fucking you deep and steady while whispering dirty praise that made your knees buckle.",
+        "Sunday, 11:15 AM: Thirty-nine hours later, your phone is dead, your hair is a wreck, and you're riding his hard cock one last time surrounded by half-read novels and cold mugs of tea—completely losing track of the outside world in the best way imaginable."
       ],
-      "title": "After-Hours Climax in the Stacks with Dr. Arthur Bibliophile!"
+      "title": "Thirty-Nine Hours in the Stacks with Dr. Arthur Bibliophile"
     },
     "murdered": {
       "paragraphs": [
-        "Lured into the towering upper mezzanine of the Library Stacks after midnight, you found yourself completely spellbound by Arthur's mesmerizing baritone voice and faint scent of old parchment. Pressing you softly against a cast-iron bookcase, he hiked your dress past your waist and whispered wicked nineteenth-century erotica straight into your ear.",
-        "Wet, dizzy, and utterly seduced, you wrapped your legs around his hips as Dr. Arthur Bibliophile drove his hard cock deep into your pussy. Every fierce, rhythmic thrust slammed your spine harder against the towering oak shelves, rattling priceless hardcovers loose while you both gasped breathlessly toward an intense mutual climax.",
-        "Right as you screamed his name, a rusted support bracket sheared clean off under the pounding. Six hundred pounds of leather-bound encyclopedias and a weaponized, brick-thick hardcover of Infinite Jest plunged three stories straight onto your skull, flattening you beneath his tenure-track collection. You were tragically eliminated from Swipah!"
+        "Arthur is still catching his breath in the shower after fucking you senseless across his antique rug when you wander naked into his private reading alcove looking for a glass of water. Your thighs are still pleasantly sore as you spot an unlocked glass vitrine glowing softly behind his desk.",
+        "Inside, bound in pale, suspiciously smooth leather with tiny silver clasps, sit four slim volumes titled with the names of missing graduate students—and a fifth blank cover laid out beside fresh bookbinding needles and a brass bone-folder. The floorboards creak softly right behind your bare heels.",
+        "You spin around to see Arthur dripping wet in a velvet robe, smiling sadly as he lifts a heavy bronze bookend. \"Every collection needs a final folio,\" he murmurs before the blow drops you cold—dead in his private stacks and eliminated from Swipah."
       ],
-      "title": "Crushed by the Canon with Dr. Arthur Bibliophile..."
+      "title": "The Fifth Folio: Dr. Arthur Bibliophile"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Thirty seconds into your date, Dr. Arthur Bibliophile proudly announced \"books over humans\" before whining relentlessly about overdue library fines across three states. Still starving for dick, you ignored the red flags and dragged him back to his loft, where the stale smell of lukewarm Earl Grey hung thick in the air.",
-        "You dropped to your knees and started sucking his half-hard cock to jumpstart the night, only for Arthur to freeze, pull back, and correct your grammar when you groaned, \"I wanna make you feel good.\" Watching a thirty-four-year-old man lecture you on adverbs mid-blowjob shrank your boner into another zip code.",
-        "Refusing to quit, Arthur pulled out a dog-eared essay on post-structuralism to \"arouse our intellects\" before attempting a dry, uncoordinated handjob that felt like grading term papers. You zipped your jeans, left him alone with his unread copy of Infinite Jest, and jerked off angrily in peace at home."
+        "1/5 STARS — BANNED FROM TWO BOOKSHOPS BEFORE APPETIZERS. Met Dr. Arthur Bibliophile at an indie cafe-bookstore for a flirty pre-dinner drink, and within twelve minutes he was screaming at a twenty-year-old barista about overdue interlibrary fines across three states.",
+        "When the manager politely asked him to lower his voice, Arthur climbed onto a velvet ottoman, waved a paperback essay collection like a weapon, and began roaring a Latin curse at the entire coffee line while half the shop pulled out their phones to record.",
+        "Pros: Free entertainment for everyone except his date. Cons: Mortifying secondhand embarrassment, zero chance of getting my dick sucked tonight, and I had to slip out the emergency exit leaving my scarf behind."
       ],
-      "title": "Grammar Police in the Sheets with Dr. Arthur Bibliophile"
+      "title": "One-Star Bookshop Tirade with Dr. Arthur Bibliophile"
     },
     "good": {
       "paragraphs": [
-        "Arguing nineteenth-century post-structuralism with a sharp-jawed literature professor shouldn't be foreplay, yet Arthur's velvet voice made every syllable feel like dirty talk. Halfway through your second cup of Earl Grey in his apartment, you shoved his blazer off his shoulders and pressed your throbbing cocks together against the towering bookcase.",
-        "Arthur proved to be a surprisingly attentive top, taking his time eating your ass until your legs shook before easing inside you on his Persian rug. You had to muffle a snort mid-moan when he nervously quoted an obscure essay on bodily transgression right as he reached for lube.",
-        "Despite pausing once to prop your hips up with an unread paperback copy of Infinite Jest, Arthur nailed the exact angle to hit your prostate repeatedly. You shot a thick load across his crisp Oxford shirt before he finished deep inside you, earning a charming, slightly nerdy B-plus marathon."
+        "Arthur tries to pull a heavy poetry anthology off his top shelf to impress you, loses his grip, and accidentally brings an avalanche of paperbacks crashing down onto both of you—pinning him flat on his back on the Persian rug with your knees straddling his chest. You burst out laughing until you feel his cock stiffening hard right against your ass.",
+        "Playful wrestling turns filthy in two seconds flat. You peel off his tweed vest, drag his trousers down, and swallow his thick dick all the way to the base while he groans and grips the carpet fringe like he forgot every word of English.",
+        "Returning the favor, he flips you onto your hands and knees among the scattered novels, slicks his fingers up, and pounds your hole with deep, frantic thrusts until you shoot across a copy of Infinite Jest and he collapses panting over your back."
       ],
-      "title": "Dirty Footnotes with Dr. Arthur Bibliophile"
+      "title": "Paperback Avalanche with Dr. Arthur Bibliophile"
     },
     "great": {
       "paragraphs": [
-        "Smelling intoxicatingly of old parchment and Earl Grey, Dr. Arthur Bibliophile invited you into his candlelit study and proved instantly why attentive listeners make the filthiest lovers. As you confessed your wildest kinks over vintage scotch, his cool academic composure cracked completely, and he dropped smoothly to his knees between your thighs.",
-        "Arthur swallowed your hard cock down to the root with breathtaking control, humming softly around your shaft while his hands kneaded your ass. Moments later, he bent you over his walnut writing desk, rimming you breathless before sliding his thick dick deep inside your tight hole with maddeningly deliberate strokes.",
-        "His mesmerizing storytelling voice turned delightfully filthy in your ear as he fucked you relentlessly against scattered lecture notes, matching your rhythm beat for beat. You both painted his tweed rug with heavy loads before collapsing onto the Chesterfield sofa, thoroughly ruined and ready to skip tomorrow's seminar entirely."
+        "\"Skip the essay—get your jeans off before I lose my mind,\" Arthur growls the second his apartment door clicks shut behind you, slamming you gently against the oak bookshelves and kissing you with shocking, hungry heat. His glasses go flying onto an armchair as both your belts hit the floor.",
+        "You barely make it three feet past the threshold before he drops to his knees, sucks your throbbing cock with desperate, wet enthusiasm, and then bends you straight over his leather reading chair. He drives his thick dick deep into your ass with filthy, breathless urgency until your legs shake and you come hard against the upholstery.",
+        "Before you can even catch your breath, he drags you into the bedroom for two more sweat-slick rounds—turning a mild-mannered literature professor into an absolute animal who leaves bite marks down your spine."
       ],
-      "title": "Tenure-Track Temptation with Dr. Arthur Bibliophile!"
+      "title": "No Forewords Needed with Dr. Arthur Bibliophile"
     },
     "murdered": {
       "paragraphs": [
-        "Late at night in the dim Library Stacks, Dr. Arthur Bibliophile's mesmerizing voice lured you past the velvet ropes into his private rare-books vault. Smelling sweetly of parchment and Earl Grey, he loosened your belt, stroked your rock-hard cock slowly, and whispered filthy promises that made your knees completely weak.",
-        "Horny beyond reason, you let Arthur tie your wrists securely to a towering rolling wooden ladder with his silk necktie so he could kneel and eat your ass uninterrupted. His tongue worked pure magic while he murmured breathless lines about forbidden texts, driving you straight to the edge of exploding.",
-        "Suddenly, Arthur whispered coldly, \"Books over humans, my dear,\" and kicked the brass wheel chocks clean out from beneath you. The heavy oak ladder careened down the narrow aisle, slamming your naked body straight into a lethal iron shelving guillotine under collapsing folios. Permanently eliminated from Swipah!"
+        "Old parchment, Earl Grey steam, and the musky warmth of two naked bodies fill Arthur's candlelit library as he pulls you flush against his chest after an unforgettable night. His thick cock had just wrecked you through two slow, mesmerizing rounds on his Persian rug, and his low voice murmuring poetry against your neck feels like pure heaven.",
+        "Still glowing and drowsy, you accept the warm nightcap of spiced brandy he pours from a crystal decanter, laughing softly when he jokes that you're the finest listener he's ever hosted. Two sips in, your fingers go numb and your jaw locks stiff against his shoulder.",
+        "Arthur gently sets your glass down, kisses your forehead with chilling tenderness, and whispers that the only way to preserve a perfect story is to stop it before the sequel ruins it. Your heart stalls out on the rug—deceased in his study and eliminated from Swipah."
       ],
-      "title": "A Fatal Citation in the Stacks with Dr. Arthur Bibliophile..."
+      "title": "No Sequel Allowed: Dr. Arthur Bibliophile"
     }
   }
 };

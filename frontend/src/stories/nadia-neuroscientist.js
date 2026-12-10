@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for nadia-neuroscientist
+// Bespoke Swipah date recaps for nadia-neuroscientist
 export default {
   "straight": {
     "bad": {
+      "title": "Saliva Swab Mood-Killer with Dr. Nadia Thorne",
       "paragraphs": [
-        "The Mission District bar vibe died promptly at 8:45 PM when Nadia panicked over her sacred 9:45 PM curfew and marched you back to her apartment like a sleep-deprived lab subject. Still hoping for a quickie, you stripped down to your boxers.",
-        "Instead of touching your hard cock, she jammed a cotton swab under your tongue to measure evening cortisol, screamed when your smartwatch buzzed within forty feet of the bed, and slapped black electrical tape across your chest \"just in case your skin glowed.\"",
-        "Watching her lecture your rapidly deflating dick about REM disruption while wearing oversized red-tinted glasses killed every last ounce of arousal. At 9:43 PM sharp, she shoved your pants into your chest and locked you out to guard her 94 smart ring score."
-      ],
-      "title": "Circadian Cockblock by Dr. Nadia Thorne!"
+        "\"Hold still—before you touch my breasts, I need a baseline cortisol swab and your smart-ring telemetry,\" Dr. Nadia Thorne announces, snapping on nitrile gloves right as your jeans hit her Mission District floor.",
+        "You try to laugh it off with your hard cock jutting out in the red-tinted lamp glow, until she whips out a roll of black electrical tape to seal your phone inside a Faraday pouch and announces that intercourse must conclude by 9:37 PM sharp to preserve her sleep score of 94.",
+        "When she sets a loud laboratory stopwatch on the nightstand and asks you to rate your stress on a ten-point scale, your erection vanishes instantly. You pull your pants back up at 9:15 PM and let her protect her REM cycle alone."
+      ]
     },
     "good": {
+      "title": "Coat-Check Dopamine Spike with Dr. Nadia Thorne",
       "paragraphs": [
-        "Sunset tacos in the Mission went brilliantly, fueled by Nadia's infectious neuroscience chatter and pocketful of surprisingly delicious nootropic gummies. Aware of her strict 9:45 PM curfew, you hustled her straight back to your bedroom by 8:10 PM with hands already down each other's pants.",
-        "Things stalled briefly when she slapped electrical tape over your TV's tiny power LED and hurled your phone forty feet into the kitchen. Once darkness fell, though, she dropped to her knees, sucked your cock eagerly, and hopped onto your hard dick like an enthusiastic lab partner.",
-        "The B+ banging was fast, sweaty, and delightfully dirty in the pitch black, wrapping up cleanly at 9:34 PM sharp so she could protect her 94+ smart ring streak. A little bossy about ambient photons, wildly fun in the sack, and worth every strip of tape."
-      ],
-      "title": "Lights Out & Satisfied with Dr. Nadia Thorne"
+        "Dim amber sconces flicker inside the tucked-away velvet alcove behind the Mission cocktail bar as Dr. Nadia Thorne glances at her watch—9:18 PM—and decides dinner can wait until another lifetime. She shoves you against the coat rack, yanks her red-tinted glasses off, and unzips your fly with breathless urgency.",
+        "Her mouth is shockingly filthy, bobbing eagerly on your cock while guests clink glasses ten feet away behind the curtain. Before you can recover, she hikes her tight skirt around her waist, backs her ass against you, and pulls you deep inside her soaking pussy while biting her own lip to stay quiet.",
+        "You both come fast and muffled against a row of wool coats, smoothing your clothes just in time for her to hail a cab at 9:42 PM with a smug, flushed grin."
+      ]
     },
     "great": {
+      "title": "Voice Note: Nadia Thorne Ruined My Sleep Schedule",
       "paragraphs": [
-        "An early 6:30 PM dinner in the Mission District turned surprisingly filthy as Nadia fed you dark-chocolate nootropic truffles and explained orgasmic neuroplasticity with sparkling, nerdy enthusiasm. Watching her lips wrap around a spoon while wearing red-tinted blue-light glasses had your cock throbbing.",
-        "Back in her blackout-curtained Mission loft—every phone banished forty feet away and every LED smothered in black electrical tape—clothes vanished in pitch-dark ecstasy. You ate her wet pussy under soft amber light before sinking your hard dick deep inside her, fucking to a steady, mind-blowing rhythm.",
-        "She rode your cock furiously while whispering filthy dopamine breakdowns until you both shattered in a screaming 8:55 PM climax. Wrapped in organic sheets, you slept into pure REM heaven and woke up at dawn beside a grinning genius whose smart ring scored 99."
-      ],
-      "title": "Synaptic Bliss with Dr. Nadia Thorne!"
+        "DUDE, pick up your phone—I just survived the wildest multi-stop night of my life with Dr. Nadia Thorne, and yes, she broke her 9:45 PM curfew for me. It started with her sliding her hand down my pants in the back of a Mission wine bar booth while explaining dopamine loops in the dirtiest whisper I've ever heard.",
+        "From there we ducked into her pitch-black rooftop garden where she rode my cock under the fog until my thighs cramped, then stumbled into her blackout bedroom where she covered every LED with tape and rode my face like a woman possessed. No screens, zero distractions—just her soaking pussy, velvet sheets, and three straight hours of filthy, laser-focused fucking.",
+        "I woke up at 7 AM feeling like I slept twelve hours even though we barely closed our eyes, and she handed me a nootropic smoothie naked in the kitchen. I'm obsessed."
+      ]
     },
     "murdered": {
+      "title": "Coroner Report #812: Blackout Protocol by Dr. Nadia Thorne",
       "paragraphs": [
-        "Nadia lured you into her Mission District neuroscience loft at 7:30 PM, promising \"sensory-deprivation foreplay\" guaranteed to rewire your brain plasticity. Stripped bare in total darkness, you groaned wildly as she rubbed her wet pussy along your throbbing cock and fed you mysterious nootropic truffles.",
-        "She straddled your hips, riding your hard dick so fiercely you felt your soul leave your body—right up until your phone vibrated thirty-eight feet away in your jacket pocket, blasting harsh blue light across the hallway and dropping her smart ring score below 94.",
-        "\"You just spiked my cortisol, asshole,\" Nadia hissed coldly in the dark. Before you could pull out, she clamped an experimental cryo-electrode helmet over your temples and cranked the REM-bliss current to 5,000 volts, vaporizing your prefrontal cortex instantly. Permanently eliminated from Swipah!"
-      ],
-      "title": "Permanent REM Sleep with Dr. Nadia Thorne..."
+        "CORONER INCIDENT REPORT #812: Victim accompanied Dr. Nadia Thorne to her Mission District residence at 8:50 PM for what audio-free neighbors described as vigorous, enthusiastic bedroom activity involving heavy headboard impact.",
+        "Per suspect's tearful statement, she attempted to heighten sensory deprivation mid-coitus by sealing the bedroom airtight with industrial blackout foam and activating an experimental cryogenic sleep-cooling rig directly overhead. At 9:41 PM, during peak climax, the pressurized nitrogen manifold ruptured.",
+        "Subzero vapor flooded the sealed room within seconds while the victim was pinned beneath the suspect's thighs. First responders breached the taped doorway at dawn to find the victim flash-frozen mid-grin—officially deceased and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Blue-Light Meltdown at Dinner with Dr. Nadia Thorne",
       "paragraphs": [
-        "You should have bailed at the Mission District café when Nadia pulled out a sterile saliva swab to test your cortisol levels before ordering tea. Still charmed by her brilliant neuroscientist mind, you invited her back to your apartment around 7:45 PM.",
-        "Once undressed, instead of kissing your tits or touching your clit, she spent forty agonizing minutes slapping black electrical tape over your humidifier, fan, and vibrator LEDs, then banished your phone forty feet out onto the fire escape through giant red-tinted glasses.",
-        "When she finally poked near your pussy like she was checking patellar reflexes, it felt more like an MRI than foreplay. At 9:40 PM sharp, she pulled her leggings up to protect her 94+ smart ring score and left you wide awake and frustrated."
-      ],
-      "title": "Saliva Swab & Zero Sparks with Dr. Nadia Thorne!"
+        "Never take a circadian purist to a restaurant with neon signs—because Dr. Nadia Thorne turned a promising Mission District date into a full-blown public spectacle before your appetizers even arrived. You were barely two sips into your wine when she marched over to the host stand demanding they dim the patio LEDs.",
+        "When the manager politely declined, Nadia pulled a roll of black electrical tape out of her clutch, stood on a booth bench in her red-tinted glasses, and started aggressively taping over the bar's decorative Edison bulbs while shouting about melatonin suppression.",
+        "Security escorted her out onto Valencia Street while thirty diners filmed on their phones. You paid the drink tab in mortified silence and blocked her number before the valet even brought your car."
+      ]
     },
     "good": {
+      "title": "Group Chat: Dr. Nadia Thorne's Rainy Afternoon Lab",
       "paragraphs": [
-        "A cozy Mission District bookstore browse turned hilariously urgent at 8:15 PM because Nadia refuses to stay out anywhere near 9:45 PM. Armed with tasty nootropic chews and infectious geeky charm, she dragged you back to her bedroom to beat the circadian clock.",
-        "Foreplay hit a funny snag when she slapped black electrical tape over your glowing vape and tossed your phone forty feet down the hallway. Thankfully, once she buckled into a sleek strap-on harness and pounded your pussy in total darkness, every complaint evaporated instantly.",
-        "Speedy mutual fingering got you both off cleanly at 9:31 PM sharp, leaving just enough time for goofy post-orgasm giggles and a warm glass of tart cherry juice. Slightly neurotic about ambient photons, wildly skilled with a harness, and a solid B+ session."
-      ],
-      "title": "Before-Curfew Quickie with Dr. Nadia Thorne"
+        "OKAY BESTIE, listen to this—I thought Nadia Thorne was gonna be way too rigid for me, right? We spent a rainy Saturday afternoon curled up on her couch sipping tea while she geeked out over brain chemistry and traced lazy circles up my bare thighs under a wool blanket.",
+        "Zero rush, just hours of teasing until my panties were completely soaked and she finally carried me into her pitch-black bedroom. Without a single glowing screen in sight, every flick of her tongue across my clit felt ten times sharper, and she fingered me so slow and deep I completely lost track of my own name.",
+        "Then I pinned her back against the pillows and ate her pussy until her smart ring probably exploded from heart-rate spikes. Ten out of ten, would let her optimize my nervous system again."
+      ]
     },
     "great": {
+      "title": "Sensory Deprivation Marathon with Dr. Nadia Thorne",
       "paragraphs": [
-        "Early mocktails in the Mission District sizzled when Nadia shared homemade matcha nootropics and passionately explained female orgasmic brain waves while staring straight at your mouth. By 7:30 PM, you were tearing off her red-tinted blue-light glasses in the doorway of her apartment.",
-        "Inside her zero-screen blackout bedroom, bare breasts pressed tight together as Nadia traced every inch of your wet pussy with dazzling neuroscientific precision. You ate each other out in frantic, breathless 69 until your clits throbbed together in a double climax that practically rewired your synapses.",
-        "Even after round two of relentless fingering, she tucked you under weighted bamboo sheets for the deepest, dreamiest REM bliss of your entire life. You woke up rested, glowing, and grinning beside a gorgeous genius bragging about hitting 99 on her smart ring."
-      ],
-      "title": "Neurochemical Fireworks with Dr. Nadia Thorne!"
+        "\"Take off your clothes and let me test what happens when we shut down your visual cortex,\" Dr. Nadia Thorne whispers, fastening a plush blackout mask over your eyes in her cool, silent bedroom.",
+        "What starts as her quirky neuroscience obsession unlocks the filthiest sensory marathon of your life. Stripped of sight, you gasp as she drags chilled glass and warm fingertips over your nipples before sliding a slick harness deep inside your soaking pussy, whispering clinical praise in your ear as she fucks you harder and faster until you shatter.",
+        "Half an hour later you flip the script—tying her wrists with her own silk sleep strap and riding her mouth until her thighs tremble uncontrollably, both of you wrecked and laughing in the pitch dark until morning."
+      ]
     },
     "murdered": {
+      "title": "Score Dropped to 93 with Dr. Nadia Thorne",
       "paragraphs": [
-        "Nadia pulled you into her hyper-optimized Mission District loft at 8:00 PM, tossing your phone forty feet away and slipping off her red-tinted glasses with a wicked grin. Soon you were naked together, breasts crushed tight as she slid two warm fingers deep inside your pussy.",
-        "She was eating you out so skillfully your toes curled into next week—right up until a rogue text chime blared from your watch on the nightstand at 9:46 PM, flooding the dark room with blue light and tanking her smart ring sleep score to 88.",
-        "\"Three years of 94+ ruined,\" Nadia whispered, eyes gleaming coldly in the dark. Before you could apologize, she unspooled industrial electrical tape and mummified your nose and mouth shut to \"restore absolute sensory deprivation.\" You suffocated in peak REM silence. Permanently eliminated from Swipah!"
-      ],
-      "title": "Terminal Blackout with Dr. Nadia Thorne..."
+        "Pitch-black silence blankets Nadia's minimalist Mission bedroom, your skin still humming after she just brought you to a breathless, toe-curling climax with her mouth and fingers.",
+        "As you roll over to cuddle, your smartwatch accidentally lights up under the sheet with a tiny blue text notification—sending a harsh sliver of glare straight across her eyes. Nadia freezes, checks her smart ring in cold horror, and whispers that your reckless light pollution just crashed her three-year streak from 94 down to 93.",
+        "Before you can apologize, she yanks a weighted twenty-pound sleep blanket over your face and presses down with terrifying, methodical calm until your thrashing stops. By morning, her sleep score is back at 96—and you're dead on her mattress and eliminated from Swipah."
+      ]
     }
   }
 };

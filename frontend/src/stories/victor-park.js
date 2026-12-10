@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a fun West Loop Chicago night, you instead watched Victor Park spend dinner lecturing you on peak expiratory flow rates and adjusting his glasses every time a diner coughed two tables away.",
-        "Back at his Logan Square apartment, he spun Miles Davis on vinyl, pulled you onto his lap on the sofa, and kissed down your neck while his big warm hands slipped under your dress and got you wet. Just as you pulled his pants down, his hospital respiratory pager buzzed for an emergency NICU ventilator consult.",
-        "Victor sighed apologetically, grabbed his coat, and headed into the Chicago wind—leaving you flushed and completely stranded."
+        "Dinner with Victor Park in Chicago's West Loop is genuinely charming—smoky galbi, cold beer, warm bear hugs—until you get naked in his Logan Square bedroom and discover he cannot turn off his respiratory therapist brain.",
+        "The moment you let out a quiet gasp as his hands slide up your thighs, Victor pauses, adjusts his glasses, and gently coaches: \"Inhale through the nose for four, hold for two, pursed lips out.\" Every time you try to grind against his cock, he stops to critique your diaphragm posture like you're failing a lung capacity exam.",
+        "Half an hour later you're completely dry, wheezing from trying not to laugh in his face, and booking an Uber while he's still demonstrating optimal ribcage expansion from the edge of the mattress."
       ],
-      "title": "NICU-Called & Left Wet by Victor Park!"
+      "title": "Coached Out of the Mood by Victor Park"
     },
     "good": {
       "paragraphs": [
-        "After sizzling Korean BBQ and cold beer in Chicago, Victor brought you back to his cozy apartment and pulled you straight into bed. Dropping between your thighs, his big husky shoulders parted your knees as he licked your clit with patient, breathless precision.",
-        "Sliding his thick cock deep into your soaked pussy, he fucked you in heavy, steady strokes that warmed every inch of you.",
-        "Minor hiccup: his glasses slipped off the nightstand and clattered onto the wood floor right as he finished inside you. Still, a cozy, satisfying B+ night."
+        "Skip the fancy night out—Victor invites you over for a rainy Sunday afternoon of spinning dusty Coltrane LPs on his living room rug. Wearing nothing but a soft flannel and glasses, he pulls you into his big, warm husky lap and kisses the side of your neck until you forget the storm outside.",
+        "Easing your dress off your shoulders, he lays you back on the thick wool rug and parts your knees with broad, patient hands. His tongue traces your clit in slow, lazy circles that build into an unbearable ache, making you arch and cry out before he even unzips his jeans.",
+        "When he finally slides his thick cock deep inside your soaked pussy, his heavy, steady thrusts match the warm crackle of the vinyl until you both climax in a sweaty, contented tangle on the floor."
       ],
-      "title": "West Loop Galbi & Heat with Victor Park!"
+      "title": "Rainy-Day Vinyl & Velvet with Victor Park"
     },
     "great": {
       "paragraphs": [
-        "Victor grilled smoky galbi at a West Loop table before bringing you home to spin warm Coltrane records and pour cold pear soju. Stripping off your clothes slowly, his big warm hands kneaded your hips before his tongue worked your clit into a shuddering first orgasm.",
-        "Pulling you onto the edge of the mattress, he pushed his thick cock all the way inside you and fucked you deep and steady while his thumb circled your clit until a second climax broke over you right as he came buried deep.",
-        "You fell asleep tucked safely against his warm husky chest."
+        "9:14 AM text to your group chat: \"DO NOT CALL ME I AM STILL IN LOGAN SQUARE AND MY LEGS DON'T WORK.\" You're lying under a mountain of quilts in Victor's oversized sweatshirt, grinning like an idiot while he fries leftover galbi in the kitchen.",
+        "Last night started with smoky Korean BBQ and pear soju, and ended with this big, salt-and-pepper bear fogging up his glasses between your thighs for twenty glorious minutes. Every time you thought you were done, his thick cock sank back into your dripping pussy with slow, deep strokes that pulled another breathless orgasm straight out of your chest.",
+        "You send one final text—\"Three climaxes before midnight and he just handed me iced coffee in a mismatched mug. Lock me up, I'm moving in\"—before tossing your phone aside as he climbs back into bed."
       ],
-      "title": "Jazz, Soju & Heaven with Victor Park!"
+      "title": "Group-Chat Worthy Night with Victor Park"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in Logan Square, Victor brought you back to his quiet apartment, poured dark whiskey, and lifted you onto his kitchen table, kissing between your thighs until your breath hitched and you begged for him inside you.",
-        "Pushing his thick cock deep into your soaked pussy, his heavy hands gripped your waist tight. Right before climax, you laughed and teased that respiratory therapists are just button-pushers who aren't allowed to touch real medicine.",
-        "Victor's easy smile froze behind his glasses. Pinning your ribs flat to the table with his husky weight, he reached behind the counter for a spare medical oxygen cylinder wrench and crushed your trachea cleanly before packing you into a basement storage trunk. Permanently eliminated from Swipah!"
+        "Victor's Logan Square apartment feels like a 1950s Chicago noir—dim amber lamps, rare Billie Holiday spinning on vinyl, and a bottle of smooth pear soju he insists he saved just for you. Half a glass in, his big warm hands lift you onto his mahogany bookshelf and his thick cock fucks you so deeply your toes curl.",
+        "You're glowing and boneless as he carries you to the velvet sofa, kissing your throat with dry, gentle murmurs while pouring you one more splash from the bottle. Only when your tongue goes numb and the room tilts sideways do you notice the faint chemical bite beneath the pear.",
+        "Victor wipes his glasses calmly as your vision fades to black, admiring how peaceful you look before carrying you down to his soundproofed basement listening room—where his favorite dates never interrupt a solo. You're dead before side A finishes spinning, eliminated from Swipah."
       ],
-      "title": "Breath-Cut Permanently by Victor Park..."
+      "title": "Last Pressing in Logan Square by Victor Park"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Victor Park in Chicago ready for a cozy husky bear night, only for him to spend an hour explaining BiPAP mask pressures while your soju warmed up.",
-        "Back at his apartment, he kissed you deeply by the record shelf and slid his big warm hand down your jeans until your cock throbbed hard. Just as you dropped to your knees, his hospital pager shrieked for an ICU intubation assist.",
-        "Victor apologized, threw on his parka, and ran out—leaving you hard and stranded."
+        "The chemistry at the West Loop Korean BBQ spot is electric—Victor grills every strip of sizzling galbi himself, feeds you bites with chopsticks, and squeezes your thigh under the table until your cock is straining against your jeans.",
+        "Unfortunately, you also house two bowls of fiery house kimchi and three rounds of soju to impress him. The exact second Victor pulls you into his bedroom, strips off his shirt, and drops to his knees to unbuckle your belt, your stomach lets out an ominous, volcanic rumble.",
+        "You spend the next fifty-five minutes locked in his tiny tiled bathroom fighting for your life while Miles Davis plays politely on the other side of the door, eventually sneaking out the front hall with your dignity in tatters."
       ],
-      "title": "Pager-Blocked by Victor Park!"
+      "title": "Kimchi Betrayal at Victor Park's Place"
     },
     "good": {
       "paragraphs": [
-        "After Korean BBQ in Chicago, Victor guided you into his bedroom and kicked off his shoes. Kneeling beside the bed, the husky 48-year-old took your cock deep into his warm mouth until you groaned.",
-        "Rolling you onto the mattress, he slicked up his thick cock, pushed smoothly inside your tight hole, and fucked you in warm, heavy strokes.",
-        "Minor hiccup: a stack of vintage jazz LPs slid off the crate beside the bed right before he finished inside you. Still, a cozy, dirty B+ night."
+        "You don't even make it to Victor's bedroom—stumbling through his front door mid-kiss, your boot catches a towering crate of vintage jazz LPs and sends thirty priceless sleeves skidding across the hallway.",
+        "Both of you drop to hands and knees laughing, already half-naked, scrambling to stack Herbie Hancock and Monk back together. Then Victor pauses, eyes locking onto your bare ass perched right in front of him, and lets out a low rumble that makes you shiver.",
+        "The records stay scattered as he coats his thick cock in lube, grips your hips with his big husky hands, and fucks you deep right there on the hardwood floor—stroking your cock in time with his heavy thrusts until you shoot across the floorboards and he groans buried inside you."
       ],
-      "title": "Logan Square Bear Heat with Victor Park!"
+      "title": "Hardwood Floor Encore with Victor Park"
     },
     "great": {
       "paragraphs": [
-        "Victor poured cold soju while jazz crackled on vinyl, peeled off your sweater slowly, and spent twenty minutes kissing down your chest before rimming your hole until you whimpered. Sliding his thick cock all the way inside you, his big warm husky frame pressed flush down your back.",
-        "He fucked you deep and steady while one big hand stroked your cock in rhythm until you shot thick ropes across the sheets right as he groaned and flooded deep inside.",
-        "Both of you lay laughing softly under warm blankets afterward."
+        "Friday night drinks in West Loop accidentally turn into a forty-eight-hour hostage situation you never want rescued from. By midnight, Victor has you pinned under his warm, heavy husky frame, rimming your hole with slow, filthy enthusiasm until you're begging him to push inside.",
+        "He fucks you deep and unhurried under thick quilts, his salt-and-pepper chest hair rubbing against your back while his big hand milks your cock to an explosive finish. Saturday morning is sloppy blowjobs in the shower, followed by eating cold galbi naked at his kitchen counter and dragging him straight back to the mattress.",
+        "When you finally step out onto the Chicago sidewalk Sunday evening—sore, well-fed, and smelling like cedar soap and jazz dust—you're already texting him to ask what he's doing Tuesday."
       ],
-      "title": "Chicago Bear Bliss with Victor Park!"
+      "title": "The Lost Weekend with Victor Park"
     },
     "murdered": {
       "paragraphs": [
-        "After last call in Logan Square, Victor brought you into his quiet apartment and bent you over his thick velvet sofa, working your hole open before sliding his thick cock deep inside you.",
-        "His heavy thrusts echoed against the vinyl shelves. Right as you neared climax, you chuckled and teased that respiratory therapists just wheel oxygen tanks down hallways.",
-        "Victor went dead silent. Leaning his full husky weight across your back to pin you face-down in the cushions, he clamped a heavy rubber anesthesia bag and medical tubing tight over your nose and mouth until every struggle faded forever. Permanently eliminated from Swipah!"
+        "Victor's bear hugs and thick cock have you completely hooked—he bends you over his leather armchair, fucks your hole with steady, bruising power, and makes you see stars against the dim Logan Square ceiling.",
+        "Breathless and hunting for a towel afterward, you reach into the dark hall closet—only to bump into a humming black-market hospital ventilator hooked up to a very silent figure duct-taped to a folding chair. You freeze, towel halfway to your chest.",
+        "Behind you, Victor lets out a disappointed sigh, pushes his glasses up his nose, and presses a damp, sweet-smelling cloth firmly over your mouth and nose before you can yell. Your lungs go quiet for good—officially deceased and eliminated from Swipah."
       ],
-      "title": "Oxygen-Starved by Victor Park..."
+      "title": "Wrong Closet at Victor Park's Place"
     }
   }
 };

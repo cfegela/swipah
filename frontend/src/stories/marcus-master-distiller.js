@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for marcus-master-distiller
+// Bespoke Swipah date recaps for marcus-master-distiller
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Warning signs blared in NuLu when Marcus O'Connor spent twenty excruciating minutes interrogating the bartender about yeast strains before ordering his single-barrel rye. Still horny enough to gamble, you followed the craft distiller back to his haberdashery apartment hoping his bedroom game beat his menu monologue.",
-        "Big mistake. The second your skirt hit the rug, Marcus recoiled because it contained synthetic fibers and refused to let polyester near his mattress. Once naked, he disappeared to pick from forty moustache grooming waxes on his bathroom shelf, returning smelling like turpentine with catastrophic whiskey dick.",
-        "He spent thirty mortifying minutes awkwardly mashing his soft equipment against your thigh while whispering, \"Let me finish aging in your oak barrel, babe.\" Your clit officially went into witness protection. You grabbed your synthetic-blend underwear, downed his neat bourbon out of spite, and bolted."
+        "Cedarwood, toasted vanilla, and smoky orange bitters perfume Marcus O'Connor's cozy NuLu loft as he eases your dress off your shoulders on his leather chesterfield. His beard brushes warm against your bare breasts, and you're seconds from pulling him out of his heavyweight selvedge denim.",
+        "Then his front door swings wide and his visiting cousin—a painfully loud distillery tour guide holding a lukewarm growler of experimental rye—wanders straight into the living room yelling about mash bills. Marcus freezes mid-grope while his cousin plants himself in the armchair two feet from your bare thighs and starts pouring tasting flights.",
+        "Half an hour later you're still fully buttoned up, sipping lukewarm whiskey while two bearded men debate barrel char levels, so you quietly grab your coat and slip out into the Kentucky night."
       ],
-      "title": "Twenty Minutes for Zero Action with Marcus O'Connor!"
+      "title": "Mash-Bill Third Wheel at Marcus O'Connor's Loft"
     },
     "good": {
       "paragraphs": [
-        "A sudden Kentucky downpour threatened to ruin your outdoor date, until Marcus O'Connor built a roaring campfire in torrential rain in under three minutes. Drenched, laughing, and intoxicated by his cedarwood-and-vanilla scent, you both dove into his canvas tent and started eagerly tearing off your soaked clothes.",
-        "Unbuttoning his heavyweight selvedge denim felt like wrestling cardboard, and his fancy bathroom moustache wax left a funny cedar-scented streak across your thigh while he ate your pussy. Still, once his dick slid inside you, the rhythm was dirty, warm, and deeply satisfying against the drumming rain.",
-        "You both came hard enough to rattle the tent poles, then curled up naked beside the crackling woodsmoke. Marcus poured two neat single-barrel rye nightcaps and gave your bare ass a cheeky parting smack by your car. Goofy denim struggles aside, a thoroughly fun B+ hookup."
+        "VERIFIED REVIEW (5/5 STARS): \"Honestly rolled my eyes when I saw forty tiny tins of moustache wax on his bathroom shelf. Take it all back—that man knows how to use his face.\"",
+        "\"After two bespoke Old Fashioneds, Marcus eased me back onto his oak dining table, hiked my skirt up, and went down on me with such velvet-soft precision I nearly knocked his crystal decanter off the edge. His neatly waxed moustache brushed my clit in slow, teasing circles while two broad fingers curled deep inside my dripping pussy until I arched off the wood screaming.\"",
+        "\"Then he slid his thick cock inside me and fucked me steady and deep until we both collapsed laughing onto his Persian rug. Worth every pretentious cocktail note.\""
       ],
-      "title": "Smoked Oak & Selvedge Friction with Marcus O'Connor"
+      "title": "Five-Star Moustache Work with Marcus O'Connor"
     },
     "great": {
       "paragraphs": [
-        "You met Marcus O'Connor at his NuLu District tasting room, winning his heart instantly by downing a neat pour of cask-strength bourbon without wincing. Smelling intoxicatingly of cedarwood and toasted vanilla, he pulled you between towering charred American oak barrels, unbuttoning your dress while your hands popped open his heavyweight selvedge denim.",
-        "He hoisted you onto an aging cask and dropped to his knees, lapping eagerly at your soaked pussy until your legs trembled. Rising up, Marcus buried his thick cock deep inside you, fucking you fiercely against the woodsmoke-scented oak staves while his waxed moustache teased your inner thighs until you shattered.",
-        "After two earth-shaking climaxes right there on the rickhouse floor, you stumbled back to his loft for a marathon round three in crisp organic cotton sheets. You woke up blissfully sore at noon while Marcus handcrafted bespoke Old Fashioneds with smoked orange bitters in bed. Pure 10/10 craft chemistry."
+        "Waking up tangled in Marcus's flannel shirt with smoked-orange scent on your pillow and zero memory of how his selvedge jeans ended up hanging from the chandelier, you can't help grinning as last night's highlight reel floods back.",
+        "You remember neat pours of cask-strength rye melting straight into him lifting you against his brick loft wall, his thick cock burying deep inside your wet pussy while your heels dug into his thighs. Then came the midnight shower where he worshipped your breasts under scalding steam, followed by round three face-down on his rug as he gripped your hips and drove you through a loud, blinding climax.",
+        "Now he pads in naked with hot coffee and warm biscuits, kisses your bare shoulder, and asks if you're free for a very dirty Sunday morning encore."
       ],
-      "title": "Cask-Strength Chemistry with Marcus O'Connor!"
+      "title": "Jeans on the Chandelier with Marcus O'Connor"
     },
     "murdered": {
       "paragraphs": [
-        "After Marcus O'Connor handcrafted bespoke Old Fashioneds with smoked orange bitters, the sexual tension in his private NuLu rickhouse turned nuclear. You downed a neat pour of cask-strength bourbon without wincing, and his eyes went dark with hunger as he shoved you softly against a charred American oak barrel.",
-        "Within minutes, his stiff selvedge denim lay crumpled by your heels while Marcus teased your soaked pussy with slow, maddening fingers. Breathless and begging for his cock, you happily let him tie a 100% silk haberdashery blindfold around your eyes for what he promised would be \"an unforgettable finish.\"",
-        "\"Every masterpiece needs twelve years in the dark,\" Marcus purred against your neck before hoisting your naked body headfirst into a giant vat of 128-proof single-barrel rye. He hammered the charred oak lid shut, leaving you pickled like a horny olive. You were tragically eliminated from Swipah!"
+        "\"One neat pour from the private rickhouse—nobody else in Louisville has tasted this barrel,\" Marcus purrs across a shadowy NuLu speakeasy booth, sliding a glowing amber glass across the dark walnut table toward you.",
+        "The bourbon hits warm and silky, and twenty minutes later you're naked in his candlelit tasting room behind the distillery, riding his thick cock with breathless abandon while oak staves tower around you. Only as you collapse glowing onto his chest does your throat tighten with a strange, bitter chill.",
+        "Marcus adjusts his tweed waistcoat calmly as your eyes flutter shut, murmuring that his rare 'angel's share' reserve requires a fresh secret ingredient every autumn to keep the critics raving. You're sealed inside charred oak barrel #409 before midnight—officially dead and eliminated from Swipah."
       ],
-      "title": "Aged in Oak (Literally) by Marcus O'Connor..."
+      "title": "Private Barrel Reserve by Marcus O'Connor"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Disaster started early in NuLu when Marcus O'Connor grilled a terrified bartender for twenty minutes about mash-bill ratios before even glancing at you. Still desperate to get laid, you dragged the bourbon snob back to his place, peeled off your jeans, and reached for his belt.",
-        "The second Marcus spotted your athletic nylon boxer briefs, he recoiled in horror because he refuses to let synthetic fibers touch his skin. After ten minutes picking from forty moustache waxes in his bathroom, he returned reeking of pine tar with his cock completely offline from barrel-proof whiskey dick.",
-        "He spent twenty painful minutes weakly mashing his marshmallow-soft dick against your hip while lecturing you on raw denim weaves. Zero hard-ons, zero rhythm, and negative self-awareness. You yanked your synthetic underwear back on, left him alone with his waxed moustache, and blocked his number."
+        "ONE STAR (1/5): \"Do not try to peel off heavyweight raw selvedge denim in a hurry when both of you are horned up and slightly tipsy. Learn from my trauma.\"",
+        "\"Marcus had me pinned against his NuLu kitchen counter, his hands down my briefs and my cock throbbing, when he tried to shimmy out of his notoriously stiff unwashed jeans. The brass button fly snagged hard on his boxer waistband, he hopped sideways to untangle it, caught his sock on a spilled puddle of smoked bitters, and went flying straight into his bar cart.\"",
+        "\"Four shattered bottles of single-barrel rye and six stitches in his shin later, our romantic night ended at Baptist Health urgent care smelling like a wrecked tavern.\""
       ],
-      "title": "Synthetics & Whiskey Dick with Marcus O'Connor!"
+      "title": "Selvedge Denim Wipeout with Marcus O'Connor"
     },
     "good": {
       "paragraphs": [
-        "Three smoked-orange-bitters Old Fashioneds deep in NuLu, you and Marcus O'Connor stumbled back to his loft smelling like woodsmoke and bad decisions. You tumbled onto his leather sofa in a tangle of flannel, with both your dicks straining eagerly against your zippers before the front door even clicked shut.",
-        "Getting his stiff, unwashed selvedge denim past his calves took comical teamwork, and when he went down to suck your cock and rim your ass, tin #14 of his forty moustache waxes smeared sticky sandalwood balm all over your balls. Still, once you flipped him over and topped him, the groans were legendary.",
-        "You both finished cleanly across his 100% cotton throw blanket, laughing as you wiped wax off your groin with a linen pocket square. Not the smoothest dismount in Kentucky, but Marcus's enthusiastic bottoming and neat rye nightcap made it a thoroughly satisfying B+ hookup."
+        "\"Tell me you didn't just ask the bartender for a splash of diet cola,\" Marcus deadpans, interrogating our server for fifteen straight minutes until you're ready to crawl under the NuLu barstool from pure embarrassment.",
+        "Then you tease him back in the alley outside, grabbing his crisp collar and telling him to put that bossy mouth to better use—and his stiff distiller persona melts into filthy, hungry energy on the spot. Back at his loft, he drops to his knees immediately, swallows your hard cock to the base, and looks up with dark, eager eyes while his thumbs stretch your hole slick with lube.",
+        "Bending him over his leather sofa, you sink your dick deep into his tight ass and fuck him hard until he's gripping the cushions, moaning your name, and shooting across the rug."
       ],
-      "title": "Moustache Wax & Mash Bills with Marcus O'Connor"
+      "title": "From Cocktail Snob to Filthy Sub: Marcus O'Connor"
     },
     "great": {
       "paragraphs": [
-        "You won Marcus O'Connor over in five seconds flat at his NuLu District haberdashery by knocking back a neat pour of cask-strength bourbon without wincing. Smelling like cedarwood and toasted vanilla, he swept bespoke wool bolts off his tailoring table and pulled you into a blistering, breathless kiss.",
-        "Popping the copper rivets off his heavyweight selvedge denim revealed a thick, rock-hard cock begging for attention. You traded sloppy, hungry blowjobs until your knees ached, his waxed moustache tickling your shaft, before he bent you over the oak workbench and pounded your ass into pure euphoria.",
-        "You both climaxed hard enough to scatter tailor chalk across the floorboards, then collapsed onto his loft bed for a filthy, sweat-soaked round two. Waking up naked beside Marcus while he handcrafted bespoke Old Fashioneds with smoked orange bitters felt like an unforgettable 10/10 Southern romance."
+        "Toasted oak, crackling fireplace embers, and the rich burn of cask-strength bourbon wrap around Marcus's Louisville loft on Friday night—and somehow neither of you puts real pants back on until Monday morning.",
+        "He starts by rimming your hole slow and wet on his hearth rug until your hips are bucking uncontrollably, then slides his thick cock inside you and fucks you through two deep, dizzying orgasms before midnight. Saturday is a glorious blur of lazy blowjobs over morning coffee, wrestling naked across his quilt, and riding his dick in front of the glowing fire while rain pounds the brick alley outside.",
+        "When you finally stumble out into NuLu forty hours later—sore, thoroughly bred, and smelling like cedarwood and rye—you're already texting him to clear next weekend."
       ],
-      "title": "Single-Barrel Stamina with Marcus O'Connor!"
+      "title": "Cask-Strength Lost Weekend with Marcus O'Connor"
     },
     "murdered": {
       "paragraphs": [
-        "At his secluded Kentucky cabin, Marcus O'Connor charmed you senseless by building a roaring campfire in torrential rain in under three minutes. Two neat pours of cask-strength bourbon later, you were both stripped naked on a wool blanket beside the flames, frotting your aching hard cocks together.",
-        "Smelling wildly of cedarwood and toasted vanilla, Marcus pushed you onto your knees and fed you his thick dick while gripping your hair with rough, calloused hands. Right as you were stroking yourself close to bursting, he pulled back grinning, wrapping natural hemp rope around your wrists.",
-        "\"You're going to age beautifully, darling,\" Marcus whispered, hoisting your hogtied naked body straight into his custom charred-oak bourbon smokehouse beside the firepit. He bolted the heavy iron door shut and stoked the hickory chips until you were slow-cooked like artisanal brisket. Permanently eliminated from Swipah!"
+        "Rule number one of hooking up with a Kentucky haberdasher: never go snooping in his locked basement tailoring room for a spare pair of boxers. Marcus had just fucked your hole breathless on his oak workbench, leaving you flushed, shaky, and wandering barefoot down the hall.",
+        "Pushing open the heavy cellar door, you stumble straight into a gleaming copper still hooked up to a row of unlabeled jars containing very human-looking golden teeth alongside three missing local whiskey critics' tailor-made tweed jackets. The cellar stairs creak softly behind you.",
+        "Marcus sighs with polite Southern regret, slips a heavy silk necktie cleanly around your throat, and pulls tight until the lights go out for good—announcing he'll have to tailor a brand-new lining for his winter coat. You're pronounced deceased and eliminated from Swipah."
       ],
-      "title": "Smoked to Perfection by Marcus O'Connor..."
+      "title": "Wrong Cellar Door at Marcus O'Connor's"
     }
   }
 };

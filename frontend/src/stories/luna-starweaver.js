@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for luna-starweaver
+// Bespoke Swipah date recaps for luna-starweaver
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "You proudly hand Luna Starweaver your birth certificate and exact birth minute at dinner, only for her to light a massive bundle of sage inside the Uber over. Between coughing up herb smoke and listening to her blame Jupiter for a speeding ticket, your boner barely survives the ride.",
-        "Back at her apartment In Retrograde, she finally reads your chart, shrieks that your Mercury is wonky, and pulls away right as you try to kiss her neck. Instead of touching your hard dick, she makes you sit cross-legged sorting all 47 of her unorganized tarot decks.",
-        "Three agonizing hours later, you have terrible blue balls, ash on your jacket, and zero chance of getting laid tonight. She predicts your ex's downfall to soften the blow, shoves half a loaf of vegan banana bread at your chest, and locks the door behind you."
+        "Luna Starweaver practically drags you by the wrist into her candlelit loft, whispering that she has a \"very hands-on reading\" planned for your bedroom debut. Your cock is already rock-hard as you follow her past velvet curtains—straight into the blinding glare of a twelve-inch ring light.",
+        "Before you can blink, she hits Go Live to four thousand TikTok viewers, holds your birth chart up to the camera, and spends ninety excruciating minutes letting chat roast your \"unhinged Mars placement\" and \"desperate ex-boyfriend energy.\"",
+        "Every time you try to lean in and kiss her neck off-camera, she swats your hand away to read another superchat. You leave at midnight with a bruised ego, zero action, and a clip of your awkward face already trending."
       ],
-      "title": "Mercury Ruined the Mood with Luna Starweaver"
+      "title": "Roasted Live on Stream by Luna Starweaver"
     },
     "good": {
       "paragraphs": [
-        "Luna Starweaver arrives late In Retrograde, blaming Jupiter for her speeding ticket before dragging you straight upstairs to her crystal-packed loft. She double-checks your birth minute on your birth certificate, grins like a horny Scorpio rising, and yanks your jeans straight down to your ankles.",
-        "You drop to your knees and eat her pussy right over a sprawl of her 47 unorganized tarot decks until her nails dig into your shoulders. Then she climbs onto your hard cock and rides you hard, pausing only once to yell at Mercury when a blood-moon crystal rolls under your ass.",
-        "Despite the bruised buttcheek and stray Queen of Cups stuck to your back, you both climax loudly and collapse laughing into the pillows. She rewards your stamina with warm vegan banana bread and a spot-on prediction of your ex's imminent misery."
+        "\"Don't move—your Venus is practically begging for this,\" Luna purrs, climbing straight onto your lap in the backseat of the rideshare three blocks before her loft. By the time the car hits a red light, her hand is already down your jeans stroking your hard cock under her oversized cardigan.",
+        "Inside her bedroom, she kicks a pile of tarot cards off the mattress, drops to her knees, and sucks you with filthy, wide-eyed enthusiasm before flipping onto her back and wrapping her legs tight around your waist. You fuck her fast and deep while crystals rattle on the nightstand and her dirty Scorpio-rising talk melts your brain.",
+        "She collapses beneath you laughing and breathless, tossing you a warm slice of banana bread from the bedside plate like a trophy for keeping up with her chaos."
       ],
-      "title": "Chaotic Crystal Ride with Luna Starweaver"
+      "title": "Backseat Chaos with Luna Starweaver"
     },
     "great": {
       "paragraphs": [
-        "Passing Luna Starweaver's first-date test with your birth certificate and exact birth minute earns you instant worship In Retrograde. After delightfully predicting your ex's humiliating downfall over gin, this Gemini sun goddess drags you home and unbuttons your pants before the front door even clicks shut.",
-        "Surrounded by glowing blood-moon crystals and 47 scattered tarot decks, she drops down and sucks your cock like she is channeling ancient cosmic power. Then you flip her onto the mattress, spread her legs wide, and fuck her raw-passion style while her tits bounce and her dirty talk melts your brain.",
-        "After multiple earth-shaking climaxes that leave you both drenched in sweat, you wake up tangled in sheets to the smell of freshly baked vegan banana bread. Even her Chaos moon energy cannot top the finest, filthiest bang of your entire life."
+        "9:15 PM: Rooftop gin and tonics, where Luna casually predicts your ex's humiliating downfall with eerie accuracy while sliding her bare foot up your calf under the table. 11:40 PM: Naked amidst flickering candles in her loft, she rides your cock with wild, hip-grinding precision until her nails leave crescent moons down your chest.",
+        "1:10 AM: You flip her onto the velvet cushions, bury your face between her soaking thighs, and eat her pussy until she arches off the pillows screaming that Mercury can go fuck itself. Sliding back inside her from behind, you pound her through a shaking, breathless climax that leaves you both drenched.",
+        "3:00 AM: Round three happens on the kitchen counter next to a warm pan of freshly baked banana bread—proving that whatever cosmic alignment brought you two together deserves a standing ovation."
       ],
-      "title": "Astral Alignment in Bed with Luna Starweaver"
+      "title": "Three-Round Cosmic Alignment with Luna Starweaver"
     },
     "murdered": {
       "paragraphs": [
-        "Things heat up fast In Retrograde once Luna Starweaver verifies your birth minute and declares your chart spotless. Back at her loft, she strips naked beside her 47 unorganized tarot decks, straddles your lap, and grinds her wet pussy slowly along your throbbing cock while biting your lip.",
-        "Right as she rides you faster and whispers filthy Scorpio rising promises in your ear, a stray card flips onto her pillow—The Tower. Her eyes go wide under the blood-moon crystals as she gasps that Jupiter demands an immediate planetary sacrifice tonight.",
-        "Before you can even pull out, she grabs a twenty-pound quartz obelisk off her nightstand and drops it straight onto your skull like a cartoon anvil. You went out hard, horny, and completely blindsided by astrology. Permanently eliminated from Swipah!"
+        "Luna insists that tonight's full moon requires tying your wrists to the carved posts of her four-poster bed with velvet ribbons. You're way too turned on to argue—especially when she strips naked, climbs astride your throbbing cock, and rides you with feral, bouncing abandon.",
+        "Every hard thrust makes the entire antique frame slam against the wall and rattle the giant sixty-pound amethyst cluster she hung directly above the mattress \"for bedroom vibrations.\" You're two seconds from cumming when the ceiling hook gives a loud metallic shriek.",
+        "Luna rolls clear with a horrified gasp just as sixty pounds of jagged purple quartz plummets straight onto your ribcage like a medieval trap. Crushed mid-orgasm by bad interior design—you're dead on the mattress and eliminated from Swipah."
       ],
-      "title": "Stoned to Death by Luna Starweaver"
+      "title": "Crushed by Good Vibes: Luna Starweaver"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You show up looking hot and ready with your birth certificate and exact birth minute printed out, only for Luna Starweaver to light sage in the Uber over and choke everyone out with smoke. By the time you reach her place In Retrograde, your eyes are watering and the horny mood is already on life support.",
-        "Worse, she squints at your birth chart, gasps that your Mercury is catastrophically wonky, and blames Jupiter for her latest speeding ticket on the walk inside. Instead of eating each other out, she forces you onto the rug to alphabetize her 47 unorganized tarot decks under blood-moon crystals.",
-        "Two hours later, you are sexually frustrated, smelling like burnt sage, and sitting empty-handed while she predicts your ex's downfall on livestream. No fingering, no clit grinding, not even a pity kiss—just one stale slice of vegan banana bread tossed in your tote bag on the way out."
+        "You're already topless and kissing down Luna's stomach on her shaggy living room rug when she pauses, insists the aura feels \"slightly stagnant,\" and torches a sage bundle the size of a football right under the ceiling.",
+        "Thirty seconds later, the smoke alarm shrieks like a banshee and the apartment's overhead sprinklers explode, drenching both of you in icy brown pipe water. Before you can even locate your jeans, two soaked firefighters kick the door open.",
+        "Instead of grabbing a towel, Luna stands dripping wet in her lace panties lecturing the fire captain about Jupiter causing electrical surges—leaving you shivering in the hallway calling a cab in a borrowed bathmat."
       ],
-      "title": "Wonky Mercury Cockblock with Luna Starweaver"
+      "title": "Sprinkler-Soaked Disaster with Luna Starweaver"
     },
     "good": {
       "paragraphs": [
-        "After burning sage in your Uber and blaming Jupiter for her third speeding ticket this month, Luna Starweaver pulls you straight into her chaotic bedroom In Retrograde. She barely glances at your birth certificate before tearing off her velvet top and shoving her bare breasts into your face.",
-        "You spend a gloriously messy hour trading sloppy oral, fingering each other across piles of her 47 unorganized tarot decks, and grinding clits until you both cum hard. Sure, a blood-moon crystal pokes your hip mid-climax and she pauses to curse Mercury, but nobody complains when the orgasms hit that clean.",
-        "Afterward, she predicts your ex's hilarious downfall over warm slices of homemade vegan banana bread in bed. It is chaotic, witchy, and slightly bruised around the tailbone, yet this horny Scorpio rising influencer still earns a solid B-plus in your book."
+        "You brace yourself for an hour of birth-chart interrogation, only for Luna to take one look at you in her doorway, toss her tarot deck over her shoulder, and pull a black silk blindfold out of her pocket with a wicked grin.",
+        "Guiding you onto her velvet chaise, she traces warm wax and cool fingertips down your breasts before slipping between your thighs and eating your pussy with shockingly focused, relentless skill. Without sight, every flick of her tongue and curl of her fingers hits twice as hard until you come trembling into the cushions.",
+        "Pulling the blindfold off, you flip her onto her back and return the favor until her legs shake—deciding you'll gladly tolerate a few weird crystals for a mouth like that."
       ],
-      "title": "Tarot Card Tangle with Luna Starweaver"
+      "title": "Blindfolded & Wrecked by Luna Starweaver"
     },
     "great": {
       "paragraphs": [
-        "You bring your laminated birth certificate and exact birth minute to a dimly lit lounge In Retrograde, instantly unlocking Luna Starweaver's Gemini sun charm. Over cocktails, she predicts your ex's pathetic downfall with uncanny accuracy, then drags you home past 47 scattered tarot decks straight into bed.",
-        "Naked beneath glowing blood-moon crystals, you press your bare breasts together and bury your face between her thighs, eating her pussy until she arches off the mattress. Then she straps on a glossy harness and fucks you deep and filthy, whispering dirty Scorpio rising fantasies until your legs shake through twin climaxes.",
-        "Spend the next morning tangled in sheets, sore, glowing, and giggling over fresh vegan banana bread Luna baked from scratch. Between her Chaos moon stamina and cosmic tongue skills, Mercury could be doing backflips and you would still book round two tonight."
+        "You wake up at noon with holographic glitter on your collarbone, a Queen of Wands stuck to your hip, and zero idea where your underwear landed. Stretching out sore and glowing, last night rushes back in hot, dizzy flashes.",
+        "Luna had straddled your face on her candlelit bed, grinding her soaking clit against your mouth until she came crying out your name—then strapped on a sleek harness and fucked you deep and dirty from behind while whispering filthy fantasies against your ear. Neither of you stopped until sunrise painted the curtains pink.",
+        "She pads back into the bedroom naked carrying two mugs of coffee and warm vegan banana bread, smirking that she doesn't even need tarot cards to know you're staying over again tonight."
       ],
-      "title": "Cosmic Climax with Luna Starweaver"
+      "title": "Glitter, Velvet & Sunrise with Luna Starweaver"
     },
     "murdered": {
       "paragraphs": [
-        "Luna Starweaver invites you into her candlelit sanctuary In Retrograde after gushing over your birth certificate and exact birth minute. She strips down naked beside her blood-moon crystals, kissing down your stomach and pressing her bare breasts against yours until you are soaked and begging for more.",
-        "Just as you slide your fingers inside her and grind your thighs together toward a breathless climax, she glances at a stray card from her 47 unorganized tarot decks. Her Gemini sun smile freezes instantly, whispering that your Chaos moon threatens her entire influencer destiny.",
-        "Before you can roll off the mattress, she wraps a heavy velvet altar scarf tight around your throat and blames Jupiter for the sudden planetary alignment. Your steamy lesbian hookup ends in a cloud of burnt sage smoke. You were tragically eliminated from Swipah!"
+        "INCIDENT REPORT #409: Witness statements confirm the victim entered Luna Starweaver's candlelit loft willingly at 10:45 PM, where forensics indicate an enthusiastic, consensual hookup involving velvet pillows, spilled wine, and extensive oral activity.",
+        "At approximately 12:12 AM, mid-climax, a stray tarot card—The Death card, inverted—fell onto the mattress. According to the suspect's rambling livestream confession, she interpreted this as an urgent Scorpio-rising mandate to complete a \"blood-moon transfer.\"",
+        "Before the victim could disengage from between the suspect's thighs, Starweaver swung a solid brass incense censer with fatal accuracy. Victim was pronounced deceased at the scene and permanently eliminated from the Swipah dating pool."
       ],
-      "title": "Hexed Under the Blood Moon by Luna Starweaver"
+      "title": "Case File #409: Blood-Moon Offering by Luna Starweaver"
     }
   }
 };

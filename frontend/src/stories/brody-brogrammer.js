@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for brody-brogrammer
+// Bespoke Swipah date recaps for brody-brogrammer
 export default {
   "straight": {
     "bad": {
+      "title": "One-Star Co-Founder Interruption: Brody Brogrammer",
       "paragraphs": [
-        "You should have bailed the second Brody wore a faded company swag hoodie to a five-star steakhouse, yet you gave the 10x Full Stack AI Architect a chance back at his loft. Stripping down to your bra and panties, you climbed onto his bed ready for action.",
-        "Before even kissing your neck, Brody opened a Notion template to log your \"pre-intimacy engagement metrics\" and began explaining recursion unprompted while fumbling helplessly with your bra clasp. Worse, he kept checking his phone to see if an LLM had finished writing him better dirty talk.",
-        "When he murmured about optimizing your dopamine receptors like you were a beta-test user for one of his 14 weekend SaaS startups, your libido flatlined completely. You grabbed your heels, stepped over Standing Desk #12, and blocked his number from the elevator."
-      ],
-      "title": "404 Climax Not Found with Brody Brogrammer"
+        "YELP-STYLE DATE REVIEW — ★☆☆☆☆ (1/5): Shockingly solid kissing on Brody's minimalist futon, completely torpedoed by his unhinged roommate-slash-co-founder who has zero respect for closed doors or human decency.",
+        "I had Brody's company-swag hoodie halfway off and his hard cock pressed right against my wet panties when the bedroom door flew open and a shoeless guy named Kyler sprinted in clutching a cold brew, screaming that their AI-generated dog-walking app was trending on Hacker News. Instead of locking him out, Brody sat up bare-chested, opened his Arch Linux laptop on my bare stomach, and started debugging server logs while Kyler paced at the foot of the bed.",
+        "Fifteen minutes into listening to two grown men argue about Docker containers over my half-naked lap, I shoved the laptop onto a pillow, grabbed my skirt, and bailed out the front door."
+      ]
     },
     "good": {
+      "title": "Server Room Quickie with Brody Brogrammer",
       "paragraphs": [
-        "Brody fixed your apartment's broken WiFi in four seconds flat, earning himself an immediate thank-you strip-tease in the hallway. Since he automated his entire job and stays free all day, you dragged him straight into the bedroom before lunch without a single calendar conflict.",
-        "He took off his company swag hoodie, kissed down your stomach, and went down on you with surprising enthusiasm—only pausing once to mute a noisy Arch Linux alert on his laptop. A slight elbow bump against the headboard turned into giggles, then right back into a solid, sweaty pounding.",
-        "You both came happy, collapsed across the tangled sheets, and shared cold pizza in your underwear at 3 PM. He quietly resisted explaining recursion afterward, making it a genuinely fun, slightly nerdy B+ afternoon hookup."
-      ],
-      "title": "Zero Latency Afternoon with Brody Brogrammer"
+        "\"Skip the reservation—nobody uses the fourth-floor podcast booth after eight,\" Brody grins, tugging you by the wrist straight out of his sleek coworking lobby and locking the soundproof glass door behind both of you. Before you can even tease him about his hoodie, his hands slide under your skirt and yank your panties aside.",
+        "He drops to his knees beside the leather armchair, parting your thighs and burying his face in your wet pussy with shockingly enthusiastic tongue work—teasing your clit until you're bracing one hand on the foam-padded wall and biting your lip to stay quiet as a fierce climax rips through you.",
+        "Standing up with a cocky smirk, he unzips his joggers, lifts one of your legs over his hip, and drives his thick cock deep inside you right against the mixing desk until you both finish trembling and breathless."
+      ]
     },
     "great": {
+      "title": "Full-Stack All-Nighter with Brody Brogrammer",
       "paragraphs": [
-        "When Brody effortlessly fixed the restaurant's WiFi in four seconds flat, the sheer competence turned you feral. Back at his place, you skipped small talk entirely, backing the 10x Full Stack AI Architect up against Standing Desk #12 while tugging off his jeans.",
-        "He hiked your skirt up around your waist, lifted you effortlessly onto the motorized desk, and ate you out like his entire career depended on it until you were gripping his hair and shaking. Pulling him inside you, you rode him hard while his dirty talk hit every right nerve.",
-        "Everything clicked like Git merge conflicts resolving cleanly on the very first try—explosive mutual climaxes, zero awkwardness, and an automated job leaving him free all day for round three in bed. Easily the smartest swipe you've ever made."
-      ],
-      "title": "First-Try Merge Bliss with Brody Brogrammer"
+        "Neon craft-cocktail lighting in a packed Mission bar sets the fuse as Brody's knee wedges between your thighs under the booth, his teasing banter turning filthy fast. By drink two you're sneaking into the empty rooftop greenhouse, where he backs you against a cedar planter and fingers your drenched pussy until your legs shake.",
+        "Back at his loft, clothes barely survive the entryway. He tosses you onto his mattress, eats you out like he's trying to set a world record, and then slides his thick cock deep inside your soaked heat—pounding you hard and fast while gripping your waist until you shatter loudly into the pillows.",
+        "At 3:00 AM he drags you into his steamy rain shower for a slow, slippery round three against the tile, leaving you sun-drunk and smiling over espresso at sunrise while his automated scripts handle his entire morning standup."
+      ]
     },
     "murdered": {
+      "title": "Smart-Home Overclock Fail at Brody Brogrammer's",
       "paragraphs": [
-        "Flushed and aching in lacy black lingerie, you straddled Brody right atop Standing Desk #12 while he promised to \"optimize your dopamine receptors\" better than any human alive. His hands gripped your hips tight as the Arch Linux smart-loft hummed softly around you.",
-        "Every thrust sent waves of pure heat through your core, and you arched your back, screaming out how good his 10x stamina felt. Completely oblivious, you didn't realize his voice-automated SaaS script was still actively listening for commands.",
-        "Mid-orgasm, his experimental AI misinterpreted your breathless gasps as \"deploy maximum vertical lift,\" firing the industrial hydraulic desk straight through the ceiling skylight into low-earth orbit. At least you peaked before losing cabin pressure. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Launched to Prod by Brody Brogrammer..."
+        "Letting a guy who runs his entire apartment on custom-coded Arch Linux scripts wire his bedframe to a \"biometric pleasure optimizer\" is how you end up in the obituaries. To be fair, the first twenty minutes are incredible—Brody's thick cock is buried deep in your wet pussy, slamming into you hard while his voice-activated LEDs pulse along with your moans.",
+        "Right as you scream his name in a blinding climax, his homemade AI home-automation hub misinterprets your gasps as an emergency voice command, locks the magnetic security doors, and cranks his experimental ceiling-mounted liquid-nitrogen server cooling rig to 1000% output.",
+        "Before Brody can even grab his phone to kill the daemon, a pressurized overhead manifold bursts straight above the headboard, blasting both of you in a roaring cloud of minus-300-degree vapor. You freeze solid mid-afterglow—officially dead, flash-chilled, and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Standing Desk Catastrophe at Brody Brogrammer's",
       "paragraphs": [
-        "Brody kicked things off by fixing your broken WiFi in four seconds flat, which tricked you into inviting the 10x Full Stack AI Architect back to bed. Once you stripped down to boxer briefs, though, things went sideways at Standing Desk #12 speed.",
-        "Just as both of your cocks were getting hard, Brody pulled out an iPad to track your foreplay metrics in Notion, then began explaining recursion unprompted while straddling your thighs. Instead of stroking you, he pitched three of the 14 SaaS startups he built this weekend.",
-        "When he casually mentioned prompting an LLM to generate hotter dirty talk because your moans lacked \"dopamine optimization,\" your boner instantly entered permanent sleep mode. You pulled your jeans back on and left him to debug his Arch Linux rig alone."
-      ],
-      "title": "Merge Conflict in the Sheets with Brody Brogrammer"
+        "Glowing triple-monitor light washes over Brody's bedroom as he pulls you into a heated makeout beside his prized motorized standing desk, his cock pressing stiff and eager against your jeans. You hop playfully up onto the walnut desktop to pull him between your thighs.",
+        "Unfortunately, your bare heel hits the programmable height-memory keypad—launching the heavy desk motor upward at full speed while your belt loop snags on an exposed cable tray. The entire rig tips forward, dumping three ultrawide monitors, an iced matcha, and a mechanical keyboard directly onto both of your naked torsos before pinning Brody's foot under a subwoofer.",
+        "After twenty minutes of untangling HDMI cords from your boxers and ice-packing his bruised toe while he mourns his GPU, neither of you has an ounce of lust left."
+      ]
     },
     "good": {
+      "title": "Zero Hustle, Maximum Stroke with Brody Brogrammer",
       "paragraphs": [
-        "Because Brody automated his entire job and is free all day, your Tuesday afternoon date turned into an impromptu 2 PM romp. He showed up wearing a company swag hoodie, fixed your router in four seconds flat, and wasted zero time pulling you toward the couch.",
-        "Things got mildly chaotic when his knee slammed an Arch Linux mechanical keyboard off the coffee table, triggering a bizarre voice alert mid-makeout. Laughing it off, you peeled off his hoodie and traded sloppy blowjobs and aggressive handjobs until both of you were groaning shamelessly.",
-        "Sure, he glanced once at his Notion dashboard afterward like a total nerd, but the session itself was hot, sweaty, and mutually explosive. You split leftover takeout naked on the rug and agreed to let him optimize your afternoon again soon."
-      ],
-      "title": "Afternoon Hotfix with Brody Brogrammer"
+        "Expecting a frantic Silicon Valley bro and getting a slow, surprisingly sensual afternoon tease was the best plot twist of your week. Since Brody automated his entire job, he spends a lazy rainy Tuesday lounging on his oversized sectional with you, trading nerdy jokes and feeding you spicy takeout until his hand drifts warmly onto your thigh.",
+        "With zero rush, he eases your jeans off and drops between your knees, taking your cock into his warm mouth with slow, sloppy suction—twirling his tongue around the head while his fingers gently massage your balls until you're groaning into the cushions.",
+        "Climbing onto your lap facing you, he coats his tight hole in lube and sinks slowly down onto your thick shaft, riding you in lazy, deep circles while kissing your neck until he shoots across your chest and you climax buried inside him."
+      ]
     },
     "great": {
+      "title": "Dopamine Optimization Marathon with Brody Brogrammer",
       "paragraphs": [
-        "Having a guy who automated his entire job and stays free all day meant zero curfew and maximum stamina. You met Brody at Standing Desk #12, tore off his company swag hoodie before dinner even crossed your minds, and pushed him down onto his knees.",
-        "Brody proved why he's a 10x Full Stack AI Architect between the sheets—worshipping your body with laser precision before you bent him over the motorized desk. You ate his ass like a starved man, slid deep inside him, and fucked until your thighs burned and the desk rattled.",
-        "Just like Git merge conflicts resolving cleanly on the very first try, you both climaxed in breathless unison. Spent and grinning, you spent the next three hours trading lazy round-twos in bed while his bots quietly ran his whole career."
-      ],
-      "title": "10x Dopamine Peak with Brody Brogrammer"
+        "Opening a sleek Notion dashboard titled \"Live Pleasure Metrics\" on his wall projector, Brody smirks and dares you to see how many times you can wreck his focus before midnight. What starts as a cocky tech-bro bit flips into the filthiest power-play marathon of your life.",
+        "You shove him face-down across his leather bench, peel his joggers off, and rim his hole wet and relentless until he's babbling incoherently and begging for your dick. Sliding your thick cock deep inside him, you fuck him hard while gripping the back of his neck, watching his knees buckle as he blows hard across the floor.",
+        "Refusing to let him tap out, he flips you onto his bed twenty minutes later, pins your wrists over your head, and pounds your hole with breathless, relentless stamina through two more drenched rounds until neither of you can see straight."
+      ]
     },
     "murdered": {
+      "title": "Merge Conflict in Blood: Brody Brogrammer",
       "paragraphs": [
-        "Brody promised to \"optimize your dopamine receptors\" inside his sleek Arch Linux smart-loft, and after fixing your phone's hotspot in four seconds flat, you eagerly peeled off his company swag hoodie. Soon, two sweaty, hard guys were grinding furiously against Standing Desk #12.",
-        "You were trading deep, filthy oral and chasing a massive climax while hooked up to a glowing biometric band from one of his 14 weekend SaaS startups. Completely lost in the heat, you barely noticed his laptop fans screaming in the corner.",
-        "When your breathless groans triggered a rogue voice macro during an Arch Linux kernel panic, Brody's automated loft misread the spike as a server-room fire. Industrial Halon suppression flooded the apartment in seconds, turning your hot hookup into instant suffocation. Permanently eliminated from Swipah!"
-      ],
-      "title": "Fatal Kernel Panic with Brody Brogrammer..."
+        "8:30 PM: Brody's surprisingly smooth over cocktails, leaning close to whisper filthy promises while his knee rubs yours under the bar. By 10:00 PM he's got you pinned naked on his bed, his thick cock driving deep into your hole until you both collapse laughing and soaked in sweat.",
+        "11:15 PM: While Brody's in the bathroom, you glance at his open laptop and playfully switch his default terminal theme from brutalist Arch Linux to a bright pink macOS-style skin as a harmless joke—unaware you just triggered his deepest, most unhinged religious psychosis.",
+        "11:18 PM: Brody steps out in a towel, sees the pastel window borders glowing on his monitor, and snaps into a silent, dead-eyed fury. Before you can pull your boxers on, he loops a braided Cat-8 ethernet cable tightly around your throat and pulls until the room fades to black—officially deceased, force-quit, and eliminated from Swipah."
+      ]
     }
   }
 };

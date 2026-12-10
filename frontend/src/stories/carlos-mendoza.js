@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a fun East Austin patio night, you instead watched Carlos Mendoza spend an hour staring at the string-light conduit overhead and complaining about ungrounded outdoor junction boxes.",
-        "Back at his bungalow, he poured cold topo chico and tequila, pulled you onto his lap on the porch swing, and slid warm hands up your skirt until your panties soaked through. Just as you unbuckled his belt, his commercial GC called about a tripped main 480-volt breaker at a downtown hotel.",
-        "Carlos sighed, grabbed his Klein tool pouch, and headed into the night—leaving you flushed and completely stranded."
+        "Nothing dries a woman up faster than realizing a grown man expects his rescue mutt to approve every position. Carlos Mendoza starts the night like a dream—warm laugh, smoky carne asada on his Austin patio, and a killer kiss that makes your panties damp before dessert.",
+        "Once you're naked on his bed, though, his terrier hops onto the pillows and stares dead into your eyes while Carlos whispers, \"Hold on, mi amor, Nacho gets anxious if I don't narrate what's happening.\" The second his hand touches your breast, he starts giving the dog a calm, play-by-play safety briefing in his best roommate voice.",
+        "By the time Carlos asks Nacho if it's cool to take off his boxers, you're already pulling your sundress back over your head and thanking the dog on your way out the front door."
       ],
-      "title": "Breaker-Tripped & Left Wet by Carlos Mendoza!"
+      "title": "Cockblocked by Nacho at Carlos Mendoza's"
     },
     "good": {
       "paragraphs": [
-        "After sizzling carne asada tacos and cold margaritas in Austin, Carlos led you into his bedroom and peeled your clothes off with quick, warm hands. Dropping between your thighs, his neat beard brushed your skin as he licked your clit until you gasped.",
-        "Sliding his thick cock deep into your soaked pussy, he fucked you in steady, rolling strokes while kissing your neck and grinning softly.",
-        "Minor hiccup: his rescue mutt barked frantically at a possum outside the window right as he finished inside you. Still, a warm, spicy B+ night."
+        "Carlos's calloused thumb brushes your jaw as he eases you back onto his leather sofa, the glow of his string-lit patio casting warm shadows over his broad shoulders. You'd figured a guy who spent dinner ranting about crooked conduit might be all talk, until his quick electrician hands find the clasp of your bra in one effortless flick.",
+        "He kisses a slow, hot trail down your stomach, parting your thighs and dragging his thick beard softly against your inner skin before his tongue settles on your clit. Every stroke is unhurried, patient, and devastatingly precise—teasing you right to the edge until you're gripping his wavy dark hair and begging.",
+        "When he finally slides his thick cock deep inside your soaked pussy, he sets a heavy, rolling rhythm that builds until your whole body shakes around him. Afterward, he brings you two cold beers and smirks that he always checks every connection twice."
       ],
-      "title": "East Sixth Heat with Carlos Mendoza!"
+      "title": "High-Voltage Hands with Carlos Mendoza"
     },
     "great": {
       "paragraphs": [
-        "Carlos grilled marinated skirt steak on his backyard patio while warm Texas dusk settled in, then carried you straight to bed and spent twenty unhurried minutes worshipping every inch of your body before bringing you to a trembling orgasm on his tongue.",
-        "Pulling your legs high around his waist, he sank his hard cock to the hilt and drove deep in rhythmic strokes, his thumb circling your clit until a second, blinding climax tore through you right as he came inside.",
-        "Afterward he made warm breakfast tacos in nothing but his boxers."
+        "\"Eat up, bonita—you burned off about three thousand calories last night,\" Carlos chuckles, setting a plate of steaming bacon-and-egg breakfast tacos on the nightstand while you blink awake wrapped in his flannel shirt. Your thighs ache in the best possible way as last night's East Sixth blues bar melts back into focus.",
+        "You remember the live guitar solo that had his warm hand sliding up your skirt in the dark booth, followed by him practically carrying you into his bedroom the second you got home. He had eaten your pussy slow on the edge of the mattress until you screamed, then flipped you onto your hands and knees and fucked you so deep the headboard rattled against the drywall through three separate climaxes.",
+        "Now he climbs back under the sheets smelling like fresh coffee and cedar soap, kisses your collarbone, and asks if you're ready for an encore before the salsa gets warm."
       ],
-      "title": "Carne Asada & Heaven with Carlos Mendoza!"
+      "title": "Breakfast Tacos After Midnight with Carlos Mendoza"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down an East Austin honky-tonk, Carlos walked you through a quiet unfinished commercial build he was wiring downtown to show you the rooftop skyline. Spreading a heavy canvas dropcloth on the concrete slab, he kissed between your thighs until you begged for him inside you.",
-        "Pushing deep into your wet pussy, he gripped your hips tight. Right before climax, you laughed and teased that electricians just pull wire because they weren't smart enough for engineering.",
-        "Carlos's warm grin snapped shut. Pinning your throat under one forearm, he grabbed a pair of heavy-duty insulated cable cutters and a live stripped 277-volt feeder whip from his tool bag, clamping it across your chest until your heart stopped flat. Permanently eliminated from Swipah!"
+        "AUSTIN POLICE DEPARTMENT — HOMICIDE SUMMARY #892: Victim matched with Master Electrician Carlos Mendoza on Swipah and attended a private patio dinner at his East Austin home. Forensics confirm consensual, vigorous sexual activity occurred on the patio daybed before Mendoza invited victim to soak in his freshly wired cedar hot tub.",
+        "Investigators determined the entire evening—from the charming East Sixth blues playlist to the vintage tequila poured by Mendoza—was a sleek, premeditated trap targeting victims with no local next-of-kin. Moments after victim stepped naked into the steaming water, Mendoza smiled from the porch and threw a concealed 240-volt breaker switch he had rigged directly into the tub's heating element.",
+        "High-voltage current stopped victim's heart in under three seconds while Mendoza calmly sipped his mezcal and wiped the glassware clean. Victim was declared dead at the scene and eliminated from Swipah."
       ],
-      "title": "High-Voltage Eliminated by Carlos Mendoza..."
+      "title": "Wired for Murder: Carlos Mendoza"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Carlos Mendoza in Austin expecting a spicy patio night, only for him to spend seventy minutes sketching three-phase transformer wiring diagrams on bar napkins.",
-        "Back at his bungalow, he kissed you deeply against the kitchen counter and slid his hand down your jeans until your cock throbbed hard. Just as you dropped to your knees, his foreman called about a flooded underground vault.",
-        "Carlos apologized, slung on his work belt, and bolted—leaving you hard and completely unfulfilled."
+        "\"Are you kidding me with that ninety-degree bend?! That's a code violation waiting to fry somebody!\" Carlos bellows across a packed East Sixth blues patio, pointing furiously at an exposed silver pipe above the neon beer sign while your margarita freezes halfway to your mouth.",
+        "You try to laugh it off and squeeze his thick forearm under the table, hoping to steer him back toward your place and into your bed. Instead, Carlos stands up, marches straight behind the bar with his phone flashlight blazing, and gets into a loud, finger-jabbing showdown with the venue manager over grounding rods and amperage loads.",
+        "Five minutes later, two bouncers politely escort you both to the sidewalk while Carlos is still yelling about NEC standards—leaving you hard, embarrassed, and calling a solo ride home."
       ],
-      "title": "Short-Circuited by Carlos Mendoza!"
+      "title": "Code Violation Meltdown with Carlos Mendoza"
     },
     "good": {
       "paragraphs": [
-        "After tacos and tequila in Austin, Carlos guided you into his bedroom and kissed you breathless. Dropping to his knees, he sucked your cock with warm, enthusiastic skill until your legs shook.",
-        "Flipping you onto the mattress, he slicked up his thick cock, pushed smoothly inside your tight hole, and fucked you in steady, passionate strokes.",
-        "Minor hiccup: his metal belt buckle rattled noisily against the bedpost right as he came inside you. Still, a hot, memorable B+ night."
+        "Mesquite smoke curls off Carlos's backyard grill as he insists you sample all three of his homemade salsas before he'll even pour a drink. The first twenty minutes feel weirdly like a suburban cookout audition, until a sudden Austin summer downpour drives you both laughing and soaked into his living room.",
+        "Peeling off his wet t-shirt, Carlos exposes a warm, hairy dad-bod that immediately shuts your brain off. He pushes you back against the sofa cushions, tugs your shorts down, and swallows your cock to the root with hot, sloppy enthusiasm before rimming your hole until you're panting into the leather.",
+        "Once he slicks up his thick dick and presses deep inside you, his big hands anchor your waist while he fucks you with slow, heavy strokes that hit your prostate dead-on. You shoot hard across your stomach just as he groans and buries himself to the hilt."
       ],
-      "title": "Austin Voltage with Carlos Mendoza!"
+      "title": "Summer Storm Spark with Carlos Mendoza"
     },
     "great": {
       "paragraphs": [
-        "Carlos poured smoky mezcal on his backyard deck, pulled off your shirt under string lights, and led you straight inside to rim your hole until you begged out loud. Easing his thick cock all the way inside you, he pressed warm and solid down your back.",
-        "He fucked you deep and steady while stroking your cock in crisp rhythm until you shot hot ropes across the sheets right as he groaned and flooded deep inside.",
-        "You fell asleep laughing together with cool Texas breeze blowing through the window."
+        "★★★★★ (5/5 STARS) — Came over Friday at 7 PM for backyard carne asada and somehow did not put pants back on until Sunday afternoon. Carlos Mendoza is a menace with a grill and an absolute god in the bedroom.",
+        "Hour one was cold cerveza and flirting on the patio; hours two through forty were him bending me over his kitchen island, eating my ass like his life depended on it, and fucking me so deeply I forgot my own zip code. Whenever I thought I couldn't take another round, his thick bearded grin would appear between my thighs and he'd suck me hard all over again.",
+        "Bonus points for fixing my loose porch light when he drove me home Sunday night and sending me off with a quart of smoky habanero salsa. Would get wrecked for a whole weekend again—10/10."
       ],
-      "title": "East Austin Bliss with Carlos Mendoza!"
+      "title": "Five-Star Lost Weekend with Carlos Mendoza"
     },
     "murdered": {
       "paragraphs": [
-        "After late drinks in Austin, Carlos brought you into a locked commercial electrical room after hours and bent you over a heavy wooden cable spool, sucking you hard before pushing his thick cock deep inside your hole.",
-        "His hips drove hard against you in the humming utility room. Right as climax built, you joked that master electricians just charge triple to twist wire nuts.",
-        "Carlos went ice cold. Pressing your face flat into the spool, he grabbed a heavy steel conduit bender off the wall rack and swung it hard across the back of your skull before sealing you inside a decommissioned utility chase. Permanently eliminated from Swipah!"
+        "Sweat slicks your back as Carlos pulls his thick cock out of your hole with a satisfied groan, kissing your shoulder blade before collapsing face-down onto the tangled sheets. Still trembling from the best fuck you've had in Austin, you slip naked out of the bedroom to grab a cold beer from his garage fridge.",
+        "Reaching for the light switch beside his workbench, you accidentally flip a heavy red toggle instead—illuminating a hidden glass partition behind his tool cabinets where two missing local contractors sit bound in copper wire, hooked to humming transformers.",
+        "You spin toward the doorway just as Carlos steps out of the shadows holding a pair of live jumper cables, his warm smile replaced by a cold, steady stare. One crisp jolt to the chest drops you to the concrete floor—officially deceased and eliminated from Swipah."
       ],
-      "title": "Conduit-Crushed by Carlos Mendoza..."
+      "title": "Wrong Switch in Carlos Mendoza's Garage"
     }
   }
 };

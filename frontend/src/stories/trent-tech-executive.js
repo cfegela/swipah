@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for trent-tech-executive
+// Bespoke Swipah date recaps for trent-tech-executive
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Trent spends your romantic dinner off University Ave pitching \"cross-vertical bedroom synergies\" like your clit is a Series A startup. Still, his generous wine pours and glowing chatter about future Tokyo summits convince you to give the boy-wonder VC a fair shot back at his minimalist condo.",
-        "Huge mistake. Before touching your tits, Trent insists on chugging ceremonial matcha blended with grass-fed butter and MCT oil, then spends twenty minutes calibrating his continuous glucose monitor. When he finally climbs between your thighs, his foreplay feels like a robotic QA test, poking awkwardly while tracking his heart-rate variability.",
-        "Right as you're desperately trying to grind some friction out of his half-hard dick, his Oura ring buzzes an \"over-exertion warning,\" and he abruptly pulls out to preserve his biological markers of a 30-year-old for age 125. Leaving you completely high, dry, and furious, he sends you a calendar link for \"Q3 intimacy alignment.\""
+        "Warm Palo Alto dusk spills across Trent's glass-walled living room as he pours biodynamic pinot and pulls you flush against his chest. His hands slide under your hem, squeezing your bare ass while his hard cock presses insistently against your hip, and for ten glorious seconds you forget he spent dinner talking about romantic synergies.",
+        "Then a loud pneumatic hiss erupts from the second guest bedroom. The hatch of his hyperbaric oxygen chamber swings open, and a barefoot twenty-two-year-old Stanford dropout in mesh shorts wanders straight into the living room, completely ignoring your hiked-up dress to ask Trent for feedback on his Series A pitch deck.",
+        "Rather than kicking the kid out, Trent grabs a whiteboard marker off the coffee table to sketch a cap table while you're still half-unbuttoned on the sofa. You zip your boots, grab your purse, and leave them both optimizing their burn rate alone."
       ],
-      "title": "Synergy & Glucose Buzzkill with Trent Holbrook!"
+      "title": "Cockblocked by a Series A Pitch: Trent Holbrook"
     },
     "good": {
       "paragraphs": [
-        "Your afternoon date starts on the water—Trent somehow closes an orbital robotics seed round from his standup paddleboard while winking at you in soaked boardshorts. Once you paddle back to his sleek University Ave patio, the teasing turns delightfully handsy and your bikini straps hit the cedar deck in seconds.",
-        "He bends you over the outdoor daybed and slides his hard dick into your wet pussy from behind, setting a brisk, athletic pace while enthusiastically praising your form. Things get slightly goofy when he stops mid-stroke to check his continuous glucose monitor, muttering that cardio is spiking his baseline beautifully.",
-        "You yank him back by the hips and ride him to a solid, toe-curling finish before he whips up ceremonial matcha loaded with grass-fed butter and MCT oil for recovery. A little oily, mildly eccentric, and genuinely generous—he slips a Switzerland summit invite into your tote. Solid B+ VC bang."
+        "Nobody expects a man who checks his continuous glucose monitor over appetizers to fuck like an absolute animal, yet Trent Holbrook proves you spectacularly wrong. The night starts hilariously clumsy when he knocks a cup of buttery ceremonial matcha straight down the front of your silk dress in his foyer.",
+        "Mortified, he pulls you into his laundry room to rinse the stain, peels the wet fabric over your head, and freezes when he sees you aren't wearing a bra. One hungry groan later, he hoists you onto the humming washing machine, drops his mouth straight onto your wet pussy, and licks your clit with obsessive focus until your heels bang against the metal door.",
+        "He unzips his trousers right there, slides his thick cock deep inside you, and fucks you hard enough to knock a bottle of detergent onto the tile. You both finish shaking and laughing on the spin cycle—stain ruined, night saved."
       ],
-      "title": "Paddleboard & Butter-Matcha Bang with Trent Holbrook"
+      "title": "Spin Cycle Surprise with Trent Holbrook"
     },
     "great": {
       "paragraphs": [
-        "Trent Holbrook turns a casual dinner off University Ave into electric magic—listening intently to your wildest ideas while booking first-class tickets for next month's Tokyo robotics summit just to see you smile. Back at his glass Palo Alto estate, his boundless enthusiasm shifts straight into filthy, shirtless territory.",
-        "He leads you into his second guest bedroom and climbs inside the pressurized hyperbaric oxygen chamber with you naked, joking it'll boost blood flow for his goal of living to 125. Turns out the extra O2 makes his tongue unstoppable as he eats your dripping pussy until your vision whites out completely.",
-        "Breathless and begging, you pull him on top and wrap your legs around his sculpted waist as his thick cock slams deep inside you, his continuous glucose monitor beeping excitedly on his arm like an orgasm scoreboard. You shatter twice in pressurized bliss before drifting off wrapped around Silicon Valley's horniest bio-hacker."
+        "Silk sheets tangle around your ankles at two in the afternoon on Saturday, and neither of you has touched your phone since Friday's first cocktail on University Avenue. What began as one quick drink turned into Trent backing you through his front door, tearing off your panties, and burying his face between your thighs before the deadbolt even clicked.",
+        "He fucks you with relentless, bio-hacked stamina—lifting your legs over his shoulders to drive his hard cock deep into your dripping pussy, then flipping you onto your stomach so he can grip your hips and pound you into the pillows until you're sobbing his name. Every time you catch your breath, he feeds you cold berries naked in bed and starts kissing down your spine all over again.",
+        "By Sunday morning he has casually rescheduled his Tokyo flight so you can stay for round six in the steam shower. Thirty-six hours vanish in a haze of sweat, orgasms, and zero regrets."
       ],
-      "title": "Hyperbaric Oxygen Climax with Trent Holbrook!"
+      "title": "Lost Weekend on University Ave with Trent Holbrook"
     },
     "murdered": {
       "paragraphs": [
-        "Trent dazzles you with visionary talk over truffle pasta near University Ave, genuinely hanging on your every word before inviting you back for a late-night \"longevity biotech demo.\" Once his door locks, he pins you against the smart-glass wall, kissing your neck hard while grinding his rock-hard cock against your silk panties.",
-        "Naked and soaked, you gigglingly crawl into the sleek hyperbaric oxygen chamber in his second guest bedroom after he promises an oxygen-rich orgasm that'll blow your mind. He fingers your pussy to the edge of madness, grinning darkly as he seals the thick acrylic hatch from the outside.",
-        "\"Time to harvest fresh stem cells to keep my biological markers at thirty until I hit 125!\" Trent chirps, cranking an orbital robotics valve to six atmospheres. Your ears pop, the tank hisses, and your final climax turns into rapid cryogenic decompression for his longevity lab. Permanently eliminated from Swipah!"
+        "\"Wait right here, darling—I'll grab us two cold electrolytes,\" Trent murmurs, kissing your damp collarbone after riding your soaked pussy to a dizzying finish on his cedar bed. Still flushed and naked, you wander down the hall looking for the bathroom and push open the unlocked door to his second guest bedroom.",
+        "Inside, his glowing hyperbaric oxygen chamber is rigged to a humming medical plasma centrifuge, with a stainless-steel tray beside it holding three cracked smartphones and a neat clipboard labeled 'Young Blood Cohort.' You spin around just as Trent steps silently into the doorway, his warm VC smile gone cold.",
+        "He shoves you effortlessly inside the pressurized tube, dogs the steel hatch shut, and cranks the nitrogen purge valve instead of oxygen so he can harvest your prime biological markers without a bruise. You're dead in ninety seconds, permanently archived and eliminated from Swipah."
       ],
-      "title": "Pressurized to Death by Trent Holbrook..."
+      "title": "Young Blood Cohort by Trent Holbrook"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Dinner off University Ave should have been a red flag when Trent called your mutual sexual tension \"an accretive bi-directional synergy.\" Still, he picked up the $600 tab with charming enthusiasm and promised a wild night, so you followed him upstairs hoping his dick spoke better English than his pitch deck.",
-        "Unfortunately, he disappears for fifteen minutes to whisk grass-fed butter and MCT oil into ceremonial matcha, then comes out naked proudly suggesting you use the leftover oil as \"organic bio-lube.\" The second your cocks touch, the buttery sludge smells like burnt popcorn while his continuous glucose monitor shrieks a low-carb alert.",
-        "Trent immediately goes soft, blames \"cortisol friction,\" and pivots into a forty-minute monologue about preserving his biological markers of a 30-year-old to reach 125. Watching him foam-roll his calves naked while refusing to touch your throbbing hard-on, you yank your jeans on, grab an artisanal scone, and bolt."
+        "Mid-kiss against his cedar hot tub, Trent shoves your boxers down to your ankles and drops to his knees to take your pulsing cock down his throat under the Palo Alto stars. You're gripping his hair and groaning when his smartphone chirps from his discarded blazer—a low-glucose alert synced to his smart-home security hub.",
+        "Before either of you can react, the patio sliding doors auto-lock with a cheerful chime, the backyard lawn sprinklers blast on at full freezing pressure, and Trent's retinal scanner refuses to recognize him while he's soaking wet and squinting. Both of you end up completely naked, shivering behind a Japanese maple as a self-driving Waymo slows down on the curb to map two bare asses.",
+        "Forty miserable minutes later, a sleepy locksmith finally lets you inside, where your erection has long since retreated into another zip code and you call a rideshare wearing Trent's damp bathrobe."
       ],
-      "title": "Buttery Matcha Bio-Lube Disaster with Trent Holbrook!"
+      "title": "Smart-Home Lockout with Trent Holbrook"
     },
     "good": {
       "paragraphs": [
-        "After watching Trent hilariously close a multi-million-dollar orbital robotics deal barefoot on a standup paddleboard, you head back to his University Ave bungalow thoroughly turned on. Half-wet swim trunks barely make it past the foyer before your hard cocks are rubbing furiously together against the hallway wall.",
-        "You trade fast, sloppy blowjobs on his standing-desk mat until your knees complain, then tumble into the second guest bedroom—right next to his humming hyperbaric oxygen chamber. Trent bends over the daybed, eagerly taking your thick dick up his tight ass while shouting enthusiastic Silicon Valley praise like \"Crushing KPIs, babe!\"",
-        "The noisy suction hiss from the oxygen chamber nearly throws off your rhythm, and he insists on gulping ceremonial matcha with grass-fed butter mid-cuddle, which leaves an oily sheen on his beard. Still, both of you nut hard and laugh your asses off over future Switzerland trip plans. Solid B+ tech bro dick."
+        "\"Don't move—my titanium tracker just rolled under the credenza!\" Trent gasps, pulling his mouth off your neck mid-makeout on his living room rug. You both drop to your knees in nothing but your underwear, laughing and groping under the walnut cabinet like a pair of frantic raccoons.",
+        "Reaching deep underneath with your ass perched high in the air, you suddenly feel Trent's warm palms slide over your cheeks and peel your briefs straight down your thighs. Forget the ring—he buries his face between your cheeks, rimming your hole with wet, eager strokes until you're arching back and begging for more.",
+        "He slicks up his thick cock with lube from the coffee-table drawer, sinks deep inside your ass right there on the Persian rug, and strokes your leaking shaft until you shoot across the floorboards and he groans buried to the hilt."
       ],
-      "title": "Paddleboard & Guest-Room Rodeo with Trent Holbrook"
+      "title": "Lost Ring, Found Hole with Trent Holbrook"
     },
     "great": {
       "paragraphs": [
-        "Trent surprises you with a spontaneous weekend flight to a Tokyo tech summit, treating you like a king from the Michelin sushi bar straight to your high-rise Shinjuku penthouse. Hyped on longevity biotech and boundless optimism, he tears your button-down open the second the keycard clicks, devouring your mouth fiercely.",
-        "He drops to his knees beneath the neon skyline, swallowing your thick cock all the way to the base while teasing your hole with slick fingers. Once you're aching, he bends you against the floor-to-ceiling window and fucks your ass with relentless, bio-hacked stamina—every deep thrust hitting your prostate dead-center.",
-        "Even his continuous glucose monitor beeps wildly as you flip him over, pin his wrists, and pound a massive, trembling climax straight out of his rigid dick. Covered in sweat over Tokyo Bay, you both shoot ropes across his abs before sharing high-tech recovery shakes. Pure 10/10 VC filth."
+        "Voice note, 10:42 AM: \"Babe, cancel brunch, I literally cannot feel my knees. Remember that bio-hacker VC from University Ave? Our clothes did not survive ten feet past his front door—he dropped straight onto his knees in the foyer and deep-throated my cock like he was trying to hit a KPI.\"",
+        "\"Then he dragged me onto his kitchen island, lubed me up, and rode my dick so hard the matcha whisk fell off the counter. After I came inside him, he flipped me onto the velvet sofa, ate my ass until I saw god, and pounded me through two more rounds before the smart-blinds even opened at sunrise.\"",
+        "\"He's currently grilling wild salmon naked in the kitchen and asked if I want to join him in Switzerland next weekend. I am throwing my whole calendar into the sun—call me tonight!\""
       ],
-      "title": "Bio-Hacked Tokyo Summit Filth with Trent Holbrook!"
+      "title": "10:42 AM Voice Note: Trent Holbrook"
     },
     "murdered": {
       "paragraphs": [
-        "High off pitching you his latest Switzerland tech summit getaway, Trent turns your University Ave hookup dangerously hot—grinding his hard cock against your ass while whispering filthy promises about turning you into his personal test subject. Eager and rock-hard, you follow him straight into his second guest bedroom.",
-        "Between wet, breathless blowjobs beside his glowing hyperbaric oxygen chamber, Trent straps sleek robotic telemetry cuffs onto your ankles, claiming they're \"orbital robotics prototypes\" engineered to optimize prostate stimulation. Laughing at his nerdiness, you spread your legs wide on the steel bench while stroking your pulsing dick.",
-        "Suddenly his continuous glucose monitor flashes crimson, and Trent whispers apologetically, \"Sorry bro, living to 125 requires fresh young plasma.\" The orbital robotics arms slam your neck flat, locking the hyperbaric vacuum seal at lethal negative pressure while draining every drop of your vitality! Permanently eliminated from Swipah!"
+        "PALO ALTO CORONER INCIDENT REPORT — Case #4419: Subject matched on Swipah with venture partner Trent Holbrook, enjoying a five-course dinner on University Avenue before retiring to the suspect's residence. Forensic evidence confirms vigorous, consensual gay sex across both the master suite and terrace.",
+        "Toxicology indicates that during post-coital pillow talk, the suspect served the victim a chilled vial marketed as an 'experimental Swiss longevity peptide.' Within four minutes, the victim experienced rapid neuromuscular paralysis while remaining fully conscious as Holbrook calmly recorded vitals on his tablet.",
+        "Suspect fled toward San Jose private aviation before sunrise; victim was pronounced deceased at the scene with an elevated heart rate and a very betrayed expression. File closed—subject officially eliminated from Swipah."
       ],
-      "title": "Harvested in the Hyperbaric Lab with Trent Holbrook..."
+      "title": "Coroner Case #4419: Trent Holbrook"
     }
   }
 };

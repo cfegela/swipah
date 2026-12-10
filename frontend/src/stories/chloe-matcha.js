@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for chloe-matcha
+// Bespoke Swipah date recaps for chloe-matcha
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "You make the fatal error of ordering matcha whisked counterclockwise at the Aesthetic Cafe, and Chloe Matcha's 2.4k-follower ego fractures on contact. She sighs at your non-beige shirt, lets your entire dinner turn glacial for a candid photo dump, and mutters \"I did a thing\" into her phone.",
-        "Thinking you might still salvage the hookup back at her minimalist beige loft, you slide a hand up her skirt as your dick strains against your zipper. Chloe immediately slaps your wrist away because your palms might smudge her oat-colored silk pillowcases.",
-        "Instead of getting your cock sucked or touching her pussy, you sit rock-hard on a hard wooden stool watching her film an oat milk latte review. She hands you a portable powerbank to hold her camera steady, then kicks you out at midnight without even a goodbye hug."
+        "You know a hookup is doomed when your date pulls out a Pantone swatch book mid-foreplay. Dinner with Chloe Matcha is already chilly—literally, because your pasta goes ice-cold while she spends twenty minutes photographing it from overhead—yet you push through because she looks incredible in her tight beige knit dress.",
+        "Back at her minimalist loft, your cock is rock-hard as you peel the dress off her shoulders and push her onto the linen duvet. Then she stops dead, stares at your navy-blue boxers in genuine horror, and whispers that dark colors 'violently disrupt her bedroom energy' before handing you a pair of oatmeal-colored drawstring shorts to change into.",
+        "When she props up a tripod to capture a 'soft-launch candid' of your foreplay for her 2.4k followers, your erection vanishes completely and you grab your jeans off the beige rug."
       ],
-      "title": "Counterclockwise Disaster with Chloe Matcha"
+      "title": "Color-Palette Cockblock by Chloe Matcha"
     },
     "good": {
       "paragraphs": [
-        "Chloe Matcha makes your brunch freeze solid at the Aesthetic Cafe while snapping a candid photo dump, chirping \"I did a thing\" to her 2.4k followers. Luckily, after taking killer portrait photos of you, she turns surprisingly horny and hauls you upstairs to her beige loft.",
-        "She yanks down your jeans, drops to her knees on the neutral rug, and sucks your cock with impressive aesthetician precision before climbing onto your lap. You grab her hips and fuck her hard against the sofa while her tits bounce in perfect minimalist symmetry.",
-        "She does stop mid-stroke once to plug a ring light into one of her two portable powerbanks, nearly killing your rhythm, yet you power straight through. You both finish loud and messy, leaving oat-colored stains all over her prized beige cushions."
+        "10:12 AM group chat update: \"Bro, I owe Chloe Matcha a massive apology because I thought she was going to be all oat-milk selfies and zero game. Dinner was awkward as hell while she rearranged my fork for lighting, and I almost bailed.\"",
+        "\"Thank god I didn't—the second we got back to her loft and she finally put her phone on airplane mode, she shoved me onto her couch, unzipped my jeans, and sucked my cock like she had something to prove. Then she climbed on top, sank her tight wet pussy straight down onto my shaft, and rode me so fast and filthy I nearly passed out.\"",
+        "\"She even snapped a ridiculously good portrait of me in her morning window light before I left. Never judge a girl by her beige aesthetic.\""
       ],
-      "title": "Beige Sheets & Cold Brunch with Chloe Matcha"
+      "title": "Airplane Mode Payoff with Chloe Matcha"
     },
     "great": {
       "paragraphs": [
-        "Nailing the secret to Chloe Matcha's heart at the Aesthetic Cafe—ordering ceremonial grade matcha whisked exclusively clockwise—earns you instant adoration. After snapping incredible portrait photos of you, this 2.4k-follower stunner drags you straight into her minimalist beige apartment and locks the deadbolt.",
-        "Peeling off her matching beige lingerie, she drops down to swallow your hard cock whole before begging you to eat her pussy on the dining table. You bend her over the oat-colored sheets and pound her senseless, gripping her ass while she screams your name through back-to-back climaxes.",
-        "Exhausted and grinning like an idiot, you wake up beside a naked, glowing Chloe handing you a fresh oat milk latte and charging your dead phone with one of her two portable powerbanks. Zero regrets, maximum filth, and an unforgettable 10/10 hookup."
+        "SWIPAH VERIFIED REVIEW (5/5) — Showed up Friday evening for one ceremonial matcha latte and somehow stayed locked inside Chloe Matcha's sunlit loft for forty straight hours without checking my phone once.",
+        "Hour one was smooth banter and surprisingly dirty eye contact; by hour two, I had her bent over her cream travertine coffee table, burying my cock deep inside her dripping pussy while she clawed the linen cushions and begged me not to slow down. Saturday blurred into lazy morning blowjobs, licking her clit until her legs shook on the kitchen counter, and taking her slow from behind in the steamy shower.",
+        "Bonus points: she kept my phone charged with two portable powerbanks the entire weekend and made killer iced oat lattes between rounds. Five stars, would get trapped in beige heaven again."
       ],
-      "title": "Minimalist Filth with Chloe Matcha"
+      "title": "Five-Star Beige Weekend with Chloe Matcha"
     },
     "murdered": {
       "paragraphs": [
-        "Chloe Matcha lures you to her Aesthetic Cafe after hours, flattering your ego with incredible portrait photos before locking the front door. She hikes up her beige knit dress, climbs onto the espresso counter, and pulls your hard dick out of your pants with a wicked smirk.",
-        "You step between her smooth thighs, teasing her wet pussy with your fingers while she moans softly and wraps her legs tight around your waist. Just as you are about to slide inside her, she breathes \"I did a thing\" right against your ear.",
-        "Before you can react, she grabs a motorized ceremonial bamboo whisk hooked up to two overclocked portable powerbanks and rams it down your windpipe like a human matcha blender. Your horny hookup becomes tomorrow's tragic beige photo dump. You were tragically eliminated from Swipah!"
+        "Warm afternoon light filters through sheer ivory curtains as Chloe rides your cock with breathless, arched-back grace, her soft breasts bouncing against your palms until she shudders in a tight, wet climax. Still dizzy from the afterglow, you pad naked down her spotless hallway looking for the bathroom.",
+        "Opening the wrong seamless cream-colored closet door, you freeze cold: hanging neatly on matching wooden hangers are six translucent vacuum bags containing the meticulously bleached, beige-tinted clothing—and severed thumbs—of her previous Swipah dates, labeled by follower count.",
+        "Behind you, Chloe's sweet laugh chimes softly as she murmurs, \"I did a thing,\" right before swinging a heavy stone matcha mortar cleanly into the back of your skull. You hit the pale oak floor dead on the spot, neatly eliminated from Swipah."
       ],
-      "title": "Whisked to Death by Chloe Matcha"
+      "title": "Wrong Seamless Closet at Chloe Matcha's"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Showing up to the Aesthetic Cafe in a bright red jacket instead of minimalist beige was strike one; watching your pasta go stone-cold during Chloe Matcha's twenty-minute candid photo dump was strike two. Worse, the barista accidentally whisks her ceremonial matcha counterclockwise, detonating her entire mood.",
-        "\"I did a thing,\" Chloe snaps grimly, posting a passive-aggressive story for her 2.4k followers while ignoring your obvious flirting. Back at her beige loft, you try kissing her collarbone, only for her to hand you a tripod and tell you not to wrinkle her oat-colored linen sofa.",
-        "Instead of eating each other out or scissoring, you spend the evening stiffly holding a ring light while she films an hour-long skincare routine. You leave sexually starved, smelling faintly of oat milk, and completely unfollowed before your Uber even hits the highway."
+        "3:15 PM panicked voice memo to your bestie: \"Girl, I am literally hiding in the Uber right now because Chloe Matcha just had a nuclear meltdown inside a crowded cafe and I cannot show my face in this neighborhood again.\"",
+        "\"We were flirting hard, her knee was brushing mine, and I was already picturing peeling that tight cream cardigan off her back at my place. Then the poor teenage barista whisked her ceremonial matcha counter-clockwise—and Chloe stood up, gasped like someone stabbed her dog, and delivered a tearful ten-minute sermon on molecular bitterness to the whole line.\"",
+        "\"Everyone started filming her, the manager refunded her nine dollars just to make her leave, and I sprinted out the back patio while she was still lecturing the register about bamboo tines.\""
       ],
-      "title": "Left Cold and Beige by Chloe Matcha"
+      "title": "Counter-Clockwise Meltdown with Chloe Matcha"
     },
     "good": {
       "paragraphs": [
-        "At the Aesthetic Cafe, Chloe Matcha makes your oat milk lattes and brunch go completely ice-cold for a candid photo dump, giggling \"I did a thing\" at her 2.4k followers. Thankfully, she takes killer portrait photos of you first, then drags you back to her minimalist beige apartment.",
-        "Once the camera clicks off, this tidy aesthetician gets wonderfully filthy. You peel off her beige crop top, press your bare breasts together, and trade breathless oral until she is dripping wet. She fingers you deep on the plush rug while you grind against her thigh to a loud climax.",
-        "Sure, she briefly pauses mid-hookup to straighten a throw pillow and plug a vibrator into one of her two portable powerbanks, which is mildly absurd. Still, you both cum hard, snap cute afterglow selfies, and call the night a solid win."
+        "Bright emerald foam splashes straight down the front of Chloe's pristine beige linen dress the second your elbow bumps her iced matcha glass on her balcony. You freeze expecting a full aesthetic crisis, watching the green stain spread right across her chest.",
+        "Instead, Chloe bursts out laughing, looks straight into your eyes, and peels the ruined dress cleanly over her head right there in the doorway—standing in nothing but sheer nude lace while murmuring that you owe her a thorough cleanup. Pulling you inside, she pushes you onto the plush ivory sofa and grinds her wet pussy straight against your thigh.",
+        "You drop your mouth between her soft legs, licking her clit slow and wicked until she's arching off the cushions and tangling her fingers in your hair. When she returns the favor with two clever fingers curling deep inside you, neither of you cares a bit about the laundry bill."
       ],
-      "title": "Ring-Light Quickie with Chloe Matcha"
+      "title": "Spilled Matcha, Ruined Linen with Chloe Matcha"
     },
     "great": {
       "paragraphs": [
-        "You unlock the secret to Chloe Matcha's heart at the Aesthetic Cafe by ordering ceremonial grade matcha whisked exclusively clockwise. Beaming, the 2.4k-follower reviewer snaps incredible portrait photos of you in golden light before pulling you straight home to her minimalist beige bedroom.",
-        "On crisp oat-colored sheets, every ounce of influencer polish vanishes into pure lust. You bury your face between her thighs, licking her clit until her knees lock around your ears, then she straps in, pins your hips down, and fucks you so hard your toes curl through multiple screaming climaxes.",
-        "Later, completely spent and tangled in damp beige linen, she charges both your phones with her two portable powerbanks while feeding you warm pastries in bed. Turns out whisking clockwise really does summon lesbian bedroom perfection."
+        "Forget the minimalist aesthetic—behind closed doors, Chloe Matcha is an absolute wildfire who barely lets your coat hit the floor. Her loft door hasn't even latched before she pins you against the foyer mirror, kisses you breathless, and slides a hand straight into your jeans to tease your wet clit.",
+        "Clothes vanish in a messy trail across her pale oak floor as she drops to her knees and eats your pussy with relentless, hungry focus until your hips buck and you soak her tongue. Not giving you thirty seconds to recover, she straps on a sleek silicone harness, bends you over the foot of her bed, and drives deep inside you while gripping your waist and whispering filthy praise.",
+        "Three breathless rounds later, her pristine white sheets are completely wrecked, your thighs are jelly, and she's already pulling you back down for another taste."
       ],
-      "title": "Clockwise Perfection with Chloe Matcha"
+      "title": "Past the Threshold with Chloe Matcha"
     },
     "murdered": {
       "paragraphs": [
-        "Chloe Matcha seduces you inside her dimly lit aesthetician studio after taking gorgeous, glowing portrait photos of your cleavage. She peels off her beige silk robe, guides you onto the padded treatment table, and licks slowly down your stomach toward your wet pussy while you moan helplessly.",
-        "Her tongue circles your clit with maddening precision, pushing you right to the edge of a trembling orgasm while her hands grip your thighs. Right as you arch your back to cum, she whispers \"I did a thing\" and reaches behind the oat milk diffuser.",
-        "Instead of a toy, she dumps five gallons of quick-drying beige facial clay straight over your face and chest, encasing you like a minimalist garden statue for her next candid photo dump. You died horny and exfoliated. Permanently eliminated from Swipah!"
+        "Silk sheets pool around your waist as Chloe traces her tongue down your belly, parting your thighs and licking your wet pussy with dizzying patience until you cry out and clutch her shoulders. Every touch feels effortless, tender, and electric as you pull her up to kiss the taste of yourself off her lips.",
+        "Glowing and boneless in the afterglow, you sip the frothy, emerald-green ceremonial matcha she whisks for you at bedside, smiling as she curls naked against your ribs. Only when your eyelids grow impossibly heavy and your lungs forget how to pull air do you catch the faint, bitter tang of monkshood beneath the sweet oat milk.",
+        "Chloe calmly sets her phone on a tripod to capture one final, soft-lit monochrome photo of your still body against her ivory linens, murmuring how peaceful you look in beige. By sunrise you're officially deceased and eliminated from Swipah."
       ],
-      "title": "Clay-Masked Finale with Chloe Matcha"
+      "title": "Ceremonial Poison by Chloe Matcha"
     }
   }
 };

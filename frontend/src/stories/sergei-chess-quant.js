@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for sergei-chess-quant
+// Bespoke Swipah date recaps for sergei-chess-quant
 export default {
   "straight": {
     "bad": {
+      "title": "Checkmated by the Roommate at Sergei Volkov's Place",
       "paragraphs": [
-        "Sergei met you in Exchange Place wearing his infamous five-day-a-week gray cashmere sweater and spent all of dinner scribbling relationship survival probabilities onto cocktail napkins. According to his math, your compatibility dropped 14 percent just because you hesitated naming a third defense against 1. d4.",
-        "Desperate to salvage the evening, you leaned across his apartment sofa in a tight silk dress, guiding his hand toward your bare thigh. Sergei politely withdrew his fingers to explain statistical arbitrage in the Japanese yen, then challenged you to a timed three-minute blitz game on Lichess instead.",
-        "When you accidentally misclicked a bishop and asked for a take-back, he stared at you like you'd suggested insider trading. Your libido packed its bags and walked out the door—leaving you dry, furious, and muttering curses all the way back to the PATH station."
-      ],
-      "title": "Zero Chemistry, 3,000 Elo with Sergei Volkov"
+        "Sergei's gray cashmere sweater is already halfway over his head and his hands are sliding up your bare thighs on his Exchange Place sofa when the front door bursts open and his fellow quant roommate, Dmitri, strides in yelling about a yen-carry arbitrage glitch. Sergei barely blinks, yelling back in rapid-fire Russian while his fingers are still hooked inside your waistband.",
+        "Before you can even pull your dress back down, Dmitri parks himself at the coffee table three feet away with two glowing laptops, a whiteboard, and a plate of pungent smoked herring. You try to lure Sergei into the bedroom, only for him to murmur 'two minutes, darling' and get sucked into a forty-minute shouting match over volatility surfaces.",
+        "Left sitting awkwardly in your bra while two men argue about Tokyo futures and eat fish, you quietly grab your heels, slip out the door, and block his number from the elevator."
+      ]
     },
     "good": {
+      "title": "Blundered Bishop, Filthy Mate with Sergei Volkov",
       "paragraphs": [
-        "A sudden downpour fried your Uber app outside Exchange Place, yet Sergei stayed cool as ice—hailing a cab, fixing your phone's busted SIM settings in thirty seconds, and cracking a bone-dry Russian joke that had you genuinely turned on by the time you hit his lobby.",
-        "Upstairs, you yanked that eternal gray cashmere sweater straight over his head and pushed him back onto the bed. His foreplay was surprisingly meticulous, eating your pussy with focused grandmaster patience before sliding inside you and setting a steady, deeply satisfying pace.",
-        "The only hiccup came when he blurted \"optimal extraction!\" right as he came, making you burst out laughing mid-orgasm. Still, you left breathless, well-fucked, and weirdly impressed that he'd also rebalanced your 401(k) before ordering morning bagels."
-      ],
-      "title": "Calculated Climaxes with Sergei Volkov"
+        "\"That was statistically the worst queen sacrifice I have witnessed since 2019,\" Sergei deadpans across a cramped Washington Square coffee table, his dry Russian accent making you snort-laugh so hard you accidentally knock the entire wooden chess set straight into his lap. Scrambling to scoop pawns off his thighs, your knuckles brush the unmistakable hard ridge straining against his trousers.",
+        "His cool quant composure cracks into a wicked grin as he catches your wrist and pulls you straight back to his Exchange Place high-rise. Inside the door, he lifts you onto his mahogany desk, peels your panties off, and drops his mouth between your legs—working your clit with focused, relentless precision until you're gasping against the skyline glass.",
+        "Then he slides his thick, hard cock deep into your dripping pussy, gripping your hips and pounding you with calculated, rhythmic power until you both shatter in a sweaty, breathless checkmate."
+      ]
     },
     "great": {
+      "title": "Blitz Clock Marathon with Sergei Volkov",
       "paragraphs": [
-        "It started with sharp banter over blitz chess in Washington Square Park—you rattled off three crisp defenses to 1. d4, and Sergei's stoic expression melted into pure, ravenous hunger. By the time the ferry docked at Exchange Place, his hands were gripping your ass under your coat.",
-        "Inside his skyline apartment, Sergei dropped the quiet quant routine and fucked you like a man solving an urgent equation with his tongue and cock. He worshipped your clit until your legs shook violently, then flipped you onto your hands and knees and drove deep inside until you screamed through back-to-back earth-shattering climaxes.",
-        "Afterward, tucked naked beneath his soft gray cashmere sweater, you laughed until your ribs ached at his wicked Russian humor while watching sunrise over the Hudson. Loyal, brilliant, and wildly filthy behind closed doors—an undisputed 10/10 grandmaster romance."
-      ],
-      "title": "Checkmate on the Mattress with Sergei Volkov"
+        "8:15 PM: You don't even make it past the foyer of Sergei's Exchange Place condo before his hands are gripping your ass and his mouth is devouring your throat. Your dress pools on the marble floor while his thick cock presses hot and insistent against your belly.",
+        "9:40 PM: Naked against the floor-to-ceiling windows overlooking Manhattan, he sinks his cock deep inside your soaked pussy from behind, stroking your clit with deft fingers until your knees buckle and you scream his name against the cool glass. Without pausing, he flips you onto the rug and eats you out until your thighs tremble around his ears.",
+        "12:20 AM: Round three unfolds slow and filthy on his king bed, Sergei murmuring dry, dirty Russian praise in your ear as he drives into you until you both climax in a drenched, euphoric heap."
+      ]
     },
     "murdered": {
+      "title": "Zero-Sum Endgame by Sergei Volkov",
       "paragraphs": [
-        "Flattered when Sergei didn't blink at a canceled flight and seamlessly rerouted your weekend straight to his sleek Exchange Place penthouse, you rewarded him by stripping down to lacy black underwear the moment the elevator doors closed. His eyes darkened instantly as he pulled you onto his massive oak desk.",
-        "Sprawled across scattered Lichess printouts and napkin probability charts, you gasped as he kissed down your stomach, teasing your wet pussy until you were breathless and begging him to slide inside. Above you, Sergei murmured darkly in Russian that the endgame variance had finally converged to zero.",
-        "Before you could reach for his belt, he pressed a sleek algorithmic kill-switch mounted beside his trading monitors. Twin hydraulic server racks slid shut from both walls like closing rooks, crushing your naked body into a clean mathematical flatline. Permanently eliminated from Swipah!"
-      ],
-      "title": "Liquidated in the Endgame by Sergei Volkov"
+        "You should always worry when a guy who trades currency algorithms starts smiling like he already knows the final move. All night in Exchange Place, Sergei is pure lethal charm—dry Russian wit over vodka martinis, followed by him pinning you to his king mattress and fucking your wet pussy so deeply you lose all sense of time.",
+        "Breathless and tangled in his cashmere throw afterward, you watch him sketch a neat probability curve on a cocktail napkin, teasing him about your odds of a second date. He kisses your forehead softly, pours you one last icy vodka, and murmurs that your expected value to his portfolio just hit a negative threshold.",
+        "Your chest tightens before you can even set the glass down as a fast-acting paralytic locks your lungs. Sergei calmly clears the glasses and resets his chess clock while your pulse flatlines—officially dead and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "One-Star Tow-Truck Tragedy with Sergei Volkov",
       "paragraphs": [
-        "Sergei showed up to an Exchange Place cocktail bar wearing the exact gray cashmere sweater from all five of his profile photos, immediately slapping a napkin onto the table to plot a bell curve of your relationship's 90-day survival odds. Spoiler alert: your sexual chemistry skewed sharply negative.",
-        "You still dragged him back to his New Jersey high-rise hoping that dry Russian wit would translate into filthy bedroom dominance. Instead, while you were naked and stroking your cock on his duvet, Sergei pulled out a travel chessboard, played 1. d4, and sternly refused to let you take back a blundered knight.",
-        "Every time you reached for his belt, he muttered about currency arbitrage spreads and moved a wooden rook instead. Your erection evaporated completely somewhere around move twenty-two, leaving you zipping up your jeans in silence while he celebrated a ruthless checkmate."
-      ],
-      "title": "Checkmated Out of Getting Laid by Sergei Volkov"
+        "★☆☆☆☆ (1/5 Stars) — Started out scorching hot at an Exchange Place cocktail bar where Sergei's knee pressed hard against mine under the table and his dry Russian flirting had my cock aching in my briefs. We practically sprinted back to his condo, tearing each other's clothes off in the hallway.",
+        "Then my phone buzzed with an alert from my car app—turns out the 'totally safe' waterfront spot Sergei swore never gets patrolled was currently being winched onto a flatbed tow truck. Naked except for my jeans and one boot, I had to bolt down fourteen flights of stairs while Sergei stood on his balcony calculating the expected ROI of chasing the driver.",
+        "Spent the next two hours at a freezing Jersey City impound lot paying three hundred bucks with zero climax to show for it. Terrible risk-reward ratio."
+      ]
     },
     "good": {
+      "title": "Coat-Check Blitz with Sergei Volkov",
       "paragraphs": [
-        "When your NJ Transit train died mid-tunnel, Sergei didn't even blink—rerouting you both via ferry to Exchange Place with calm Russian precision and a deadpan joke about municipal arbitrage. That unflappable competence got you weirdly horny before you even reached his sleek waterfront apartment.",
-        "Inside, you finally peeled off his trademark gray cashmere sweater and pushed him onto the couch, trading eager, sloppy blowjobs while his dry commentary turned unexpectedly filthy. He topped you smoothly against the window overlooking Manhattan, though he did briefly pause mid-thrust to answer a Tokyo forex alert on his watch.",
-        "Once the trade cleared, Sergei finished strong, pounding your prostate until you both groaned into the cushions. Afterward, he fixed your glitching iPhone backup and served cold vodka shots. Quirky, slightly neurotic, and surprisingly great in bed."
-      ],
-      "title": "Forex Flings & Cashmere Kinks with Sergei Volkov"
+        "9:10 PM: Two martinis into your West Village date, Sergei skips small talk entirely, grabs your hand, and tugs you down a dim velvet stairwell behind the unattended coat check. His gray cashmere sweater brushes your jaw as he pins you against the wall and kisses you hard enough to make your cock throb.",
+        "9:18 PM: Dropping smoothly to his knees between racks of winter coats, he unzips your fly and takes your thick dick all the way down his throat, sucking you with intense, single-minded focus until you're biting your knuckle to stay quiet. You pull him up, spin him around against the cedar paneling, and coat your fingers in spit before sliding your cock deep into his tight hole.",
+        "9:27 PM: Gripping his hips while muffled jazz hums upstairs, you fuck him fast and dirty as he strokes himself to a shuddering finish—making you groan and spill deep inside him before strolling back to the bar like nothing happened."
+      ]
     },
     "great": {
+      "title": "Hudson River All-Nighter with Sergei Volkov",
       "paragraphs": [
-        "You earned instant worship at Washington Square Park by rattling off the King's Indian, Nimzo-Indian, and Queen's Gambit Declined against 1. d4 without blinking. Sergei's eyes lit up like a glowing Bloomberg terminal, and he practically dragged you back across the Hudson to Exchange Place before midnight.",
-        "The second his door locked, that stoic quant persona shattered into pure, ruthless passion. You ripped off his gray cashmere sweater, pressed your hard cocks together, and spent hours rimming, sucking, and taking turns riding each other senseless while he growled dirty chess metaphors in his thick Russian accent.",
-        "Exhausted and blissed out at 4 AM, you lay tangled in dark cotton sheets while Sergei cracked dry jokes that had you crying laughing. He brewed strong black tea, fixed your laptop Wi-Fi in twelve seconds flat, and kissed your temple like a fiercely loyal grandmaster. An absolute 10/10 knockout."
-      ],
-      "title": "Grandmaster Penetration with Sergei Volkov"
+        "Sergei's hand is already sliding up the back of your shirt in the shadows of Washington Square Park, his dry Russian murmur promising you're about to lose way more than a blitz game. Ten minutes later you're making out furiously in the back of a dark Uber crossing the Holland Tunnel, your fingers slipping inside his waistband to stroke his rock-hard cock while the driver pretends not to notice.",
+        "By the time you stumble into his Exchange Place penthouse, clothes fly off in a frantic trail to the balcony windows. He bends you over the leather ottoman, rims your hole with filthy, unhurried enthusiasm until you're begging, and then fucks you deep and steady while Manhattan sparkles across the river.",
+        "Around 4 AM you flip him onto his back in his bed, bury your cock inside him, and ride the wave until sunrise paints the Hudson gold—leaving both of you wrecked, grinning, and already plotting a rematch."
+      ]
     },
     "murdered": {
+      "title": "Weighted Marble Checkmate by Sergei Volkov",
       "paragraphs": [
-        "After surviving a brutal blitz match in Washington Square Park where Sergei refused your take-back with a wicked smirk, the sexual tension followed you straight back to his Exchange Place tower. Within minutes, you were both stripped naked on his sleek leather daybed, trading frantic blowjobs and grinding hard cocks together.",
-        "Sweat dripping down his pale chest, Sergei pinned your wrists above your head, whispering in crisp Russian that you'd already blundered your king several moves ago. Thrilled by the intense domination, you arched your back and begged him to take whatever he wanted.",
-        "\"Checkmate, darling,\" he deadpanned, pulling a heavy solid-brass Staunton queen from beneath the pillow and swinging with algorithmic precision. Your king fell cleanly off the board—and your skull split faster than a mispriced currency spread. You were fatally eliminated from Swipah!"
-      ],
-      "title": "Blundered Into Oblivion by Sergei Volkov"
+        "\"Hold still, my move is forced,\" Sergei laughs, straddling your bare chest on his Exchange Place rug while your hard cock slides slick between his thighs. He reaches up to his towering custom bookshelf to grab the bottle of lube tucked behind his prized forty-pound solid marble Soviet chess trophy.",
+        "Mid-grind, his damp fingers lose their grip on the polished shelf edge just as you arch your hips up to thrust harder. Both of you freeze for a split second as the massive marble rook tips forward in terrifying slow motion.",
+        "It drops straight onto your skull with a sickening crack before either of you can roll clear, ending the match on the spot. Sergei stares down in stunned, pale silence as you're pronounced deceased on the carpet—eliminated from Swipah by an unforced blunder."
+      ]
     }
   }
 };

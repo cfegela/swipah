@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for chad-thunderclout
+// Bespoke Swipah date recaps for chad-thunderclout
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Everything went downhill the second Chad Thunderclout started reading his guest-podcast appearances straight off his bio while pouring you a glass of warm \"spicy water.\" Back at his apartment beside a giant Gym Mirror #4 selfie wall, he insisted you \"optimize sexual synergy\" before dry-scooping raw creatine directly from the tub.",
-        "Mid-makeout, Chad sneezed a massive cloud of chalky creatine dust straight onto your bare tits, then tried to awkwardly finger your pussy with one hand while checking day-trading candlestick charts on his phone with the other. When you climbed on top, his half-hard dick kept slipping out because he wouldn't stop flexing.",
-        "Two minutes into sluggish thrusting, Chad panicked that high-rep cardio was ruining his bulk, pulled out completely limp, and blamed Mercury in retrograde for tanking his pump. He set a 4 AM alarm, handed you a lukewarm protein bar instead of an orgasm, and left you high, dry, and furious."
+        "\"Babe, pause for ten seconds—I need to dry-scoop this creatine and log our heart-rate synergy before we penetrate,\" Chad Thunderclout announces, pulling back right as his thick cock is hovering against your soaking pussy. A cloud of white powder immediately bursts off his chin and dusts your bare stomach.",
+        "Before you can even wipe it off, he reaches for his nightstand ring light, explaining dead seriously that his podcast listeners love 'authentic post-market bedroom audio' as long as you sign a quick NDA on his iPad. He then asks if you'd mind holding a plank for two minutes so his glutes stay activated.",
+        "You shove the iPad into his chest, yank your dress back on over your damp skin, and leave him coughing up strawberry pre-workout alone in front of his LED mirror."
       ],
-      "title": "Dry-Scooped Powder & Zero Synergy with Chad Thunderclout!"
+      "title": "Synergy Killed on Sight by Chad Thunderclout"
     },
     "good": {
       "paragraphs": [
-        "Chad Thunderclout turned a late-night Taco Bell drive-thru into pure foreplay by reciting the exact protein-to-fat macros of every Crunchwrap Supreme from memory. Back at his condo, he scooped you up in one effortless sweep—just like a full trunk of groceries—and tossed you straight onto his king mattress.",
-        "You straddled his lap and sank onto his rock-hard cock, grinding wildly against his massive chest while his podcast mic dangled awkwardly over the headboard. Right as he flipped you over to pound your pussy from behind, both of his neglected calves cramped violently—proof he truly treats leg day as optional.",
-        "Laughing through the charley horse, Chad braced his doorway-wide shoulders on the pillows and finished the job with expert fingers and an eager tongue until you came hard on his face. Afterward, you split a cold Baja Blast and \"spicy water\" naked in bed. Messy, goofy, and a very solid B-plus bang."
+        "Fluorescent light hums above the empty VIP locker room at midnight as Chad locks the heavy steel door behind you and lifts you effortlessly onto the wooden bench. Dinner was skipped entirely—one flirty glance across the gym floor was all it took for him to steer you straight past the front desk.",
+        "He pushes your yoga pants down to your ankles, drops to his knees, and eats your pussy with startling, laser-focused intensity until your heels drum against the lockers. Standing up with his hard cock straining out of his gym shorts, he wraps your legs around his wide waist and drives deep inside you against the tiled wall.",
+        "Every thrust knocks your shoulders into the cool metal until you're clamping around him and biting his sweaty neck to muffle your climax. Five minutes later, you're walking back to your car with shaky knees and a whole new respect for upper-body strength."
       ],
-      "title": "Fast-Food Macros & Calves Cramping with Chad Thunderclout!"
+      "title": "Midnight Locker Room PR with Chad Thunderclout"
     },
     "great": {
       "paragraphs": [
-        "You met Chad Thunderclout beneath Gym Mirror #4, where he casually carried all twelve of your Trader Joe's bags in one trip while breaking down the exact macros of a Wendy's Baconator. By 9 PM, his doorway-blocking upper body had you pinned against his kitchen counter, peeling off his stringer tank while he popped open a cold can of \"spicy water.\"",
-        "Turns out, if you can handle him at his bulk, he'll worship every inch of you like a championship cut. Chad dropped to his knees, spread your thighs wide, and ate your pussy with relentless, jaw-clenching stamina before sliding his thick cock deep inside you and pounding you breathless against the mirror.",
-        "You rode his dick on the weight bench until your legs gave out completely, screaming through three earth-shattering climaxes while he flexed just enough to make you laugh mid-orgasm. At 4 AM, the self-proclaimed CEO woke you with hot coffee, kissed your forehead, and slid back inside you for morning cardio."
+        "8:30 PM: Rooftop cocktails where Chad's shameless flirting has his big hand already creeping up your thigh under the linen tablecloth while he laughs at himself for calling sparkling water 'spicy water.' 10:45 PM: You barely make it into the tinted backseat of his blacked-out coupe before he's pulling your panties aside and fingering you wet against the leather.",
+        "12:15 AM: Inside his high-rise loft, he strips you naked in front of his floor-to-ceiling mirror, kneels between your thighs, and licks your clit until you're screaming at your own reflection. Then he hoists you onto the kitchen island, buries his thick cock to the hilt, and fucks you hard and deep until your whole body trembles through two back-to-back orgasms.",
+        "2:30 AM: Collapsed across his king mattress in a tangle of sweat and satin sheets, he's already sliding back between your legs for round three—proving the man's stamina is no internet gimmick."
       ],
-      "title": "4 AM Synergy & Squat-Rack Filth with Chad Thunderclout!"
+      "title": "Three-Stop Synergy Marathon with Chad Thunderclout"
     },
     "murdered": {
       "paragraphs": [
-        "A private 4 AM session in front of Gym Mirror #4 started hotter than expected when Chad Thunderclout lifted you effortlessly against the glass—carrying you like one trip of grocery bags—and shoved his tongue deep into your dripping pussy. His massive upper body blocked the entire studio doorway as you moaned.",
-        "Soon you were naked on the incline bench, bouncing greedily on his thick cock while Chad talked dirty about handling him at his bulk. Determined to prove leg day is totally optional, he grabbed a loaded 600-pound barbell overhead mid-thrust, bragging he could \"optimize our synergy\" while eyeing a day-trade alert.",
-        "Suddenly his toothpick calves buckled like dry spaghetti. Chad's doorway-wide torso pitched forward, slamming the 600-pound barbell directly across your ribcage in a catastrophic crunch of iron and ego. As you bled out onto the rubber mats, he dry-scooped creatine and sipped \"spicy water\" over your corpse. Permanently eliminated from Swipah!"
+        "Recorded voice note to your best friend, 1:14 AM: \"Okay, don't judge me, Chad Thunderclout actually fucks like a Greek god—he just made me come twice on his leather couch and now he's swearing he can bench-press me while I ride his cock on his home rack.\"",
+        "\"Wait, he's loading two forty-five-pound plates onto the barbell right above my head for 'extra stabilizer tension'—hold on, he's dry-scooping pre-workout mid-thrust and coughing—oh god, his hands are slippery—\"",
+        "The audio ends in a deafening clang of Olympic iron followed by twenty seconds of frantic bro-whispering. Paramedics later find the phone still recording beside the shattered rack, noting you were crushed instantly—officially dead and eliminated from Swipah."
       ],
-      "title": "Crushed Under Peak Bulk by Chad Thunderclout!"
+      "title": "Failed Spotter's Note: Chad Thunderclout"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Chad Thunderclout spent all of dinner reciting the Spotify rankings of his podcast appearances and correcting the waiter for calling \"spicy water\" Perrier. Still horny, you followed him back to his place, hoping his doorway-wide upper body meant he could throw you around the bedroom like a bag of groceries.",
-        "Instead, Chad dry-scooped raw creatine straight from the tub before shoving his dick near your face, leaving chalky powder all over your lips during a miserable thirty-second blowjob. When you tried to bend him over to optimize your synergy, he flat-out refused because bottoming \"wasn't on his 4 AM cut schedule.\"",
-        "Worse, his day-trading app dinged with a red candle alert, instantly killing whatever sad half-boner he had left. He jerked off frantically into a crusty gym sock to \"clear his head,\" handed you a macro-friendly rice cake, and ushered you out the door completely blue-balled."
+        "Never date a man who loses his entire mind over sparkling water in public. Things start promising at a sleek cocktail lounge—Chad's tight henley shows off ridiculous biceps, and his knee is already pressing warmly against yours under the booth.",
+        "Then the server sets down flat spring water instead of what Chad loudly ordered as 'spicy water.' Instantly, Chad leaps out of his seat, starts filming a furious Instagram Story right in the poor waiter's face, and launches into a ten-minute rant about how 'low-testosterone hospitality' is ruining the economy.",
+        "By the time the manager threatens to call security, every head in the restaurant is staring at your table, your cock has retreated into your spine, and you slip out the side door while Chad is still lecturing a busboy about macros."
       ],
-      "title": "Alpha Podcast Flop with Chad Thunderclout!"
+      "title": "Spicy Water Meltdown with Chad Thunderclout"
     },
     "good": {
       "paragraphs": [
-        "You hit it off with Chad Thunderclout over late-night Popeyes, where he nailed the exact protein macros of every spicy chicken sandwich on the menu. Back at his apartment, he peeled off his tank top, bragged about handling him at his bulk, and pulled you straight down onto his studio futon.",
-        "Things got gloriously dirty as you sucked his thick cock under his ring light, though he nearly choked you after dry-scooping creatine right beforehand. When you flipped him over to top his tight ass, Chad's neglected leg-day hamstrings seized up mid-thrust, sending his whole podcast mic stand crashing onto the nightstand.",
-        "You both collapsed laughing, kicked the tangled mic cables aside, and finished with sweaty, enthusiastic mutual handjobs while rubbing your hard dicks together until you coated his abs. Chad grabbed two cans of \"spicy water\" to rehydrate and slapped your ass affectionately. A chaotic, goofy, rock-solid B-plus hookup."
+        "2:15 PM: A thunderstorm traps you both inside Chad's minimalist apartment, and without an audience or a phone camera, the loud influencer act melts into surprisingly sweet, goofy banter over takeout tacos. 3:40 PM: Stretched out on his plush sectional, his warm palm slides beneath your hoodie and his slow, deep kiss catches you completely off guard.",
+        "4:30 PM: No rushing, no bro-talk—he eases your jeans off and sucks your cock with lazy, wet strokes that build a maddening ache in your hips. When he rolls onto his back and pulls you over him, his tight hole grips you like a glove while his big hands trace up your spine.",
+        "5:15 PM: You fuck him slow and deep to the sound of rain drumming on the glass until he's gasping beneath you, stroking his thick cock until you both finish messy and breathless against the cushions."
       ],
-      "title": "Podcast Mic Chaos & Spicy Water with Chad Thunderclout!"
+      "title": "Rainy-Day Unplugged with Chad Thunderclout"
     },
     "great": {
       "paragraphs": [
-        "Chad Thunderclout impressed you before dessert by carrying six bags of groceries in one fist and rattling off the exact macros of a McDonald's double cheeseburger. By the time you reached his loft, his doorway-blocking shoulders had you pinned against the foyer wall, trading tongue and ripping each other's shorts off.",
-        "You two went feral in front of his full-length mirror, trading sloppy, gagging blowjobs before pressing your rock-hard cocks together in sweaty, groaning frotting. Chad's massive hands gripped your waist as he rimmed your ass until you were trembling, then shoved his thick dick deep inside your hole without missing a beat.",
-        "He bent you over his three-monitor day-trading desk and pounded your ass mercilessly until you both erupted like runaway green market candles. Spent and grinning, Chad popped open two cans of \"spicy water,\" kissed the back of your neck, and promised round two right after his 4 AM wake-up."
+        "\"Stop talking and tell me what to do—I've been bossing my followers around since 4 AM,\" Chad breathes against your throat, his massive shoulders trembling the moment you shove him back against his own full-length gym mirror. Turns out the loudest alpha on your feed is desperate to hand over the wheel.",
+        "You peel off his tank top, snap a leather belt lightly across his bare ass, and watch his thick cock jump hard against his abs. Dropping to his knees on command, he worships your dick with eager, gagging enthusiasm before bending straight over his weight bench and begging you to breed him.",
+        "Gripping his wide hips in the mirror's reflection, you pound his tight hole hard and relentless until his knees buckle and he shoots ropes across the rubber mat, groaning your name through two more filthy rounds before sunrise."
       ],
-      "title": "Bulk-Season Breeding & Green Candles with Chad Thunderclout!"
+      "title": "Mirror #4 Surrender with Chad Thunderclout"
     },
     "murdered": {
       "paragraphs": [
-        "At 3:55 AM in his private penthouse gym beside a replica of Gym Mirror #4, Chad Thunderclout had your boxers around your ankles. You licked sweat off his ridiculous chest while trading deep, sloppy blowjobs, both of you rock-hard and panting as he bragged that leg day was strictly for mortals.",
-        "Chad bent you over the squat rack, rimmed your hole until your knees shook, and slid his thick cock inside you in rhythm with his roaring day-trading ticker. Mid-stroke, he reached up to hoist a giant commercial creatine vat and 400-pound dumbbell rack overhead to \"maximize bulk synergy\" on camera.",
-        "Predictably, his toothpick calves snapped on impact. His colossal upper body wedged shut the only exit doorway as four hundred pounds of cast iron flattened your skull across the squat rack. Chad calmly cracked a \"spicy water\" over your twitching corpse and hit upload. You were tragically eliminated from Swipah!"
+        "Neon blue LED strips bathe Chad's immaculate bedroom as he pins you under his broad chest, grinding his thick cock deep inside your hole while his breath burns hot against your ear. The sex is ferocious, sweaty, and leaves you completely spent across his black satin sheets.",
+        "Stretching out afterward, you accidentally nudge a velvet-draped altar beside his bed—sending his sacred, unopened tub of 'Alpha-4AM' cult-leader creatine crashing onto the hardwood and spilling across the rug. Chad's playful grin vanishes in half a heartbeat, his eyes going dead and glassy.",
+        "Whispering that 'impurity must be liquidated before the market opens,' he wraps a heavy leather lifting belt tight around your throat and pulls with all his upper-body strength until the blue LEDs fade to black. You're left deceased on the gym mat and eliminated from Swipah."
       ],
-      "title": "Doorway-Blocked & Pancake-Pressed by Chad Thunderclout!"
+      "title": "Liquidated Before 4 AM by Chad Thunderclout"
     }
   }
 };

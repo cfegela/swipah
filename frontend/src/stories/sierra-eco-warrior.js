@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for sierra-eco-warrior
+// Bespoke Swipah date recaps for sierra-eco-warrior
 export default {
   "straight": {
     "bad": {
+      "title": "Compostable Condom Dealbreaker with Sierra Eco-Warrior",
       "paragraphs": [
-        "Things derailed before you even parked your bikes in the Bicycle Lane, when a smoothie vendor offered Sierra a plastic straw and triggered a volcanic meltdown. Hoping a change of scenery would calm her down, you brought her back to your apartment—where she promptly inspected your kitchen trash can on date one.",
-        "One glimpse of a plastic wrapper nuked your sex life on contact. Your erection vanished instantly as she brandished a bruised dumpster apple like courtroom evidence, lecturing you endlessly about her mason jar of three-year trash while refusing to let you touch her.",
-        "When you asked if she still wanted to fool around, she snorted, smeared homemade black charcoal toothpaste across her teeth at your sink, and criticized your carbon footprint from the hallway. You went to bed completely blue-balled with black smudges on your towel."
-      ],
-      "title": "Plastic Straw Meltdown with Sierra Eco-Warrior!"
+        "\"Wait—is that wrapper single-use foil?\" Sierra gasps, freezing dead on top of you just as your throbbing cock is pressed right against her wet entrance. Two seconds ago she was straddling your lap naked and breathless, her hair smelling like wild pine and sunshine.",
+        "Instead of sinking down onto you, she scrambles off the bed, pulls a glass mason jar of homemade charcoal paste and a suspiciously thick beeswax pouch from her bicycle pannier, and announces that she refuses to let petroleum-based latex anywhere near her carbon footprint. When you hesitate, she also starts auditing the plastic shampoo bottles in your shower.",
+        "By the time she finishes lecturing you on biodegradable barrier methods, your dick has completely retreated in self-defense, so you hand her back her hemp tunic and wish her a safe bike ride home."
+      ]
     },
     "good": {
+      "title": "From Trash Audit to Filthy Bliss with Sierra Eco-Warrior",
       "paragraphs": [
-        "After cruising down the Bicycle Lane on rented cruisers, Sierra came back to your place and actually inspected your kitchen trash can on date one. Miraculously, your obsessive recycling passed inspection, earning you a wicked grin and her pulling you straight down onto the living room rug.",
-        "Sliding out of her overalls, she straddled your lap and rode your hard cock with enthusiastic, earthy rhythm, her breasts bouncing while you gripped her hips. Sure, her homemade black charcoal toothpaste left bizarre gray smears down your chest when she kissed you, and her knees bumped her mason jar of trash, but the climax still hit hard.",
-        "Afterward, you shared zero-waste leftover stir-fry buck-naked on the couch while she complimented your efficiency. A wonderfully weird, slightly gritty B+ romp you'd happily repeat next weekend."
-      ],
-      "title": "Recycled Romance with Sierra Eco-Warrior"
+        "7:30 PM: Date one starts off rocky when Sierra marches straight into your kitchen, pops open your trash bin, and glares at a single takeout fork like you personally melted the ice caps. You brace for a miserable night—until you laugh, pour her organic cider, and dare her to stop lecturing and kiss you.",
+        "9:15 PM: All that fierce activist fire flips straight into raw, athletic lust on your sofa. She peels off her linen overalls, drops to her knees, and takes your hard cock deep in her warm mouth with zero hesitation, humming against your shaft until your fingers tangle in her hair.",
+        "10:20 PM: Flipping her onto her hands and knees across the cushions, you sink deep into her dripping pussy and pound her with steady, breathless strokes while she arches her back, grabs the armrest, and cries out through a loud, shuddering climax."
+      ]
     },
     "great": {
+      "title": "Thirty-Six Hours Off the Grid with Sierra Eco-Warrior",
       "paragraphs": [
-        "What started as a cheeky race down the Bicycle Lane ended in a secluded redwood clearing for wild mushroom foraging and an unforgettable outdoor quickie. Sierra shared a surprisingly sweet dumpster-rescued heirloom apple, licked juice off your fingers, and pushed you backward onto a thick bed of moss.",
-        "Once your jeans hit your ankles, she dropped to her knees and sucked your dick like she'd sworn a vow to waste absolutely nothing. Flipping her over, you ate her pussy until she screamed at the treetops, then fucked her slow and deep under the canopy until you both came violently in unison.",
-        "Before pedaling home, she responsibly tucked the apple core into her compost pouch and promised round two in her loft. Cleanest carbon footprint on Earth, dirtiest mouth in town—an absolute 10/10 knockout."
-      ],
-      "title": "Wild Foraging Fireworks with Sierra Eco-Warrior!"
+        "Sunday noon text to the boys' group chat: \"Send electrolytes—I went on a bike ride with Sierra Friday night and I literally haven't left her loft bed since. I think I've been converted to zero-waste religion.\"",
+        "\"Friday night she rode my cock like she was powering a wind turbine, screaming so loud the potted ferns shook. Saturday morning we ate foraged berries naked on her floor, then I buried my face between her thighs for half an hour until she soaked my beard and pulled me straight back inside her wet pussy for round three.\"",
+        "\"Just woke up from round five in a pile of linen sheets and she's making wild mushroom omelets completely topless. Tell my roommate to donate my plastic straws, I live here now.\""
+      ]
     },
     "murdered": {
+      "title": "Wrong Compost Tumbler at Sierra Eco-Warrior's Loft",
       "paragraphs": [
-        "After a sweaty, passionate bike ride down the Bicycle Lane, Sierra lured you into her cedar backyard shed under the promise of \"zero-waste bondage\" after foraging wild mushrooms together. Rock-hard and zero-percent cautious, you willingly stripped naked and let her tie your ankles to her workbench.",
-        "She straddled your thighs, riding your cock slowly while kissing your neck and purring filthy praise about your stamina. Just as you neared a mind-bending climax, she pulled a mason jar from the shelf and poured a velvety black liquid down your throat, calling it \"charcoal aphrodisiac.\"",
-        "Too late, you recognized the unmistakable taste of toxic wild nightshade blended with her three-year trash leachate. Your climax flatlined straight into cardiac arrest as Sierra cheerfully fired up her backyard mulcher to compost every last ounce of you responsibly. Permanently eliminated from Swipah!"
-      ],
-      "title": "Mulched in the Shed by Sierra Eco-Warrior..."
+        "Sierra's bare thighs are still trembling around your hips as you pull out of her wet pussy, both of you slick with sweat on her sun-warmed futon after an unforgettable, breathless fuck. While she slips into the shower, you step out onto her lush rooftop garden in your boxers looking for a glass of water.",
+        "Curiosity gets the best of you when you notice a padlocked industrial compost drum humming behind her heirloom tomato beds—and spot a shiny Rolex and a pair of human teeth glinting in the fresh mulch spilled beneath the latch. You freeze mid-step as the rooftop door clicks shut behind you.",
+        "Sierra steps out dripping wet in a towel, holding a sharpened garden spade and sighing softly that nothing in her ecosystem ever goes to waste. One brutal swing turns your lights out for good, leaving you deceased in the mulch pile and officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Plastic Straw Apocalypse with Sierra Eco-Warrior",
       "paragraphs": [
-        "Meetup in the Bicycle Lane went sideways fast when Sierra spotted your iced coffee lid and erupted with volcanic anger over single-use plastics. Still hoping to salvage the night, you invited her back to your apartment, only for her to immediately inspect your kitchen trash can on date one like a furious eco-auditor.",
-        "Discovering one stray takeout fork killed every drop of sexual tension in the room. Instead of kissing you, she gripped a half-rotten dumpster apple she'd foraged earlier, shoved you off the couch, and delivered a forty-minute lecture about her mason jar of three-year trash and composting responsibly.",
-        "Any hope of getting laid shriveled completely while she disappeared into your bathroom to brush her teeth with gritty black charcoal sludge. Left sexually frustrated with gray-stained sink porcelain and zero orgasms, you watched her angrily pedal out into the night."
-      ],
-      "title": "Trash-Audited & Ghosted by Sierra Eco-Warrior!"
+        "6:45 PM: Things look promising at the sunlit outdoor cafe—Sierra arrives on a vintage Schwinn with flushed cheeks, braids, and a wicked smile that has your stomach fluttering while she feeds you fresh figs across the table.",
+        "7:10 PM: The waitress sets down two iced matchas—with bright green plastic straws. Instantly, Sierra's pupils dilate with volcanic fury; she leaps out of her chair, snaps both straws in half above her head, and delivers a megaphone-volume sermon to the horrified patio about dying sea turtles.",
+        "7:35 PM: Security escorts her back to the bike rack while she's still shouting about landfills, leaving you mortified behind a menu and quietly slipping out the side alley alone."
+      ]
     },
     "good": {
+      "title": "Foraging Detour into Filthy Payoff with Sierra Eco-Warrior",
       "paragraphs": [
-        "Pedaling back to Sierra's studio from the Bicycle Lane, you earned major points when she inspected your tote bag and approved of your zero-waste habits. Ten minutes later, you were both peeling off sweaty cycling shorts and tumbling onto her hemp mattress, laughing as your lips locked.",
-        "Once you started eating each other out, her green-flag stamina kicked into overdrive—no wasted motion, just focused fingers and enthusiastic clit-grinding until your thighs shook. A smudge of her homemade black charcoal toothpaste smeared across your collarbone mid-climax only made you both crack up harder.",
-        "Catching your breath beside her sacred mason jar holding three years of trash, you shared a rescued bakery croissant naked under the sheets. A slightly gritty, goofy, thoroughly satisfying hookup that left both of you grinning."
-      ],
-      "title": "Charcoal Smears & Cycling Cheers with Sierra Eco-Warrior"
+        "Mud splashes straight up both your shins as you slip down a mossy creek bank during Sierra's impromptu sunset mushroom-foraging hike, dragging her down on top of you in a laughing, breathless tangle of flannel and ferns. Instead of complaining, she blinks up at you with mud on her nose and bursts out laughing so hard her hips grind straight against yours.",
+        "Back at her cozy loft ten minutes later, the hot shower meant to rinse off the dirt turns scorching fast—she presses your slick back against the cedar tiles, kisses your mouth hungrily, and slides two warm fingers deep into your soaking pussy while her thumb works your clit until your knees buckle.",
+        "Wrapping a towel around neither of you, she drags you straight onto her linen mattress, buries her face between your thighs until you scream, and then lets you return the favor until her athletic legs clamp tight around your ears."
+      ]
     },
     "great": {
+      "title": "Bicycle-Lane Heatwave with Sierra Eco-Warrior",
       "paragraphs": [
-        "A sunset cargo-bike cruise down the Bicycle Lane led straight to a hidden community garden where you and Sierra foraged wild mushrooms and split a pristine rescued apple. With the cleanest carbon footprint on Earth and zero clothes left on, you pulled her onto a woven hammock under the stars.",
-        "Pressing your bare breasts together, you kissed down her stomach and buried your face between her thighs until she arched her back, cursing filthily into the night air. She returned the favor with ferocious, rhythmic precision, sliding two skilled fingers inside you while licking your clit until you saw stars.",
-        "Exhausted and glowing in the afterglow, she responsibly tossed the apple core into her pocket compost pouch and kissed you with fresh herbal breath. You woke up tangled in linen sheets, hopelessly hooked on your favorite wild forager."
-      ],
-      "title": "Zero-Waste Bliss with Sierra Eco-Warrior!"
+        "\"Forget the mushrooms—get your clothes off right now,\" Sierra whispers the exact second her loft door slams behind you, pinning you to the brick wall and kissing you so fiercely your pulse rockets. Your jeans and her overalls hit the floorboards in a single frantic heap.",
+        "She drops straight to her knees on the woven rug, hikes one of your thighs over her shoulder, and devours your dripping pussy with eager, relentless strokes of her tongue until you're gripping the doorframe and gasping through a dizzying first climax. Barely giving you a heartbeat to recover, she pulls you onto the bed, straps on a sleek harness, and fucks you deep and wild until the headboard bangs against the drywall.",
+        "Round three stretches past midnight with you straddling her face and grinding your wet heat against her mouth until you both collapse laughing, drenched, and utterly spent."
+      ]
     },
     "murdered": {
+      "title": "Wild Mushroom Finale by Sierra Eco-Warrior",
       "paragraphs": [
-        "After a filthy makeout session along the Bicycle Lane, Sierra invited you into her secluded backyard greenhouse to forage wild mushrooms and experiment with her \"100% recycled strap-on harness.\" Desperately horny, you eagerly stripped naked and let her bind your wrists with soft hemp twine across a cedar potting bench.",
-        "She teased your breasts with her tongue and slid thick fingers inside you until you were begging, whispering dirty secrets about never wasting a single drop of natural energy. Smiling sweetly, she pressed a warm, earthy mug of freshly foraged mushroom tea against your lips to \"unlock your final climax.\"",
-        "Within thirty seconds, your ecstatic moans turned into paralysis as you realized those weren't gourmet chanterelles—they were lethal death-caps. True to her zero-waste creed, she tossed your breathless body straight into her industrial compost tumbler to fertilize next spring's kale. You were tragically eliminated from Swipah!"
-      ],
-      "title": "Composted to Perfection by Sierra Eco-Warrior..."
+        "Beeswax candlelight and the earthy scent of wild chanterelles fill Sierra's sunlit cabin as she slides naked over your body, grinding her slick pussy against your thigh until you're both panting. Her tongue traces a slow, intoxicating path down your belly to your swollen clit, bringing you to a loud, shivering climax that melts every muscle in your body.",
+        "Still glowing in the afterglow, you happily accept a forkful of the creamy, freshly foraged mushroom risotto she insists she harvested from a secret ridge just for tonight. Only when your stomach cramps violently and your vision fractures into neon static do you notice she hasn't taken a single bite from her own bowl.",
+        "Sierra calmly tucks your hair behind your ear as your breathing stops, whispering softly that your carbon footprint has finally reached net zero. You're dead before the candle burns down—permanently gone and eliminated from Swipah."
+      ]
     }
   }
 };

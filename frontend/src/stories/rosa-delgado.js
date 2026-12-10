@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for rosa-delgado
+// Bespoke Swipah date recaps for rosa-delgado
 export default {
   "straight": {
     "bad": {
+      "title": "Thermostat Tyranny with Rosa Delgado",
       "paragraphs": [
-        "Hoping for a fun Phoenix taco-and-mezcal night, you instead watched Rosa Delgado walk over to the cantina's wall thermostat twice to complain about poor return-air balancing. Every time you slid closer on the patio bench, she pointed out poorly insulated rooftop ductwork next door.",
-        "Back at her adobe ranch house, she tossed her cap aside and kissed you warmly in the living room, letting you squeeze her lush, curvy 41-year-old hips while your cock stiffened against your jeans. Unfortunately, the instant you slipped a hand inside her yellow blouse, a restaurant manager called about a dead walk-in freezer compressor.",
-        "Rosa strapped on her khaki work shirt, pressed a warm churro into your hand, and hopped into her service truck—leaving you with throbbing blue balls and zero orgasms."
-      ],
-      "title": "Compressor-Blocked by Rosa Delgado!"
+        "\"Hold on, baby—is your condenser short-cycling?\" Rosa whispers right against your ear as your hands are sliding down her lush curves onto your mattress. You freeze with your cock half-hard in her palm while she sits bolt upright, squinting toward the hallway vent like she just heard a burglar.",
+        "Before you can pull her back down, she's stalking naked into your living room, prying the faceplate off your smart thermostat, and launching into a twenty-minute lecture on how anyone who keeps their house at seventy-four in Phoenix has zero respect for compressor longevity. When you try to kiss her shoulder, she swat-blocks you with a multimeter she pulled from her purse.",
+        "She finally announces she can't sleep with a man whose ductwork is this poorly balanced, snaps her bra back on, and walks out into the desert night leaving you sweating and thoroughly unlaid."
+      ]
     },
     "good": {
+      "title": "Strong Grip, Smoky Heat with Rosa Delgado",
       "paragraphs": [
-        "After smoky mezcal copitas and street tacos under Phoenix string lights, Rosa brought you back to her cool desert house and pulled you straight onto the sofa before the ceiling fan even spun up. Dropping to her knees with an easy grin, she unbuckled your belt and sucked your hard cock breathless.",
-        "Once you were slick and desperate, she stripped off her peasant blouse, climbed astride your lap, and sank down smoothly onto your shaft. Holding onto her full, curvy hips and burying your face in her soft chest, you fucked upward into her wet pussy until she moaned into your neck.",
-        "Minor hiccup: right as you came hard inside her, her backyard pool filter pump kicked on outside the open window with a loud rattle. Still, an upbeat, wonderfully hot B+ night."
-      ],
-      "title": "Desert Patio Quickie with Rosa Delgado!"
+        "Smoky mezcal and charred carne asada perfume the warm Phoenix patio as Rosa laughs across the table, effortlessly twisting open a stubborn mason jar of salsa that two guys at the next booth couldn't budge. You figure her legendary HVAC technician grip strength is going to be a little intimidating once clothes come off.",
+        "Turns out, you couldn't have been more wrong. Back at her casita, she pushes you onto the cool tile bed, wraps one strong, calloused hand around the base of your throbbing cock, and strokes you with such controlled, velvety pressure that your hips jolt off the sheets while her mouth teases your tip.",
+        "When she swings her curvy hips over your lap and sinks her slick pussy down onto your shaft, those powerful hands brace against your chest as she rides you hard and joyful until you're both panting, slick with sweat, and crashing together in a loud, glorious finish."
+      ]
     },
     "great": {
+      "title": "Mezcal Haze and Morning Glory with Rosa Delgado",
       "paragraphs": [
-        "Rosa spent Saturday afternoon lounging poolside with you in Phoenix, sipping cold lime agua fresca in her black wrap swimsuit before dragging you straight into the shaded bedroom before dusk. Her gorgeous, above-average curvy 41-year-old figure was soft, tanned, and wildly responsive under your hands.",
-        "You settled between her thighs and licked her soaked pussy deeply while kneading her full breasts until she groaned and trembled against your mouth. Sliding your thick cock deep inside her, you fucked her in heavy, steady strokes while gripping her hips and watching her dark wavy hair spill over the pillows.",
-        "She climbed on top to finish, grinding hard until she clenched down in a breathless climax that pulled an explosive orgasm deep inside her. Later you floated barefoot in the warm pool watching saguaro silhouettes against the stars."
-      ],
-      "title": "Phoenix Poolside Bliss with Rosa Delgado!"
+        "Waking up at noon in a sun-drenched Phoenix bedroom with your thighs sore and a chilled glass of agua fresca on the nightstand is the highest compliment a date can earn. Piecing last night together makes your cock twitch all over again: smoky mezcal shots, street tacos eaten standing up, and Rosa pulling you straight into her bed the second the deadbolt turned.",
+        "You remember her luscious curves pressed against the cool wall as you dropped to your knees and licked her dripping pussy until her legs shook and she grabbed your hair. Then she flipped you onto your back, swallowed your dick to the balls, and rode you with wild, bouncy enthusiasm before bending over the footboard so you could pound her from behind until she screamed.",
+        "Right on cue, Rosa strolls out of the bathroom in nothing but a towel, smirks at your shell-shocked grin, and asks if you're hydrated enough for an afternoon rematch."
+      ]
     },
     "murdered": {
+      "title": "Walk-In Chiller Finale by Rosa Delgado",
       "paragraphs": [
-        "After closing down a Phoenix mezcal patio, Rosa invited you onto the quiet commercial rooftop of a downtown warehouse where she was testing a new chiller bank after hours. Spreading a thick padded moving blanket beside the steel vents, she wrapped her warm mouth around your cock until you groaned.",
-        "Straddling your lap naked from the waist down, she rode your hard shaft smoothly with dark eyes locked onto yours. Right before finishing, you foolishly chuckled that HVAC techs mostly just swap air filters and charge triple.",
-        "Rosa stopped bouncing instantly. Before you could pull out, she whipped heavy copper refrigeration tubing cleanly around your wrists and throat, cracked the main high-pressure R-410A tank valve beside your face, and froze your lungs solid in seconds. Permanently eliminated from Swipah!"
-      ],
-      "title": "Sub-Zeroed by Rosa Delgado..."
+        "Group chat text, 11:05 PM: \"Boys, I struck gold. Rosa just took me back to her buddy's closed-up restaurant patio in Scottsdale for private mezcal, hiked up her sundress, and rode my cock on a prep table until I saw Jesus. Now she says she wants to show me the coolest spot in the building to beat the heat.\"",
+        "Group chat text, 11:28 PM: \"Okay wait, we're inside the massive walk-in freezer and she just stepped outside 'to grab lime wedges' and the heavy steel latch dropped... why isn't the interior safety release moving? She's waving at me through the little frost window with a wrench in her hand??\"",
+        "By 7 AM when the morning prep cook finally cracks the door, the thermostat is cranked to minus twenty and you're frozen solid beside a crate of limes. Rosa's airtight trap leaves you officially dead and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Patio Meltdown in Phoenix with Rosa Delgado",
       "paragraphs": [
-        "You dressed up for a warm Phoenix patio night, only for Rosa Delgado to spend seventy uninterrupted minutes explaining SEER ratings and condenser coil fouling over street tacos. Every flirty touch on her arm triggered another rooftop war story.",
-        "Inside her adobe home later, she finally pulled you close by the hallway arch, kissing your neck while your fingers slid under her mustard-yellow blouse. Just as she gasped and your hand dipped inside her shorts, her emergency dispatch app pinged about a failed hospital chiller.",
-        "Rosa grabbed her manifold gauges, apologized warmly, and drove off into the desert night, leaving you completely unsatisfied with zero orgasms delivered."
-      ],
-      "title": "Thermostat-Blocked by Rosa Delgado!"
+        "Some women get flirty after two smoky mezcals; Rosa Delgado gets possessed by the spirit of desert vengeance. Everything starts sizzling at a lively Phoenix taco patio—her knee pressing between yours, her warm laugh making your stomach flip—until a tourist at the next table loudly complains about the dry Arizona heat.",
+        "Rosa's smile vanishes instantly. She stands up, marches over to their umbrella, and unleashes a ten-minute, arm-waving tirade about Phoenix summers, rooftop chillers, and soft Midwesterners while the bartender desperately tries to hand her a glass of water.",
+        "By the time the manager politely asks your table to cash out, the whole patio is filming on their phones, your romantic buzz is six feet under, and you slip into your rideshare alone while Rosa is still yelling about dew points from the sidewalk."
+      ]
     },
     "good": {
+      "title": "Broken AC, Filthy Fix with Rosa Delgado",
       "paragraphs": [
-        "After smoky mezcal and street tacos in Phoenix, Rosa brought you home and kissed you breathless in the cool foyer before the door even clicked shut. She peeled off her peasant blouse, pressed your face into her soft, full breasts, and ground her curvy hips warmly against your thigh.",
-        "Sliding her shorts down, you settled between her strong, curvy thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came shuddering against your mouth. Then she pulled you flush beneath her and returned the favor with playful, steady focus.",
-        "Small flaw: halfway through your climax, her chihuahua jumped onto the bed and stole a stray hair tie. Still, a sunny, genuinely hot B+ night."
-      ],
-      "title": "Mezcal & Curves with Rosa Delgado!"
+        "Sweat is already trickling between your breasts as Rosa crawls out from under your sputtering hallway unit, smudged with dust and grinning like she just conquered Everest. The night started as an awkward disaster when your apartment AC died mid-dinner, leaving both of you sticky, cranky, and fanning yourselves with takeout menus.",
+        "The second cool air blasts from the vents, though, Rosa wipes her hands on her shorts, pulls you straight onto the living room couch, and kisses you so hungrily your knees go weak. Her strong fingers peel your damp tank top off, tease your hard nipples, and slide down into your soaked panties to rub your clit in firm, hypnotic circles.",
+        "She drops between your thighs and eats your pussy until you're arching off the cushions and moaning loud enough for the neighbors to hear, then pulls you up to grind her wet heat against yours until you both shudder through a filthy, breathless climax."
+      ]
     },
     "great": {
+      "title": "Thirty-Six Hours of Desert Heat with Rosa Delgado",
       "paragraphs": [
-        "Rosa cleared her whole Sunday in Phoenix, cooling off with you in the backyard pool before slipping out of her black wrap swimsuit and leading you straight into the dark, air-conditioned bedroom. Naked on crisp cotton sheets, she worshipped your neck, breasts, and belly with unhurried lips.",
-        "She parted your thighs and ate your pussy out deeply until your back arched off the bed and you came gasping into the pillows. Reversing roles, you climbed between her lush, tanned thighs and licked and fingered her relentlessly until she shuddered through two rolling orgasms.",
-        "You drifted off wrapped in each other's arms while desert dusk turned deep purple outside."
-      ],
-      "title": "Sonoran Sunset Bliss with Rosa Delgado!"
+        "Sunday 4 PM audio debrief to your best friend: \"Do not file a missing persons report, I am alive, hydrated, and currently horizontal in Rosa's Phoenix casita. We went for one mezcal Friday night and I literally haven't put pants back on since.\"",
+        "Voice note, 4:02 PM: \"Girl, her hands—I cannot even explain it. She had me pinned to the bed eating my pussy for forty straight minutes Friday night, then Saturday morning she strapped on a harness and fucked me so deep and steady against the headboard that I saw colors. We took one break to eat street tacos naked on the floor and then I buried my face between her curvy thighs until she soaked the sheets.\"",
+        "Voice note, 4:04 PM: \"She's yelling from the kitchen that she's pouring cold agua fresca and locking the door for round six. Tell my boss I have heatstroke, bye!\""
+      ]
     },
     "murdered": {
+      "title": "Freon and Foul Play at Rosa Delgado's Place",
       "paragraphs": [
-        "After late tacos in Phoenix, Rosa led you into her air-conditioned garage workshop to show off a custom vintage beer cooler she built. Pushing you gently onto a padded workbench, she unbuttoned your top and traced her hot tongue down between your thighs until your knees buckled.",
-        "Just as her skilled mouth brought you hovering right at the crest of release, you carelessly joked that commercial AC techs basically just top off Freon and hope for the best.",
-        "Rosa went ice cold, stood up smoothly, and snapped heavy steel conduit straps around your wrists to the bench before sealing you inside her walk-in test freezer and locking the latch from outside. Permanently eliminated from Swipah!"
-      ],
-      "title": "Walk-In Chilled by Rosa Delgado..."
+        "Cool seventy-degree air and the scent of lime and mezcal fill Rosa's dim Phoenix bedroom as she licks a slow, wicked trail up your inner thighs. Her thick curves press against yours while two strong fingers pump deep inside your dripping pussy, bringing you to a loud, shivering climax that leaves your legs boneless.",
+        "Slipping out to her attached garage afterward to grab a cold beer from the spare fridge, you accidentally nudge a heavy tarp off a row of unlabeled refrigerant tanks—and spot a bound, shivering stranger duct-taped to a work chair behind a humming industrial compressor.",
+        "Before you can bolt for the alley door, Rosa's iron grip clamps over your mouth and nose from behind while she cracks open a pressurized valve of pure refrigerant right in your face. Your lungs frost over in seconds—leaving you deceased on the concrete and eliminated from Swipah."
+      ]
     }
   }
 };

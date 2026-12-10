@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for mei-ling-zhou
+// Bespoke Swipah date recaps for mei-ling-zhou
 export default {
   "straight": {
     "bad": {
+      "title": "Cockblocked by Dim Sum Aunties with Mei-Ling Zhou",
       "paragraphs": [
-        "Hoping for a fun Sacramento dim sum and cocktail evening, you instead spent eighty minutes getting lectured by Mei-Ling Zhou on sterile surgical instrument counts and why your restaurant chopsticks looked warped. Every time you tried sliding closer in the booth, she rearranged the soy sauce dishes.",
-        "Back at her cozy bungalow, she peeled off her royal-blue scrubs and kissed you warmly in her floral sundress, pressing her lush, generous BBW curves against yours while your cock stiffened eagerly. Sadly, the instant your hands cupped her wide hips, a trauma surgeon texted about an emergency OR swap.",
-        "Mei-Ling packed a container of leftover dumplings into your hands, hugged you warmly on the porch, and drove back to UC Davis Medical Center—leaving you with raging blue balls and zero orgasms."
-      ],
-      "title": "Scrubbed Out & Blue-Balled by Mei-Ling Zhou!"
+        "Sweet Meyer lemon blossoms perfume Mei-Ling Zhou's Sacramento patio as she pulls you through the sliding door, her lush curves pressed against your chest and her hand already palming your hardening cock through your jeans.",
+        "You barely get her silk blouse unbuttoned before the front lock clicks and her retired Auntie Shirley marches in unannounced with two booming cousins and a stack of Tupperware from an early dim sum run. Instead of kicking them out, Mei-Ling laughs, buttons up, and spends the next two hours debating dumpling pleat technique in the kitchen.",
+        "Every time you try to catch her eye, Auntie Shirley hands you another shrimp har gow and asks about your 401(k). You slip out the side gate at midnight fully fed, deeply frustrated, and painfully unlaid."
+      ]
     },
     "good": {
+      "title": "Garlic Breath & Filthy Curves with Mei-Ling Zhou",
       "paragraphs": [
-        "After crisp cocktails and late dim sum in Sacramento, Mei-Ling brought you back to her warm bungalow and pulled you straight onto the plush bed before her cardigan even hit the floor. Dropping to her knees with a radiant smile, she unbuckled your jeans and sucked your hard cock eagerly.",
-        "Once you were slick and aching, she stretched back across the pillows, spreading her thick thighs wide so you could sink deep into her wet pussy. Grabbing her full, soft hips and burying your face in her huge natural breasts, you fucked her steadily while she gasped into your neck.",
-        "Minor snag: right as you came hard inside her, her kitchen rice cooker chimed loudly down the hall. Still, a lush, wonderfully comforting B+ night."
-      ],
-      "title": "Late-Night Dumplings & Curves with Mei-Ling Zhou!"
+        "Never underestimate a woman who eats raw garlic with a straight face—because Mei-Ling Zhou turned an awkward first-hour dinner into the sweatiest hookup of your year. You started the night terrified of touching her prized chef's knife and nervously sweating through her homemade chili oil.",
+        "Once she laughed at your red face and pushed you back onto her kitchen island, all the tension snapped into pure heat. She dropped to her knees with steady surgical hands, stroking and sucking your cock until your thighs shook, then hopped onto the counter and wrapped her thick, soft legs tight around your waist.",
+        "You fucked her hard against the marble while jars of spices rattled behind her, both of you breathless and glistening before collapsing onto her couch in a warm, giggling heap."
+      ]
     },
     "great": {
+      "title": "Thirty-Six Hours Under the Citrus Trees with Mei-Ling Zhou",
       "paragraphs": [
-        "Mei-Ling spent Saturday afternoon spoiling you on her shaded Sacramento patio with iced jasmine tea and fresh Meyer lemons before leading you naked into the cool bedroom before dusk. Her gorgeous, plus-size BBW curvy 45-year-old body was impossibly soft, warm, and responsive under your hands.",
-        "You settled between her lush thighs and licked her dripping pussy deeply while kneading her heavy breasts until she groaned loudly and came trembling against your tongue. Sliding your thick cock deep inside her, you fucked her in slow, heavy strokes while every curve moved flush against you.",
-        "She rolled on top to finish, grinding her hips smoothly until you unloaded deep inside her right as she shuddered through a loud climax. Afterward she fried crispy scallion pancakes in the kitchen wearing nothing but an open robe."
-      ],
-      "title": "Meyer Lemon & Velvet Bliss with Mei-Ling Zhou!"
+        "Your shirt is already on the hardwood floor before Mei-Ling even locks the deadbolt, her big infectious laugh melting into a low moan as you lift her lush thighs onto the dining table and bury your face between them. She tastes sweet and drenched, bucking against your tongue until she comes gripping your hair.",
+        "Saturday afternoon blurs straight into Sunday night as you trade marathon rounds between her plush bed and the steamy shower. She rides your cock with unhurried, hip-grinding mastery, her heavy breasts bouncing in your hands while she talks dirty with bone-dry wit that makes you cum twice inside an hour.",
+        "By Monday morning you've missed two alarms, eaten three batches of pan-fried dumplings naked in her sheets, and quietly canceled your entire week just to stay buried between her curves."
+      ]
     },
     "murdered": {
+      "title": "Wrong Drawer, Wrong Night with Mei-Ling Zhou",
       "paragraphs": [
-        "After closing down a Sacramento lounge, Mei-Ling invited you into a quiet outpatient surgical prep suite where she was restocking trays after hours. Laying you back on a padded exam table, she wrapped her warm mouth around your cock until you groaned helplessly.",
-        "Climbing astride your lap naked from the waist down, she rode your hard shaft smoothly while her thick black hair tumbled over her shoulders. Right before finishing, you foolishly joked that surgical techs basically just hand doctors scissors like an assistant.",
-        "Mei-Ling's warm grin froze solid. Reaching smoothly onto the stainless instrument tray beside your hip, she palmed a sterile #10 surgical scalpel and drew it cleanly across your femoral artery before locking the prep room door from outside. Permanently eliminated from Swipah!"
-      ],
-      "title": "Incised Cleanly by Mei-Ling Zhou..."
+        "\"Don't touch the top stainless cabinet, sweetheart—that's strictly work gear,\" Mei-Ling purrs from the bed, still flushed and breathless after riding your cock into a glorious, sheet-twisting finish.",
+        "Going to fetch water naked in the dark, you accidentally bump the pantry latch open and freeze. Lined up by exact millimeter length on a sterilized steel tray aren't kitchen knives, but gleaming surgical retractors beside a neat row of dated Polaroids showing four smiling men who look suspiciously like your type.",
+        "The floorboards creak behind you and Mei-Ling sighs, her steady hands already lifting a scalpel with zero tremor. Before you can even shout, one clean clinical slice leaves you dead on the tile and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Chili Oil Emergency with Mei-Ling Zhou",
       "paragraphs": [
-        "You dressed cute for a relaxed Sacramento evening, only for Mei-Ling Zhou to spend an hour explaining autoclave sterilization cycles while you stared into your cocktail. Every time you touched her knee, she checked her shift rotation calendar.",
-        "Inside her citrus-scented bungalow later, she finally hugged you tight against her lush BBW chest and kissed your neck while your fingers slid under her purple cardigan. Just as she gasped and your hand dipped inside her sundress, her hospital supervisor called about an incoming trauma.",
-        "Mei-Ling slipped on her scrub top, pressed a bag of backyard lemons into your palm, and hurried out to her car, leaving you completely unsatisfied with zero orgasms delivered."
-      ],
-      "title": "Autoclave-Blocked by Mei-Ling Zhou!"
+        "Half-naked on Mei-Ling's plush duvet, you're rolling her nipples between your thumbs and kissing down her soft belly when she gasps and pulls back—remembering one second too late that she just jarred a fresh batch of museum-grade homemade chili oil bare-handed.",
+        "Within ten seconds, scorching capsaicin lights up your clit and her inner thighs like a five-alarm fire. What was supposed to be a sultry midnight romp devolves into both of you sprinting naked into the bathroom, frantically pouring cold whole milk over each other's pussies in the bathtub.",
+        "By the time the burning fades to a dull throb, the whole apartment smells like warm dairy and toasted Sichuan peppercorns, and you're calling a rideshare in her oversized bathrobe with zero hope of a second round."
+      ]
     },
     "good": {
+      "title": "Dropped Dumplings, Wet Sheets with Mei-Ling Zhou",
       "paragraphs": [
-        "After cocktails and dumplings in Sacramento, Mei-Ling brought you home and kissed you slowly in the foyer before the porch light even clicked off. She peeled off her cardigan, guided your mouth onto her soft, heavy breasts, and rocked her lush hips warmly against your thigh.",
-        "Pushing her floral sundress up her wide hips, you settled between her thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came shuddering against your mouth. Then she pulled you flush beneath her and returned the favor with warm tenderness.",
-        "Small flaw: halfway through your climax, a ripe lemon thudded loudly onto the patio awning outside. Still, a sweet, deeply satisfying B+ evening."
-      ],
-      "title": "Citrus Patio Heat with Mei-Ling Zhou!"
+        "\"If you drop my Tupperware on the porch, you're paying for it in the bedroom,\" Mei-Ling teases, cracking up as a rogue pork dumpling slides straight down your cleavage on her front steps.",
+        "She drags you straight into the hallway, licks the warm soy glaze off your collarbone, and peels your dress down to your waist with wickedly steady fingers. The clumsy laugh flips straight into filthy chemistry as she guides you onto her couch, slides between your thighs, and eats your pussy with surgical precision until your knees lock around her ears.",
+        "Still trembling, you pull her lush body over your face and return the favor until she arches off the cushions crying out, deciding a little soy sauce on your bra was the best luck you've had all month."
+      ]
     },
     "great": {
+      "title": "★★★★★ Five-Star Sacramento Wrecking by Mei-Ling Zhou",
       "paragraphs": [
-        "Mei-Ling cleared her whole Sunday in Sacramento, cooling off with iced jasmine tea under the citrus trees before leading you straight into her cool bedroom as afternoon sun filtered through the blinds. Naked on crisp sheets, she kissed every inch down your neck, breasts, and belly.",
-        "She parted your thighs and ate your pussy out slowly and thoroughly until your back bowed off the pillows and you came gasping into her hair. Reversing roles, you buried your face between her lush, soft thighs and licked and fingered her relentlessly through two rolling orgasms.",
-        "You drifted off wrapped in each other's arms with warm evening breeze drifting through the screen."
-      ],
-      "title": "Sacramento Summer Bliss with Mei-Ling Zhou!"
+        "★★★★★ REVIEW — UNREAL SERVICE, ZERO CHILL: We barely made it past Mei-Ling's front doormat before my skirt was pooled around my ankles and her mouth was latched onto my neck. Her lush curves pressed me straight into the foyer wall while she slid two clever fingers deep inside my soaking pussy.",
+        "ROUND TWO & THREE: Moved to the bedroom where she strapped on a velvet-soft harness and fucked me into the mattress with deep, steady rhythm that had me screaming into her pillows. When we switched, she rode my tongue like a woman possessed, laughing breathlessly between orgasms while her soft thighs crushed my cheeks.",
+        "FINAL VERDICT: Left at noon smelling like Meyer lemons, sweat, and fresh garlic dumplings, with shaky legs and a permanent reservation for next weekend."
+      ]
     },
     "murdered": {
+      "title": "3:00 AM Precision with Mei-Ling Zhou",
       "paragraphs": [
-        "After late dim sum in Sacramento, Mei-Ling led you into her spotless backyard greenhouse shed to show off rare heirloom peppers. Pushing you playfully onto a cushioned garden bench, she unbuttoned your top and traced her warm tongue down between your thighs until your knees weakened.",
-        "Just as her skilled mouth brought you hovering right at the brink of release, you carelessly joked that operating-room techs basically just count sponges after the real doctors finish.",
-        "Mei-Ling stopped dead, stood up smoothly, and whipped heavy woven nylon garden-trellis cord around your wrists and throat before sealing the greenhouse vents and cranking the propane heater to full blast. Permanently eliminated from Swipah!"
-      ],
-      "title": "Greenhouse-Roasted by Mei-Ling Zhou..."
+        "8:45 PM: Dim sum in Sacramento turns electric fast, with Mei-Ling slipping her bare toes up your calf under the tablecloth and whispering filthy promises about what she wants to do to your clit once you're behind closed doors.",
+        "11:30 PM: Naked in her sunlit-scented bedroom, she makes you come twice with her mouth and fingers before pulling your flushed body against her warm chest, humming softly as she strokes your hair while your heart rate finally slows.",
+        "2:15 AM: You wake groggy to the cold click of a surgical clamp and Mei-Ling's calm, dry voice noting that your pulse is right where she wants it. Her steady hand presses an anesthesia-soaked gauze over your mouth until the room goes black—leaving you deceased before sunrise and eliminated from Swipah."
+      ]
     }
   }
 };

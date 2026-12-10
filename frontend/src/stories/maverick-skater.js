@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for maverick-skater
+// Bespoke Swipah date recaps for maverick-skater
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "You froze your ass off on the concrete Skatepark Ledge for four miserable hours watching Maverick fail the exact same kickflip fifty times while whining about his three sprained ankles. Hoping late-night carbs might save the vibe, you agreed to split a two-dollar slice of pizza on the sidewalk curb at midnight, only for him to drop it face-down in gutter gravel.",
-        "Somehow you still let him into your bedroom, instantly regretting it when his shoes—held together solely by sweaty silver duct tape—perfumed the entire room like hot corn chips. Trying to rally, you pulled down your panties, only for Maverick to swipe a pepperoni-greased thumb straight across your clit before bragging about skateboarding through grocery aisles.",
-        "When you tried riding his half-soft cock to force an orgasm, he yelped about ankle cramps, rolled off the mattress, and wrapped a fresh strip of duct tape around his shin instead. You kicked this twenty-three-year-old sidewalk menace out at 1 AM completely unsatisfied and smelling faintly of damp concrete and cheap mozzarella."
+        "1/5 STARS — \"Thought his chaotic skater boy energy was kind of endearing right up until he stopped mid-makeout to announce his deeply held personal bedroom policy.\"",
+        "\"We were half-naked on his floor mattress after midnight sidewalk pizza, his hands finally sliding up my thighs, when Maverick froze, stared solemnly at his duct-taped Vans, and confessed he never takes his skate shoes off during sex because 'bare feet kill my center of gravity and disrespect the concrete gods.'\"",
+        "\"He literally tried to climb between my legs wearing crusty, grip-tape-shredded sneakers smelling like a 2004 locker room. I grabbed my purse, stepped over his skateboard, and left him to romance his own ankles.\""
       ],
-      "title": "Four Hours of Curbside Disappointment with Maverick Skater"
+      "title": "Duct-Tape Sneaker Dealbreaker with Maverick Skater"
     },
     "good": {
       "paragraphs": [
-        "Maverick turned a mundane beer run into pure chaos by skateboarding straight through the grocery aisles, dodging security while grinning with his twice-chipped tooth. You couldn't help laughing at his shameless energy, and by the time you escaped to his place, you were tearing off his hoodie and grinding hungrily against his hard bulge in the hallway.",
-        "Once his duct-taped shoes and three ankle braces hit the floor, Maverick dropped onto his beanbag chair and enthusiastically went down on you. He nicked your clit once with his jagged chipped tooth, prompting an awkward giggle fit, before redeeming himself completely by curling two clever fingers inside your dripping pussy and sucking until your toes curled.",
-        "You climbed onto his lap and bounced on his dick until the cheap futon groaned, both of you cracking up every time his sprained ankles bumped the wall. It was messy, slightly bruised, and totally unpretentious—you came hard, he finished across your stomach, and you happily split cold garlic knots in bed afterward."
+        "9:00 PM: Sharing greasy two-dollar pizza slices on a warm sidewalk curb while Maverick makes you laugh so hard you nearly drop your crust, his chipped tooth flashing in the streetlight glow. 10:30 PM: Rain starts drizzling, so you duck into his cluttered studio apartment where old skate videos play muted on a tiny TV.",
+        "11:15 PM: Zero rush—just lazy teasing on his futon as his warm hands slide under your hoodie, tracing your waist until he eases your jeans off and drops his mouth straight onto your wet pussy. His tongue works your clit with surprisingly patient, playful rhythm that makes you arch and giggle-moan into his tangled hair.",
+        "12:20 AM: When he finally slides his hard cock deep inside you, his lean hips move with effortless, athletic grace until you clamp tight around him in a warm, shuddering climax that leaves you both grinning."
       ],
-      "title": "Aisle Five Foreplay with Maverick Skater!"
+      "title": "Curbside Pizza to Slow Burn with Maverick Skater"
     },
     "great": {
       "paragraphs": [
-        "Watching this twenty-three-year-old sidewalk menace fail kickflips for two hours should've been tragic, yet his goofy resilience and twice-chipped tooth grin kept you weirdly hooked. After splitting a greasy two-dollar slice of pizza on the sidewalk curb at midnight, you dragged Maverick behind the Skatepark Ledge, shoving your tongue down his throat while his hands slid shamelessly under your skirt.",
-        "Back at his apartment, Maverick kicked off his duct-taped sneakers and unleashed absurd athlete stamina. His incredible balance kicked into overdrive as he hoisted you effortlessly against the bedroom wall, sliding his thick cock deep into your soaking pussy while you gripped his shoulders and gasped. Every rough, rhythmic thrust hit your G-spot like clockwork, leaving your thighs trembling violently.",
-        "He didn't take life too seriously, cracking filthy jokes between breathless kisses before dropping between your legs to eat your pussy until you screamed into a thrifted hoodie. You rode his hard dick for a sweaty midnight encore, collapsed onto his futon laughing, and woke up to him limping happily toward the kitchen on three sprained ankles for more pizza."
+        "\"Bet you can't keep your balance on top of me,\" Maverick smirks from the edge of his loft bed, tossing his skateboard aside and pulling you straight into his lap by the belt loops.",
+        "That cocky little dare unlocks something wildly filthy in both of you: you shove him flat onto the mattress, pin his wrists over his head, and ride his throbbing cock hard and fast while he groans and begs you not to stop. Showing off that absurd skater core strength, he flips you seamlessly onto your hands and knees without ever slipping out, pounding deep into your dripping pussy while slapping your ass and talking filthy.",
+        "Three breathless rounds and one broken bed slat later, you're sprawled naked across his sweaty chest laughing your ass off while he swears you're officially his new favorite trick."
       ],
-      "title": "Kickflips and Midnight Climax with Maverick Skater!"
+      "title": "Balance Test Marathon with Maverick Skater"
     },
     "murdered": {
       "paragraphs": [
-        "Despite his \"skate or cry\" motto and three bruised ankles, Maverick looked ridiculously hot under the midnight streetlights by the Skatepark Ledge. One shared two-dollar pizza slice turned into feral grinding on the concrete coping, his hands yanking down your jeans while you stroked his rock-hard dick through his thrifted cargos and begged him to take you right there.",
-        "Bent over the edge of the twelve-foot vert ramp, you moaned loudly as Maverick slid his cock into your wet pussy from behind, balancing with freakish precision on one good foot. \"Watch this trick, babe,\" he panted, planting his back heel onto his skateboard mid-thrust to prove his legendary balance while pounding you senseless.",
-        "Halfway through your climax, a frayed strip of duct tape snapped off his sneaker and tangled around the urethane wheels. The deck shot sideways, catapulting both of your naked bodies straight off the concrete drop-in onto a jagged pile of rusted skate-park rebar. You died mid-orgasm on the pavement—you were tragically eliminated from Swipah!"
+        "Graffiti-tagged concrete glows amber under the midnight floodlights of Maverick's favorite skatepark ledge, where he just bent you over a waxed bench and fucked your wet pussy until your knees shook.",
+        "Buttoning your jeans afterward, you playfully kick his scuffed wooden deck aside to clear a spot for your pizza box—accidentally snapping the sacred hand-painted sticker of his late skate crew's mascot clean in half. Maverick's goofy smile vanishes instantly, replaced by a dead, hollow stare.",
+        "He whispers that nobody disrespects the ledge crew and walks away, swings his heavy steel-truck skateboard straight into the side of your temple before you can duck, and leaves you crumpled in the concrete bowl. You're dead by dawn—officially eliminated from Swipah."
       ],
-      "title": "Wiped Out on the Half-Pipe with Maverick Skater..."
+      "title": "Wrong Deck to Kick: Maverick Skater"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You foolishly endured four grueling hours perched on a freezing Skatepark Ledge watching Maverick botch basic kickflips while blaming the wind, gravity, and his three sprained ankles. Instead of buying real dinner, this broke sidewalk menace insisted on splitting one soggy two-dollar curb slice that tasted distinctly like pigeon dust and disappointment.",
-        "Back in his cluttered bedroom, you tried salvaging the night by unbuckling his belt, only to gag when he peeled off shoes held together entirely by crusty gray duct tape. Desperate to push through, you went down on him anyway, immediately regretting it when he started narrating his grocery-aisle skate lines mid-blowjob.",
-        "When it was his turn to reciprocate, Maverick's twice-chipped tooth grated your dick like broken porcelain, killing your boner instantly. He then limped off to ice his swollen ankles, wrapped himself in a smelly sleeping bag, and fell asleep watching skate bail compilations while you quietly ordered an Uber home alone."
+        "\"Watch this—I'm gonna ollie the organic produce island!\" Maverick yells at full volume inside a packed midnight grocery store while you desperately pretend you don't know him.",
+        "Before you can grab his hoodie, he launches his skateboard straight down aisle four, clips the edge of a towering salsa display, and goes cartwheeling through thirty shattered jars of chunky medium-spice tomatillo while knocking over an elderly stock clerk's pyramid of tortilla chips.",
+        "Security detains him near the automatic doors while he tries to blame 'bad floor wax,' and you slip quietly out the garden exit with salsa on your sneakers and zero desire to ever text him back."
       ],
-      "title": "Kickflip Catastrophe in Bed with Maverick Skater"
+      "title": "Aisle-Four Salsa Disaster with Maverick Skater"
     },
     "good": {
       "paragraphs": [
-        "Watching Maverick eat pavement failing kickflips at the Skatepark Ledge was weirdly endearing because he bounced back grinning every single time. After grabbing cheap midnight pizza on the curb, you hauled this twenty-three-year-old sidewalk menace back to your place, ripping off his oversized tee and pressing your hard cocks together against the kitchen fridge.",
-        "In bed, you traded sloppy, enthusiastic blowjobs—aside from one hilarious wince when his twice-chipped tooth scraped your shaft—and laughed it off together. Maverick's resilient core kicked in as he spread your legs, rimming your ass eagerly before sliding inside you at a steady, dirty rhythm that had you gripping the sheets.",
-        "One of his three sprained ankles cramped sharply right near the finish line, forcing a quick mid-fuck position swap onto your sides. You finished shooting hot cum across his abs while he jerked himself off over your thigh, proving a goofy B-plus bang with a skater beats boring perfection any night."
+        "Waxed concrete, cheap beer, and the rhythmic clack of polyurethane wheels fade away the second Maverick drags you up to his tiny loft bedroom—where his ridiculous skater balance turns out to be a total superpower in bed.",
+        "Stripping down to his lean, tattooed frame, he drops onto your hard cock with effortless flexibility, riding you straight up and down in a deep squat that lets his tight hole swallow every inch of your shaft. His quads never even tremble as he bounces fast and filthy, jerking himself off while grinning down at your stunned face.",
+        "Flipping him onto his back for the finale, you hook his ankles over your shoulders and pound him deep until he shoots across his own collarbone and pulls you over the edge with a loud, breathless groan."
       ],
-      "title": "Duct-Taped Sneakers and Sticky Sheets with Maverick Skater"
+      "title": "Impossible Balance in Bed with Maverick Skater"
     },
     "great": {
       "paragraphs": [
-        "Sure, Maverick spent the first hour skateboarding through grocery aisles and flirting with that cocky twice-chipped tooth smirk, yet his reckless charm was magnetic. By midnight, sharing a hot two-dollar slice of pizza on the sidewalk curb beside the Skatepark Ledge escalated into sneaking behind a parked van, mouths locked and hands groping eagerly through denim.",
-        "Once inside his cramped apartment, Maverick kicked off his duct-taped skate shoes and dropped straight to his knees, swallowing your hard cock down with shocking enthusiasm. His incredible balance paid off moments later when he straddled your lap, riding your dick relentlessly while bracing one hand on the headboard and whispering filthy dares against your sweat-slick neck.",
-        "He didn't take life too seriously, laughing through breathless dirty talk before flipping you onto your back and pounding your ass until your eyes rolled back. You both blew massive loads almost simultaneously, collapsing onto his futon in a tangled heap while Maverick happily iced his three sprained ankles with a bag of frozen peas."
+        "You wake up on Maverick's futon at 11 AM with a cold pizza crust on the nightstand, duct tape somehow stuck to your calf, and the best sore ass of your entire twenties—which means last night was pure magic.",
+        "Piecing it together through the happy haze: making out behind the skatepark bowl until both your cocks ached, sprinting back to his place, and him diving straight between your legs to rim your hole like he was trying to win a gold medal. You traded filthy blowjobs until midnight before he bent you over his dresser, fucked you through two dizzying orgasms, and then begged you to breed him raw on the floor rug until sunrise.",
+        "Now he rolls over half-asleep, flashes that chipped-tooth grin, and asks if you want to skip work and order six more slices."
       ],
-      "title": "Grinding the Curb All Night with Maverick Skater!"
+      "title": "Futon Wreckage with Maverick Skater"
     },
     "murdered": {
       "paragraphs": [
-        "After bragging endlessly about skateboarding through grocery aisles, Maverick broke into a closed superstore at midnight for a kinky adrenaline quickie. Surrounded by towering cereal boxes, he pushed you against the metal shelving, yanked your boxers down, and sucked your cock like a man possessed while licking spilled energy drink off his lips.",
-        "Drunk on lust and \"skate or cry\" bravado, Maverick hopped onto his skateboard perched atop a hydraulic forklift pallet, bending over bare-assed and begging you to fuck him while he balanced. Gripping his hips, you slid your hard dick deep inside his tight ass, hammering away as the wooden pallet creaked dangerously.",
-        "Your frantic thrusting sent the unbraked skateboard rolling off the elevated forks, dragging both of your naked bodies down thirty feet into a collapsing tsunami of industrial soup cans and steel racking. A forty-pound pallet jack crushed your chest mid-climax while Maverick cried over his deck—you are permanently eliminated from Swipah!"
+        "Following Maverick down a rusted service ladder into an abandoned storm drain he swears is 'the sickest secret spot in the city,' you're too distracted by his hand rubbing your hard cock through your jeans to notice he locked the grate behind you.",
+        "For twenty wild minutes it's pure adrenaline—he drops to his knees on the dry concrete and sucks you off until you climax hard down his throat, grinning up with dark, unblinking eyes. Then you hear the distant roar of city floodgates opening upstream.",
+        "Maverick casually grabs his board, scrambles up the maintenance rungs with practiced ease, and drops the heavy steel hatch shut over your head—murmuring that his underground skate tape needs one viral 'urban legend' clip to blow up. The black water hits ten seconds later, leaving you deceased and eliminated from Swipah."
       ],
-      "title": "Crash Landing in Aisle Nine with Maverick Skater..."
+      "title": "Storm-Drain Trap by Maverick Skater"
     }
   }
 };

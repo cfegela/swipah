@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for beatrice-baker
+// Bespoke Swipah date recaps for beatrice-baker
 export default {
   "straight": {
     "bad": {
+      "title": "Humidity Ruined the Hookup with Beatrice Beaumont",
       "paragraphs": [
-        "Your date with Beatrice Beaumont started rough when you picked a bustling Pike Place brunch spot that proudly served frozen, store-bought puff pastry. Beatrice took one furious bite, slammed her fork down, and openly wept while demanding to know how you expected a woman with 82 emotional boundaries to tolerate bakery fraud.",
-        "Desperate to turn things around, you invited her back to your place, where your radiator had dropped the indoor humidity to 38%. Beatrice panicked over her dry skin and your terrible air quality, spending an hour fiddling with bowls of boiling water instead of letting you touch a single button on her blouse.",
-        "When you finally tried kissing her neck at 1:02 PM, she slapped your hand away for violating her sacred silent nap window between 1:00 and 3:00 PM. At 3:15 AM she woke up, dressed silently, left zero chocolate kouign-amanns, and unmatched you before sunrise."
-      ],
-      "title": "Zero-Humidity Heartbreak with Beatrice Beaumont!"
+        "Getting kicked out of bed over relative indoor humidity is a new low, even for Seattle. Everything with Beatrice Beaumont smelled like warm brioche and Normandy butter right up until you stripped down in her Pike Place apartment and pulled her curvy frame onto your lap.",
+        "Just as her lips graze your hard cock and your hands cup her soft breasts, she freezes, sniffs the air, and checks a digital hygrometer mounted beside her headboard. \"It's forty-eight percent in here—I can feel my cuticles drying out like cheap puff pastry,\" she announces, insisting she cannot legally or spiritually orgasm unless the bedroom sits between fifty-five and sixty-two percent.",
+        "She drags two roaring industrial humidifiers out of the hall closet and tells you to wait fully clothed for forty-five minutes while the room mists up, at which point you grab your coat and leave her steaming alone."
+      ]
     },
     "good": {
+      "title": "Flour-Dusted Quickie with Beatrice Beaumont",
       "paragraphs": [
-        "Beatrice Beaumont invited you to her cozy Pike Place loft, which smelled intoxicatingly of caramelized vanilla and warm brioche. After bonding over real Normandy butter and quiet mornings, her 82 emotional boundaries dissolved into enthusiastic making out on the sofa, your hands eagerly exploring her soft tits under her baker's shirt.",
-        "She dropped to her knees with astonishing patience and attention to detail, taking your hard cock deep in her mouth before climbing on top to ride you with smooth, buttery rhythm. Every bounce made the bedframe squeak while she whispered filthy French pastry puns straight into your ear.",
-        "The minor snag hit when you accidentally bumped a floorboard at 1:15 PM during her sacred post-coital nap, causing her to glare daggers in dead silence. Still, after waking at 3:15 AM, she smiled, wrapped up two fresh chocolate kouign-amanns for your commute, and patted your ass goodbye."
-      ],
-      "title": "Sticky Kouign-Amann Quickie with Beatrice Beaumont!"
+        "Backed up against a gleaming stainless-steel dough sheeter in Beatrice's locked Pike Place bakery after hours, you don't even bother asking about dinner. Her flour-dusted hands yank open your belt buckle, pulling out your throbbing cock and wrapping her warm, skilled lips around the shaft right beneath a rack of cooling kouign-amanns.",
+        "She sucks you wet and deep until your knees wobble, then hops cleanly onto the marble pastry slab, hikes up her apron, and pulls you between her thighs. Sliding straight into her dripping pussy, you grip her soft waist and pound her hard against the cold stone while bags of pastry flour puff little white clouds around both of you.",
+        "When she cries out and clenches tight around your cock, you finish deep inside her, wipe flour off her ass with a dish towel, and walk out into the Seattle drizzle grinning like a thief."
+      ]
     },
     "great": {
+      "title": "Five-Star Lamination Marathon with Beatrice Beaumont",
       "paragraphs": [
-        "From the moment you respected Beatrice Beaumont's quiet 1:00 to 3:00 PM nap without making a sound, you knew you'd unlocked the secret key to her heart. By evening in her Pike Place apartment, the scent of caramelized vanilla and Normandy butter mingled with pure animal lust as clothes flew off.",
-        "Beatrice applied her legendary lamination precision directly to your cock, teasing the tip with expert tongue swirls until you nearly lost your mind. Flipping her over the kitchen island, you buried your face in her wet pussy before sliding inside and fucking her breathless while her tits bounced against the warm marble.",
-        "You both crashed into a sweaty, euphoric climax that left flour handprints across her ass. Sure, her 3:15 AM alarm blared like an air-raid siren, but she woke you with gentle kisses, warm brioche in bed, and a box of fresh chocolate kouign-amanns tucked into your jacket."
-      ],
-      "title": "Normandy Butter & Filthy Bliss with Beatrice Beaumont!"
+        "YELP DATE REVIEW — ★★★★★ (5/5): Started with crisp cider at a waterfront Pike Place tavern where Beatrice's thigh never left mine, escalated to a shameless makeout session in a rain-soaked brick alley where she stroked my cock through my jeans, and detonated inside her vanilla-scented loft.",
+        "Once we cleared her front door, clothes vanished in ten seconds flat. She dropped to her knees to deep-throat me until I was dizzy, then climbed on top of my stiff shaft on her bed and rode me with hypnotic, buttery rhythm—her heavy breasts bouncing against my chest until she shattered loudly around me.",
+        "Round two happened bent over her kitchen counter at 2:00 AM before her 3:15 AM bakery shift, followed by me waking up to a box of warm chocolate croissants on my pillow. Eighty-one layers of pastry, zero regrets."
+      ]
     },
     "murdered": {
+      "title": "Proofing Box Tragedy at Beatrice Beaumont's",
       "paragraphs": [
-        "Beatrice Beaumont brought you back to her Pike Place bakery after closing, promising a private demonstration of her 81-layer technique. Within minutes, you had her naked on the flour-dusted prep table, eating her pussy eagerly while your hard cock throbbed against the edge of the proofing rack.",
-        "Right as she arched her back and gripped your shoulders, your clumsy elbow knocked over the bakery's industrial humidifier. The room's moisture plummeted below 55%, and Beatrice began openly weeping—not tears of passion, but cold, terrifying pastry-chef fury as she whispered, \"You've ruined the crumb structure.\"",
-        "Before you could pull up your boxer briefs, she kicked open the towering deck oven, shoved your naked ass straight onto the 475-degree baking stone, and locked the heavy brass latch. You were baked to a golden-brown crunch in twelve minutes flat—permanently eliminated from Swipah!"
-      ],
-      "title": "Baked at 475 Degrees by Beatrice Beaumont!"
+        "8:45 PM: Beatrice drags you straight into her closed Pike Place bakery with a bottle of champagne, hiking her skirt up on the prep table so you can bury your cock deep in her hot, wet pussy while the ovens tick quietly behind you.",
+        "10:15 PM: Flush and giggly from round two, she insists on showing you her favorite \"steamy private sauna\"—her giant walk-in commercial dough-proofing cabinet—pulling you naked inside to suck your cock again in the warm, misty dark.",
+        "10:22 PM: Your elbow bumps the heavy steel exterior latch shut, jamming the broken interior release while the faulty thermostat spikes straight to 210 degrees. By the time the morning prep crew opens the door at 3:15 AM, you're steamed to perfection—officially deceased, glazed in your own sweat, and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Store-Bought Puff Pastry Meltdown: Beatrice Beaumont",
       "paragraphs": [
-        "You took Beatrice Beaumont to a trendy Seattle brunch spot near Pike Place, completely forgetting her zero-tolerance policy on fake lamination. One bite into a lukewarm waffle-iron croissant made from store-bought puff pastry, she gasped like you'd poisoned her, stood up, and loudly lectured the terrified busboy on Normandy butter standards.",
-        "Trying to salvage the afternoon, you brought her back to your apartment—only for your wall hygrometer to read 42% humidity. Beatrice immediately collapsed onto your couch, openly weeping into her linen apron while muttering about ruined gluten networks and how your dry living room had personally insulted all 81 layers of her soul.",
-        "Forget getting her into bed; at 1:00 PM sharp, Beatrice kicked you out of your own bedroom for her sacred two-hour nap, threatening violence if a single floorboard creaked. At 3:15 AM she texted you a photo of proofed brioche and blocked your number for disrespecting artisanal pastry culture."
-      ],
-      "title": "Store-Bought Puff Pastry Sabotage with Beatrice Beaumont!"
+        "\"Excuse me, did you seriously just plate frozen commercial pastry and charge eighteen dollars for it?\" Beatrice hisses across a packed Ballard brunch patio, her eyes flashing while your hand freezes mid-caress on her knee under the table.",
+        "Before you can whisper that you'd rather just go back to her place and get naked, she stands up, marches straight to the open kitchen pass, and breaks open a lukewarm tart with her bare thumbs to lecture the horrified line cook on Normandy butterfat percentages. Two tables start filming on their phones while the host begs her to step outside.",
+        "By the time she storms onto the sidewalk trembling with culinary outrage, your appetite for both brunch and Beatrice has completely vanished, leaving you to wave down a cab solo."
+      ]
     },
     "good": {
+      "title": "Rainy Afternoon Brioche Bliss with Beatrice Beaumont",
       "paragraphs": [
-        "After charming Beatrice Beaumont with a quiet morning espresso near Pike Place, you spent the afternoon marveling at her incredible patience while watching her fold Normandy butter into dough. By sunset, the intoxicating scent of caramelized vanilla and warm brioche had you both stripping down right beside the proofing cabinet.",
-        "Once you hit the mattress, the lesbian chemistry was playful and deliciously messy. You pressed your breasts together, teasing her nipples until she gasped, then slid between her thighs to eat her pussy with focused, rhythmic precision while she gripped your hair and guided your hips onto her fingers.",
-        "Right as you were scissoring toward a dizzying climax, Beatrice glanced at the clock, gasped at the plummeting humidity gauge, and bolted naked to mist the dough. She returned five minutes later to finish you off with her tongue—and sent you to work with a warm chocolate kouign-amann."
-      ],
-      "title": "Mist-Timed Foreplay with Beatrice Beaumont!"
+        "SWIPAH USER REVIEW — ★★★★☆ (4.8/5): Zero rushing, maximum teasing, and an apartment that smells like caramelized vanilla. Spent a gray Seattle afternoon trading flirty banter on Beatrice's velvet sofa while rain streaked the windows.",
+        "Her patience is borderline criminal—she peeled off my sweater inch by inch, kissed down my stomach, and teased my wet clit with feather-light flicks of her tongue until I was practically begging her to finish me. When two skilled fingers finally curled deep inside my pussy, I came so hard I nearly kicked over her tea tray.",
+        "I returned the favor on her plush rug, licking her soaked folds slow and relentless until her thighs trembled around my head and she cried out my name. Even sent me home with warm kouign-amanns."
+      ]
     },
     "great": {
+      "title": "Kneaded Until Sunrise by Beatrice Beaumont",
       "paragraphs": [
-        "Beatrice Beaumont swore she had 82 emotional boundaries, yet somehow your quiet charm near Pike Place melted every single one over espresso and fresh warm brioche. By the time she locked up her bakery, the air smelled like caramelized vanilla and pure sexual tension as she pulled you onto her flour-dusted prep table.",
-        "With the patience of an artisanal lamination expert, Beatrice worshipped every inch of your body—teasing your clit with velvety tongue flicks before strapping on a sleek harness and pounding you breathless against the marble slab. Her tits bounced deliciously above you as you clawed her back through wave after wave of filthy, vocal climaxes.",
-        "Afterward, you curled up naked in a nest of soft linen while Beatrice slept soundly from 1:00 to 3:00 PM without you making a single peep. Even when her 3:15 AM alarm blared, she kissed your thighs, tucked fresh chocolate kouign-amanns into your bag, and begged for a rematch."
-      ],
-      "title": "81 Layers of Pure Bliss with Beatrice Beaumont!"
+        "Nobody tells you that a French pastry chef's hands are basically lethal weapons in the bedroom until Beatrice Beaumont pins your hips down and treats your body like prized laminated dough. What started as playful teasing over wine flipped straight into a breathless, dominant fantasy neither of you wanted to end.",
+        "She ordered you flat on her bed, spread your thighs wide, and used strong, rhythmic strokes of her fingers and tongue to fold you into a shivering mess—bringing you to a screaming climax before strapping on a sleek harness and sliding deep inside your dripping pussy. Driving into you with steady, relentless precision, she pulled your hair gently and whispered dirty French praise until you came twice more.",
+        "When you finally flipped her over and buried your face between her slick thighs, she gripped the sheets and shattered against your mouth, keeping you tangled in bed straight past her sacred 3:15 AM alarm."
+      ]
     },
     "murdered": {
+      "title": "Interrupting the Sacred Nap of Beatrice Beaumont",
       "paragraphs": [
-        "A private after-hours tasting at Beatrice Beaumont's Pike Place bakery turned white-hot fast. Surrounded by the intoxicating aroma of caramelized vanilla and warm brioche, you two were naked from the waist down, passionately eating each other out on the stainless-steel counter while her tits pressed warmly against your chest.",
-        "Breathless and glistening with sweat, you teased her about her 82 emotional boundaries and suggested she skip her 3:15 AM shift. Beatrice froze, her eyes snapping toward the wall hygrometer reading 51% humidity. Tears welled in her eyes as she whispered darkly, \"You dried out my dough, darling.\"",
-        "Before you could roll off the counter, she shoved your naked body headfirst into the industrial walk-in dough sheeter, folding you flat into 81 paper-thin, Normandy-buttered human layers. You emerged as Seattle's flakiest cautionary pastry—tragically eliminated from Swipah!"
-      ],
-      "title": "Laminated Alive by Beatrice Beaumont!"
+        "Straddling Beatrice's face on her sunlit bedroom rug at noon, you're rolling your wet pussy against her eager tongue until she makes you see stars, then collapsing beside her in a blissful, sweaty tangle. Exhausted from her 3:15 AM bakery shift, she kisses your forehead and murmurs that she absolutely must sleep undisturbed from one to three.",
+        "At 1:40 PM, you're starving and decide to surprise her with fresh coffee—accidentally dropping a heavy ceramic French press straight onto the hardwood floor with an ear-splitting crash. Beatrice shoots upright in bed, eyes bloodshot and terrifyingly hollow, staring at the shattered glass like you just murdered her firstborn.",
+        "Before you can apologize, she lunges across the room with a heavy twenty-inch French marble rolling pin from her nightstand and swings once with terrifying lamination-honed forearm strength. Lights out for good—you're dead on the rug and eliminated from Swipah."
+      ]
     }
   }
 };

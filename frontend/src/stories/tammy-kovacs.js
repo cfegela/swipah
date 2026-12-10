@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for tammy-kovacs
+// Bespoke Swipah date recaps for tammy-kovacs
 export default {
   "straight": {
     "bad": {
+      "title": "Amazon Smart-Switch Dealbreaker with Tammy Kovacs",
       "paragraphs": [
-        "Hoping for a fun Cleveland tavern night, you instead spent seventy minutes watching Tammy Kovacs pull out her phone flashlight to critique exposed EMT conduit bends above the patio bar. Whenever you slid closer on the vinyl booth, she shifted sideways to point out sloppy junction boxes.",
-        "Back at her brick bungalow, she finally tossed her Carhartt jacket over a chair, kissed you hard against the kitchen counter, and let you cup her heavy, curvy breasts while your cock pressed stiff against her hip. Unfortunately, the moment your hands reached her jeans zipper, a neighbor banged on the back door about a tripped main breaker.",
-        "Tammy snapped her tool pouch back around her waist, handed you a cold beer for the road, and marched next door with a multimeter—leaving you with throbbing blue balls and zero orgasms."
-      ],
-      "title": "Breaker-Tripped & Blue-Balled by Tammy Kovacs!"
+        "Group chat update, 11:50 PM: \"Boys, I just got dumped mid-foreplay because of my bedroom light dimmer. I am not making this up.\"",
+        "\"Tammy was literally straddling my lap in nothing but a lacy black bra, her thick curves pressed against me and my cock throbbing through my boxers, when I reached over and tapped my cheap Wi-Fi smart switch to dim the lamp. She froze like I'd slapped her grandmother, hopped off the bed, and yanked a voltage tester out of her purse to inspect my wall plate.\"",
+        "\"After a ten-minute rant about non-union fire hazards and Amazon garbage, she pulled her flannel back on and declared she doesn't sleep with men who violate residential electrical code. Send whiskey.\""
+      ]
     },
     "good": {
+      "title": "Four-Point-Nine Stars on Lake Erie with Tammy Kovacs",
       "paragraphs": [
-        "After cold lagers and wings at a Cleveland corner pub, Tammy hauled you straight into her bungalow bedroom and kicked the door shut with her work boot. She pushed you back onto the quilt, dropped to her knees, and sucked your hard cock with enthusiastic, unhurried rhythm.",
-        "Once you were slick and aching, she stripped off her flannel, climbed astride your thighs, and sank down slowly onto your shaft. Grabbing her thick, curvy hips and burying your face in her soft chest, you fucked upward into her warm pussy until she moaned breathless against your shoulder.",
-        "Minor hiccup: right as you came hard inside her, her voltage tester in her discarded jeans pocket started beeping against your calf. Still, a rowdy, genuinely hot B+ night."
-      ],
-      "title": "High-Voltage Hookup with Tammy Kovacs!"
+        "Solid 4.9 out of 5 stars — Skip the crowded bars and let Tammy invite you over for cold Cleveland lagers and rainy-evening banter on her porch. No rush, zero pretense, just her infectious laugh and warm hand resting casually on my thigh until the tension got thick enough to cut with wire strippers.",
+        "When we finally wandered into her bedroom, she unbuttoned my shirt with strong, unhurried hands and dropped to her knees to suck my hard cock slow and wet while looking straight up at me with wicked confidence. Then she climbed onto the mattress, guided me into her dripping pussy, and rocked her lush curves against my hips with deep, lazy rhythm.",
+        "We finished tangled and sweaty as thunder rolled off Lake Erie, already cracking open another beer in bed. Docked 0.1 stars only because she still critiqued my garage wiring afterward."
+      ]
     },
     "great": {
+      "title": "High-Voltage Command with Tammy Kovacs",
       "paragraphs": [
-        "Tammy drove you out to a quiet Lake Erie cabin pier at sunset, where she peeled off her cobalt swimsuit straps on the deck before dragging you inside onto the living room rug. Her lush, curvy 45-year-old body glowed in the lake light as she pulled your mouth straight onto her breasts.",
-        "You settled between her strong thighs and licked her wet pussy deeply until her hips lifted off the floor and she begged for your cock. Sliding deep inside her, you fucked her in heavy, rhythmic strokes while gripping her full waist and watching her bounce flush against you.",
-        "She climbed on top to finish, grinding hard until you unloaded deep inside her right as she shuddered through a loud climax that shook the floorboards. You spent the rest of the evening drinking beers on the pier under the stars."
-      ],
-      "title": "Lake Erie Pier Bliss with Tammy Kovacs!"
+        "\"Sit down, shut up, and let a master handle the live wire,\" Tammy growls with a wicked smirk as she pushes you backward into her sturdy leather armchair in Cleveland. You never realized how badly you wanted a curvy, zero-bullshit union electrician running the whole show until she straddles your knees, unzips your fly, and wraps her strong hand around your aching cock.",
+        "She takes her sweet time stroking and sucking you right to the edge, teasing your balls until you're groaning, then hikes her skirt up and sinks her soaking pussy straight down onto your shaft. Gripping your shoulders, she rides you with fierce, rhythmic power while talking filthy in your ear until your hands bruise her plush hips and you explode inside her.",
+        "Refusing to let you tap out, she drags you to the bed for two more sweaty, breathless rounds—ending with you buried between her thighs licking her clit until she screams loud enough to rattle the Lake Erie pier."
+      ]
     },
     "murdered": {
+      "title": "Non-Union Betrayal at Tammy Kovacs's House",
       "paragraphs": [
-        "After shutting down a noisy Cleveland bar, Tammy brought you back to an empty commercial warehouse she was rewiring for one last thrilling late-night hookup. Pulling you onto a padded drop cloth under bare work lights, she wrapped her warm mouth around your cock until you groaned.",
-        "Straddling your lap naked from the waist down, she rode your hard dick smoothly while her auburn curls tumbled over her shoulders. Right as you approached climax, you jokingly asked if union electricians mostly just stand around holding clipboards.",
-        "Tammy's grin froze instantly. Before you could pull out, she clipped heavy insulated jumper cables from a live 480-volt temporary panel straight onto your wrists while pinning your chest down, sending lethal current snapping through your heart in half a second. Permanently eliminated from Swipah!"
-      ],
-      "title": "480-Volt Checkout by Tammy Kovacs..."
+        "Warm Lake Erie breeze and the faint tang of cold lager drift through Tammy's Cleveland bedroom as she arches beneath you, her lush curves quivering while your cock drives deep into her wet pussy. You both collapse panting in a tangled, ecstatic heap, trading dirty jokes in the dark.",
+        "Still glowing, you lazily let slip that your brother-in-law is a non-union contractor who just underbid Tammy's local hall on the big downtown high-rise job—and that you helped him draft the proposal last week. The warmth drains from Tammy's eyes instantly, replaced by a cold, terrifying stillness.",
+        "Before you can even sit up, she whips a heavy braided copper grounding cable around your wrists, drags you to her basement panel, and clamps live 240-volt leads straight onto your bare chest. One crisp flip of the main breaker leaves you fried dead on the concrete—officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Conduit Meltdown at the Cleveland Taproom with Tammy Kovacs",
       "paragraphs": [
-        "You dressed up hoping for sparks in Cleveland, only for Tammy Kovacs to spend an hour diagramming three-phase panel load balancing on bar coasters. Every flirty touch on her forearm earned a passionate lecture on copper wire gauges.",
-        "Back at her house, she finally pulled you close by the hallway stairs, pressing her soft, curvy chest against yours while your fingers slipped under her burgundy flannel. Just as she gasped and your hand dipped inside her damp panties, her contractor dispatch phone rang about a flooded basement panel.",
-        "Tammy threw on her Carhartt jacket, patted your cheek apologetically, and bolted out into the rain, leaving you completely dry on her porch with zero orgasms delivered."
-      ],
-      "title": "Short-Circuited by Tammy Kovacs!"
+        "\"WHO THE HELL BENT THAT EMT CONDUIT—A BLINDFOLDED RACCOON?!\" Tammy bellows across a packed Cleveland brewery patio after her second lager, pointing furiously at the exposed ceiling pipes above the bar. Five minutes ago she was pressing her knee against yours under the table and making you blush with filthy whispers.",
+        "Now every head in the taproom swivels toward your booth as she climbs halfway onto a barstool to take flash photos of a crooked junction box while lecturing the bewildered bartender at rock-concert volume. You tug at her flannel sleeve begging her to come home with you, which only inspires her to demand the building owner's license number.",
+        "When the bouncer gently steers your party toward the exit, your romantic buzz has completely shorted out, and you hail a cab solo from the curb."
+      ]
     },
     "good": {
+      "title": "Strong Hands, Soft Curves with Tammy Kovacs",
       "paragraphs": [
-        "After two pints at a Cleveland tavern, Tammy pulled you onto her living room couch and kissed you breathless before the porch light even clicked off. She peeled off her flannel shirt, guided your mouth onto her warm, soft breasts, and rocked her curvy hips against your hand.",
-        "Sliding her jeans down, you settled between her thick thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came trembling against your face. Then she pulled you flush beneath her and returned the favor with steady, skilled focus.",
-        "Small flaw: halfway through your climax, her bulldog nudged the front door open and barked at a squirrel. Still, a fiery, grounded B+ night."
-      ],
-      "title": "Sparks on the Sofa with Tammy Kovacs!"
+        "Cold Cleveland lager and lake air linger on Tammy's flannel as she shuts your front door, eyeing your living room light fixture with that trademark union-electrician squint that you figured would kill the mood. Instead, she drops her toolbag on the rug, pulls you flush against her soft, curvy body, and kisses you so hungrily your breath catches.",
+        "Turns out twenty-two years of pulling heavy cable gives a woman jaw-dropping stamina in bed. She eases you back onto the sofa, peels your jeans off, and spreads your thighs with firm, warm hands—her tongue tracing slow, filthy circles over your clit while two strong fingers pump deep inside your dripping pussy until your hips buck uncontrollably.",
+        "After you shudder through a loud, dizzying climax, you pull her down between your legs and kiss your way down her lush stomach, licking and stroking her until she moans your name and grips the cushions tight."
+      ]
     },
     "great": {
+      "title": "Morning After on the Pier with Tammy Kovacs",
       "paragraphs": [
-        "Tammy booked a lakeside cottage east of Cleveland where you spent the whole sunny afternoon swimming off the pier before locking the doors at dusk. Naked on cool cotton sheets, she worshipped your neck, chest, and stomach with unhurried lips and strong hands.",
-        "She parted your thighs and ate your pussy out deeply until your back arched off the bed and you came crying out into the pillows. Rolling her onto her back, you pinned her lush, curvy hips down and returned every intense stroke with your tongue and fingers until she climaxed twice in a row.",
-        "Later you drifted off tangled together with lake waves lapping below the bedroom window, totally spent and smiling."
-      ],
-      "title": "North Coast Cottage Nights with Tammy Kovacs!"
+        "Waking up wrapped in Tammy Kovacs's flannel with hickeys along your collarbone and two empty lager bottles on the nightstand is proof that Cleveland knows how to party. Your legs are still pleasantly wobbly as last night floods back in glorious high definition: Lake Erie pier beers, laughing until your ribs hurt, and barely making it into her bedroom before clothes flew everywhere.",
+        "You remember her pinning your wrists softly to the mattress, devouring your wet pussy until you soaked her chin, and then strapping on a sleek harness to fuck you deep and steady from behind while her plush curves pressed warm against your back. Somewhere around 2 AM you flipped her onto her back, buried your face between her thighs, and made her scream into the pillows.",
+        "Right on cue, Tammy walks in naked with two mugs of hot coffee, flashes a proud grin, and asks if you're ready to test the bedframe's structural load one more time."
+      ]
     },
     "murdered": {
+      "title": "Live-Wire Trap on Lake Erie by Tammy Kovacs",
       "paragraphs": [
-        "After late drinks in Cleveland, Tammy led you down to her clean basement workshop to show off a custom vintage bar sign she was wiring. Pushing you back against a heavy oak workbench, she unbuttoned your shirt and kissed down between your thighs until your knees buckled.",
-        "Just as her eager tongue brought you hovering right at the crest of a huge climax, you joked that residential wiring looks pretty straightforward compared to real engineering.",
-        "Tammy stopped dead, stood up smoothly, and looped an energized 240-volt Romex whip straight around your ankles before throwing the nearby knife switch with a sharp metallic clack. Permanently eliminated from Swipah!"
-      ],
-      "title": "Grounded Permanently by Tammy Kovacs..."
+        "Tammy's strong hands are already peeling your wet swimsuit down inside her dimly lit Lake Erie boathouse, her warm curves pressing you back onto a pile of canvas tarps while rain lashes the pier outside. She drops between your thighs and eats your pussy with fearless, dizzying skill until your back arches and you come crying out in the dark.",
+        "Still breathless and boneless on the damp planks, you don't notice her stepping calmly back into her thick rubber work boots—or the heavy copper busbar wired directly into the puddle creeping toward your bare feet. She blows you a cool, noir kiss from the doorway and whispers that she always settles old debts in full.",
+        "A single flick of the wall disconnect turns the wet boathouse floor into a blinding blue arc, stopping your heart instantly. You're pronounced deceased before the storm clears—cleanly eliminated from Swipah."
+      ]
     }
   }
 };

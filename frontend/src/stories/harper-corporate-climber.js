@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for harper-corporate-climber
+// Bespoke Swipah date recaps for harper-corporate-climber
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Things go sideways the second you sit down in Midtown East and Harper grills you on which Ivy League business school you attended before answering three client Slack pings between breadsticks. When you gently joke about her 65-hour workweek, she pulls up a PowerPoint slide on her iPad outlining her 5-year plan and checks your credit score like a hostile loan officer.",
-        "Somehow you still end up naked in her bed, frantically trying to warm her up by eating her pussy while she keeps one eye on her MacBook. Just as your hard dick is finally sliding inside her, a loud Slack alert chimes for her Tokyo client sync. Harper freezes mid-thrust, gasps in horror, and realizes she just accidentally hit Reply-All with \"Per my previous email\" straight to her CEO.",
-        "Your boner instantly dies faster than a failing startup as Harper leaps off your cock in full corporate panic, frantically calling IT support butt-naked from the bathroom. Left sitting alone on her bed with blue balls and an unread calendar invite for a \"Post-Mortem Debrief,\" you quietly pull on your pants and leave her to explain the typo."
+        "Peeling Harper Sterling's silk blouse off her toned shoulders in her Midtown East high-rise feels like closing the deal of the century. She's straddling your lap on the minimalist sofa, grinding her wet panties over your throbbing cock and whispering dirty promises into your ear.",
+        "Then the electronic door lock beeps and her finance-bro ex—who apparently still holds a spare key fob and a Harvard MBA—strolls straight into the foyer carrying a pair of spin shoes. Instead of kicking him out, Harper grabs a throw pillow to cover her chest and immediately gets sucked into a loud, heated twenty-minute debate with him over Q3 private-equity multiples.",
+        "Sitting there rock-hard in your boxers while two consultants argue over EBITDA projections four feet from your crotch, you quietly scoop up your trousers, slide past the Peloton, and let yourself out into the elevator."
       ],
-      "title": "Per My Previous Orgasm..."
+      "title": "Hostile Takeover on the Sofa at Harper Sterling's"
     },
     "good": {
       "paragraphs": [
-        "Harper actually sends you a Google Calendar invite for Sunday brunch in Midtown East complete with a color-coded agenda, and she only pauses once to swat away a Tokyo client Slack ping before slamming her laptop shut. Impressed by your 800-plus credit score and shameless flirting, she skips the dessert bullet point and drags you three blocks back to her minimalist high-rise apartment.",
-        "In her spotless bedroom, Harper takes control like a senior management consultant running a hostile takeover. She drops to her knees to suck your cock like she's hitting a quarterly KPI, then bends over her desk so you can pound her tight pussy from behind. Her SoulCycle-toned ass slams back onto your hips until you're both dripping sweat, though she briefly squints at her Apple Watch to make sure she's closing her exercise ring.",
-        "You pull out and unload across her lower back right as she cries out through a leg-trembling climax, collapsing together onto crisp white sheets. Even though she immediately checks her phone to clear two notifications and mutters about her 65-hour workweek ahead, Harper grins, slaps your ass, and tells you your performance review earned an enthusiastic Q2 renewal."
+        "9:05 AM text to your best friend: \"Bro, I honestly braced myself for Harper to pull out a slide deck and critique my foreplay KPIs. Instead, those 5:30 AM SoulCycle legs literally almost snapped my pelvis in half—in the best possible way.\"",
+        "\"The second we cleared her Midtown lobby, she pushed me onto her bed, swallowed my cock with terrifying focus until my knees locked up, and then climbed on top with athletic stamina that felt illegal. She rode me hard, grinding her clit against my pelvis at a tempo that made me see God while she gripped my throat and told me not to dare finish early.\"",
+        "\"We went two full rounds before midnight and she still made her Tokyo call at dawn with perfect hair. Ten out of ten, I'm buying a spin bike.\""
       ],
-      "title": "High-Yield Cardio with Harper Sterling!"
+      "title": "SoulCycle Stamina with Harper Sterling"
     },
     "great": {
       "paragraphs": [
-        "At a sleek Midtown East cocktail lounge, Harper clears her final unread Slack notification, locks her phone, and admits you didn't need an Ivy League business school degree to pass her due diligence. She slaps down her Amex Centurion card for the tab and pulls you straight into a town car toward JFK, bragging that her Delta Diamond Medallion upgrade just scored you two private first-class suites.",
-        "Once the Delta One privacy doors slide shut at 35,000 feet, corporate discipline evaporates. Harper unbuttons her silk blouse, straddles your lap in the lie-flat seat, and guides your hard cock deep into her wet pussy. Her tits bounce furiously in your face as she rides your dick with the relentless stamina of a 5:30am SoulCycle zealot, biting her lip so the cabin crew won't hear her filthy moans.",
-        "After you cum deep inside her and return the favor by eating her pussy until her thighs shake like a turbulent landing, Harper curls naked against your chest under the airline duvet. She whispers that you've officially made her 5-year plan, schedules Sunday brunch on your calendar with zero agenda attached, and gives you a slow, filthy morning blowjob before touching down."
+        "Midtown East sunlight blazes through floor-to-ceiling glass onto tangled Egyptian cotton, your leather belt dangling absurdly from the handlebars of Harper's spin bike as you piece backward through a wild, breathless night. It started with first-class champagne cocktails and her heels hooking behind your calves under a white tablecloth.",
+        "By eleven she had you pinned flat on her king mattress, riding your thick cock with relentless, filthy precision until her wet pussy clenched around you in a loud, shuddering climax. Flipping her onto her knees against the panoramic window overlooking Lexington Avenue, you pounded her deep from behind while her palms pressed against the glass and she begged you not to slow down.",
+        "Now she pads back from the espresso machine wearing only your dress shirt, climbs straight back onto your lap, and smirks that she cleared her entire morning calendar for round four."
       ],
-      "title": "Synergy in First Class with Harper!"
+      "title": "Corner-Office Morning After with Harper Sterling"
     },
     "murdered": {
       "paragraphs": [
-        "After surviving a Michelin-starred dinner in Midtown East where Harper silenced every phone notification just for you, she sneaks you past security into her empty 5:30am SoulCycle studio for a private late-night VIP session. She strips down to a lacy thong in the neon dark, climbs onto your lap on the instructor podium, and grinds her slick pussy furiously against your throbbing cock.",
-        "Breathless and begging for it, you lift her onto the handlebars and drive your hard dick deep inside her, your hands gripping her sculpted hips while her tits heave in the mirror. Harper screams out filthy corporate dirty talk about maximizing shareholder pleasure, locking your ankles into the spare spin-bike pedals so you can't pull away as your climax builds to a fever pitch.",
-        "Right as you're about to cum, Harper flashes a cold, dead-eyed smile and checks her Rolex—her Tokyo client sync starts in four minutes, and your non-Ivy League résumé didn't pass the final audit. She yanks the weighted resistance knob to maximum, wraps a Peloton resistance band around your throat, and pedals furiously until the room goes pitch black. Permanently eliminated from Swipah!"
+        "Should have read the fine print on Harper Sterling's Sunday calendar invite before accepting. Everything in her sleek Midtown penthouse feels like a high-roller fantasy—velvety espresso martinis, her toned legs wrapping tight around your waist, and her soaking pussy milking your cock until you collapse breathless against her pillows.",
+        "Only when your fingertips go pins-and-needles numb and your chest tightens do you remember the half-open merger deck you accidentally glanced at on her laptop earlier while she was in the shower. Harper slips effortlessly into a crisp silk robe, smiles coolly over the rim of her untouched glass, and remarks that leaking a twelve-billion-dollar acquisition violates her five-year plan.",
+        "Your lungs lock up before you can even swing your legs off the mattress; she wipes her glass clean, deletes your calendar invite, and calls her private cleanup fixer. You're dead in Midtown East, cleanly eliminated from Swipah."
       ],
-      "title": "Downsized Permanently by Harper!"
+      "title": "Non-Disclosure Fatalities by Harper Sterling"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Red flags start waving the minute Harper slides across the Midtown East booth, already exasperated that you didn't attend an Ivy League business school and interrupting your best story for three client Slack pings. Between sips of gin martinis, she treats dinner like a consulting audit, grading your 5-year plan while bragging nonstop about her Delta Diamond Medallion boarding group.",
-        "Determined to salvage the night, you still follow her home and slide your hand down her sheer panties on the leather sofa. You're two minutes into kissing her neck and slipping a finger into her barely-warm pussy when her laptop chimes for an emergency Tokyo client sync. Harper lunges for the keyboard completely topless—and accidentally clicks Reply-All with \"Per my previous email\" straight to the CEO.",
-        "The mood evaporates instantly as Harper shrieks like a banshee, slamming her thighs shut on your hand to frantically draft an apology memo. Left sitting half-naked on her couch while she hyperventilates about her Amex Centurion perks and ruined career, you hook your bra back up, grab your coat, and block her calendar invites forever."
+        "Group chat debrief over iced coffee: \"Girl, stop laughing—my night with Harper Sterling ended with both of us standing in a freezing Midtown East hallway in matching terrycloth robes holding an empty trash bag.\"",
+        "\"We were literally mid-makeout heading toward her bedroom when her heel caught a clip-in spin shoe, sending her flying into the kitchen counter and dumping a whole glass pitcher of cold brew straight onto her work laptop and my silk dress. Panicking over the spilled coffee, she sprinted into the corridor to grab paper towels from the service closet while I followed—and the heavy fire door clicked shut behind us with zero keys and zero phones.\"",
+        "\"Thirty minutes later the night concierge finally let us back in, by which point Harper was hyperventilating about her inbox and handed me a spare Lululemon tee for my Uber home.\""
       ],
-      "title": "Hostile Takeover Gone Wrong!"
+      "title": "Cold Brew Lockout with Harper Sterling"
     },
     "good": {
       "paragraphs": [
-        "Sure, Harper sent you a formal calendar invite for Sunday brunch in Midtown East with a bulleted agenda attached, and yes, she briefly answered two client Slack pings while ordering mimosas. Still, her immaculate credit score and razor-sharp wit had you soaked under the table, so when she skipped straight to \"Item 4: Back to My Place,\" you practically sprinted into her lobby.",
-        "Inside her minimalist bedroom, Harper fucks like she's trying to beat her personal best in a 5:30am spin class. You press your naked bodies together, sliding your wet pussies against each other in frantic scissoring until your thighs burn and your tits bounce wildly. Harper groans loudly into your neck as she works two fingers deep inside you, pausing just long enough to clear a single buzz on her watch.",
-        "You both come hard within thirty seconds of each other, collapsing in a tangled, giggly heap of damp hair and crumpled linen. Harper immediately leaps up to double-check she didn't hit Reply-All on an email to her CEO, realizes her inbox is pristine, and dives back under the covers to eat you out for a glorious bonus round."
+        "Anyone who sends a Google Calendar invite with a bulleted agenda for first-date cocktails should not be this filthy in bed, yet Harper Sterling proves you gloriously wrong. Dinner starts stiff and corporate, with her checking notifications between sips—until you lean over, slide her phone face-down across the table, and whisper what you'd rather have her hands doing.",
+        "Something sparks instantly behind her sharp eyes. Ten minutes later in her Midtown penthouse, she backs you onto the cashmere rug, peels your trousers down your thighs, and drops her mouth straight onto your wet pussy with ruthless, laser-focused skill.",
+        "Her tongue flicks your clit in fast, relentless circles while two fingers curl deep inside you until your hips buck off the floor and you soak her chin—and when you flip her onto her back to return the favor, that icy executive control shatters into loud, breathless moans."
       ],
-      "title": "Quarterly KPIs Hit with Harper!"
+      "title": "Off-Agenda Filth with Harper Sterling"
     },
     "great": {
       "paragraphs": [
-        "Harper meets you at a dimly lit Midtown East cocktail bar looking devastating in a tailored power suit, zero unread notifications on her phone, and her Amex Centurion card already resting on the bar. She laughs that she usually only dates Ivy League business school types, then admits watching you command the room made her toss her rigid 5-year plan straight out the penthouse window.",
-        "Ten minutes later in her corner hotel suite, you peel off her silk camisole and push her back onto the pillows. Harper gasps as you kiss down her toned SoulCycle abs and bury your face between her thighs, swirling your tongue around her swollen clit until she's grabbing fistfuls of your hair. She returns the favor with relentless, rhythmic fingering and wet, hungry mouthwork that sends you skyrocketing over the edge.",
-        "Sweaty and breathless, you buckle on a sleek black strap-on and slide deep into her soaking pussy while your breasts mash together against the floor-to-ceiling Midtown windows. Harper screams through two consecutive orgasms, collapses panting in your arms, and uses her Delta Diamond Medallion perks to book two first-class tickets to Paris for the weekend—no client Slack pings allowed."
+        "Tearing Harper's tailored blazer off her shoulders in the back of a tinted town car on Friday night accidentally kicks off a forty-hour blackout from reality. Her penthouse door barely locks before she's sliding her fingers deep into your dripping pussy against the foyer mirror, making you come hard before your heels even leave the floor.",
+        "Saturday disappears entirely beneath her plush duvet: she straps on a sleek harness and fucks you deep and tireless with those toned SoulCycle thighs, then lets you bury your face between her legs until she's gripping the headboard and screaming through two back-to-back orgasms. She actually declines her Tokyo sync with one swipe just to pull you back under the covers for naked room-service sushi.",
+        "By Sunday evening your thighs are gloriously sore, her immaculate apartment looks like a hurricane hit it, and neither of you wants to put real clothes back on."
       ],
-      "title": "Unanimous Board Approval with Harper!"
+      "title": "Out-of-Office Weekend with Harper Sterling"
     },
     "murdered": {
       "paragraphs": [
-        "Harper invites you up to the 54th floor of her deserted Midtown East consulting firm after midnight, claiming she cleared her 65-hour workweek schedule just to ravish you on the mahogany boardroom table. Still buzzing from champagne paid for with her Amex Centurion card, you straddle her lap in nothing but heels and let her devour your breasts while she peels off your lace panties.",
-        "Spread wide across the polished glass table, you moan helplessly as Harper buries her face between your thighs, flicking her tongue over your clit with ruthless executive precision. Just as your back arches and your pussy clenches around her fingers, she whispers something chilling about \"cutting redundant dead weight\" from her 5-year plan before reaching under the table for a heavy stainless-steel paper cutter.",
-        "\"Per my previous email,\" Harper purrs coldly, pinning your wrists with terrifying 5:30am SoulCycle core strength while you're mid-orgasm. Before you can scream, she drops the razor-sharp guillotine blade cleanly across your neck, turning the quarterly earnings projections crimson. She tidies her hair, deletes your contact so zero notifications remain, and boards a first-class flight out of JFK. You were tragically eliminated from Swipah!"
+        "\"Help yourself to a silk robe in the walk-in, darling—I'll pop another bottle of Veuve,\" Harper purrs, kissing your flushed shoulder after licking your pussy to a dizzying climax on her king mattress. Still breathless and glowing, you pad naked into her massive cedar-lined closet and slide open a mirrored cabinet looking for a hanger.",
+        "Instead of designer handbags, the hidden shelf holds three encrypted burner phones, a sleek silenced pistol, and a glossy blackmail dossier stamped with the name of a rival managing partner who mysteriously fell off a yacht last month. Your breath catches right as the closet door clicks shut behind you.",
+        "Harper's voice stays silk-smooth as she steps out of the shadows wearing black leather gloves, murmuring that unscheduled audits are always fatal to her career trajectory. One muffled pop echoes inside the cedar walls, and you're dead among the Louboutins—eliminated from Swipah."
       ],
-      "title": "Severance Package from Harper!"
+      "title": "Walk-In Audit by Harper Sterling"
     }
   }
 };

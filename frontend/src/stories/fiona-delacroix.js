@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for fiona-delacroix
+// Bespoke Swipah date recaps for fiona-delacroix
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "You thought impressing Fiona at a hot West Loop bistro would be easy, right up until she caught you holding your butter knife like a caveman and sighed loudly enough to rattle the wine glasses. She followed that by sending her salad back twice to interrogate the chef on biodynamic microgreens.",
-        "Desperate to salvage the night, you suggested heading back to your place for a nightcap. The second you clicked on your kitchen lamp, Fiona recoiled like a vampire, declaring she refused to take her clothes off under cheap fluorescent lighting, and whipped out her spreadsheet to dock you points.",
-        "When you awkwardly tried to initiate makeouts anyway, she pulled a dusty bottle of aged balsamic from her purse, sniffed your cologne in disgust, and calculated the exact tip math to the penny before walking out solo. Your dick never even left your boxer briefs."
+        "★☆☆☆☆ ZERO-CHILL REVIEW — GRADED ON A SPREADSHEET BEFORE MY PANTS EVEN CAME OFF. Brought Fiona Delacroix back to my West Loop apartment after natural wine, and my cock was rock-hard as we kissed furiously against the kitchen counter—until she spotted my overhead kitchen bulbs and hissed about \"soul-crushing fluorescent lighting.\"",
+        "Before I could even flip a dimmer switch, she pulled an iPad out of her tote bag, informed me she rates every partner's apartment ambience and kissing technique on a weighted 100-point rubric, and deducted fourteen points because my olive oil wasn't single-estate.",
+        "Pros: Saved me from wasting a condom. Cons: Getting scored a 62/100 while standing half-naked in my own kitchen completely killed my dick; escorted her straight to the elevator."
       ],
-      "title": "Zero Stars & Blue Balls with Fiona Delacroix!"
+      "title": "One-Star Rubric Fail with Fiona Delacroix"
     },
     "good": {
       "paragraphs": [
-        "Fiona flexed her clout by snagging a prime West Loop corner booth on ten minutes' notice, and you somehow survived discussing orange pet-nat without sneaking a peek at Wikipedia. Feeling victorious and buzzed, you got handsy in the cab back to her mood-lit apartment.",
-        "Ten minutes later, she was bouncing enthusiastically on your hard cock atop her dining table, tits swaying in the candlelight while she talked filthy foodie dirty talk in your ear. Things briefly got comical when she grabbed emergency aged balsamic from her purse mid-session to drizzle on your chest—cold, sticky, and way too tangy.",
-        "You soldiered through the vinegar ambush, flipped her over, and fucked her right into a noisy, satisfying climax before collapsing together. Slightly sticky and smelling faintly like a gourmet salad, you still walked out grinning ear to ear."
+        "Warm orange pet-nat and candlelit West Loop charm set the scene in Fiona's sleek loft—right until she dramatically whips her famous emergency bottle of aged balsamic vinegar out of her purse to fix a takeout salad, drops the slippery glass, and splatters dark syrupy streaks straight across her low-cut white blouse.",
+        "She gasps, curses in French, and yanks the ruined silk over her head—leaving her gorgeous breasts bare and glistening with sweet-tart droplets. Grinning, you step in, pin her against the marble island, and lick the warm balsamic straight off her hardened nipples until she shivers and reaches straight for your zipper.",
+        "Clumsy cleanup melts into filthy, breathless sex: she drops to suck your cock slick, then hops onto the counter wrapping her legs around your waist so you can pound her soaking pussy until you both finish laughing and sticky."
       ],
-      "title": "Sticky Vinegar & Solid Sex with Fiona Delacroix"
+      "title": "Balsamic Spill Cleanup with Fiona Delacroix"
     },
     "great": {
       "paragraphs": [
-        "Fiona treated you like royalty from the jump—scoring an impossible West Loop reservation in ten minutes flat and flirting shamelessly over chilled orange pet-nat. When your hand brushed her inner thigh beneath the tablecloth, she bit her lip and whispered that you were the real main course.",
-        "Back at her candlelit loft, the sharp-tongued critic melted into a total freak. You went down on her until she gripped the headboard begging for more, then buried your cock deep while she rode you wildly, moaning shamelessly until both of you hit a wall-shaking simultaneous climax.",
-        "You slept tangled in silk sheets and woke up to fresh sourdough focaccia she'd already baked for your parents, paired with morning shower sex that put every Michelin restaurant in Chicago to shame. Easily the hottest, classiest ten-out-of-ten hookup of your life."
+        "I expected a pretentious wine lecture from Chicago's sharpest restaurant critic, yet Fiona Delacroix barely lets the front door latch before she's shoving me against the hallway wall and tearing my belt open like she's starving. Her heels kick off onto the hardwood and her lacy dress hits the floor in five seconds flat.",
+        "She sinks to her knees and takes my hard cock deep into her wet, eager mouth with shocking filthiness, then pulls me straight down onto the living room rug to ride me hard and fast until her nails dig crescent moons into my shoulders. Flipping her onto her hands and knees, I fuck her soaking pussy deep through two more breathless rounds until she's crying out without a single pretentious adjective left.",
+        "Afterward she pads into the kitchen naked and hands me warm sourdough focaccia still fragrant from the oven—earning three Michelin stars and a permanent spot in my rotation."
       ],
-      "title": "Tasting Menu of Filth with Fiona Delacroix!"
+      "title": "Three-Star Hallway Ambush with Fiona Delacroix"
     },
     "murdered": {
       "paragraphs": [
-        "A whirlwind night of orange pet-nat and heavy flirting in West Loop escalated quickly back at Fiona's shadowy townhome. Within minutes, your shirt was on the floor, her dress was pooled at her ankles, and she was backing you eagerly toward her stainless-steel prep kitchen.",
-        "\"Let's see how good your technique really is,\" Fiona purred, pushing you back naked onto her butcher-block counter and sliding down between your thighs. Her warm mouth worked absolute magic on your cock until your eyes rolled back and you forgot your own name.",
-        "Right as you reached the edge of bliss, she smiled sweetly, reached for her gleaming Japanese chef's knife block, and whispered, \"Zero stars for posture.\" With terrifying Michelin precision, she filleted your carotid artery like bluefin tuna and logged your murder in her spreadsheet. Eliminated from Swipah!"
+        "Fiona's nails rake down your bare back as she arches off her linen sheets, crying out through a shattering orgasm while your cock buries deep inside her soaking pussy. Everything about tonight—from the secret ten-minute reservation to the wildly hot marathon in her West Loop loft—feels like pure culinary heaven.",
+        "Glowing and spent, you smile as she pads back from the kitchen carrying two tiny spoons of velvety dark-chocolate ganache drizzled with her prized aged balsamic, teasing that you've earned her private off-menu tasting course. The first bite melts like silk on your tongue.",
+        "Thirty seconds later your chest seizes like a vise while Fiona calmly wipes her spoon and updates a hidden column in her dinner-party spreadsheet. \"Brilliant mouthfeel, darling, but you held your butter knife like a barbarian at course two,\" she sighs as your heart stops—dead on her sheets and eliminated from Swipah."
       ],
-      "title": "Filleted to Perfection by Fiona Delacroix..."
+      "title": "The Final Tasting Course: Fiona Delacroix"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Fiona miraculously scored you both a last-minute tasting-menu table in West Loop, which felt romantic until she grilled the waiter for fifteen minutes over whether the garnish microgreens were truly biodynamic. Every time you tried to flirt, she eyed how you held your butter knife with silent, withering disdain.",
-        "Back at your place, hoping wine would loosen her up, you pulled her onto the couch and slipped your hand under her silk blouse. She immediately froze, squinted at your hallway track lighting, and snapped that she refused to get naked anywhere polluted by \"unforgiving fluorescent-adjacent bulbs.\"",
-        "Even after lighting candles, she halted foreplay mid-kiss to whip out her phone and log your apartment's charcuterie board into her spreadsheet rating friends' dinner parties. Bone-dry and thoroughly judged, you handed her coat back and told her to split an Uber with her Excel sheet."
+        "Never take a Michelin critic to a neighborhood bistro if you actually want to get laid afterward—that's the brutal lesson Fiona Delacroix teaches you by 8:30 PM. Things start flirty and electric over crisp orange wine, her knee brushing yours under the linen tablecloth.",
+        "Then the appetizer arrives, and Fiona loudly summons the chef out of the kitchen to interrogate him on whether the microgreens were harvested under a biodynamic lunar cycle. When he politely defends his garnish, she pulls a tiny magnifying loupe from her purse, gasps dramatically, and declares the plate \"an insult to soil\" loud enough for the entire West Loop dining room to go dead silent.",
+        "Burning with secondhand embarrassment while waiters whisper behind the bar, you toss fifty bucks onto the table, whisper that you're suddenly allergic to pretentiousness, and sprint for the L train."
       ],
-      "title": "Audited & Unlaid by Fiona Delacroix!"
+      "title": "Biodynamic Meltdown in West Loop with Fiona Delacroix"
     },
     "good": {
       "paragraphs": [
-        "After Fiona breezed you past a three-month waitlist in West Loop in under ten minutes, you spent dinner geeking out over funky orange pet-nat without googling a single syllable. Tipsy and impressed, you dragged her back to her dimly lit loft, tearing coats off in the foyer.",
-        "Once you got her panties off on the velvet settee, Fiona proved she appreciated fine flavors everywhere—eating you out eagerly between breathless gasps, though she did pause briefly to critique the salinity of your skin like a Michelin dish. You laughed, pulled her face back down, and returned the favor until she arched her back hard.",
-        "She climaxed noisily with your fingers buried deep, then immediately calculated the exact cab fare split for your ride home in under four seconds flat. A little pretentious, maybe, but the oral skills were undeniably top-tier and worth a repeat reservation."
+        "Fiona bypasses the velvet rope at Chicago's hottest tasting-menu spot with one sharp glance, then skips the dining room entirely—pulling you straight into the dim, cedar-lined wine cellar behind the coat check before the sommelier even turns around. \"I'm way hungrier for you than duck confit,\" she murmurs, pressing her hot mouth to yours.",
+        "Between towering racks of rare Burgundy, she hikes your skirt up, drops to her knees on the cool stone floor, and eats your soaking pussy with wicked, focused skill—flicking your clit and curling two fingers deep inside until you have to bite your lip to keep from screaming into the vintage bottles.",
+        "Barely catching your breath, you spin her against a wooden barrel, slide beneath her silk slip, and finger her fast and deep until she comes trembling against your hand—making it back to the host stand flushed and grinning ten minutes later."
       ],
-      "title": "Four-Star Oral & Exact Math with Fiona Delacroix"
+      "title": "Wine Cellar Quickie with Fiona Delacroix"
     },
     "great": {
       "paragraphs": [
-        "From the moment Fiona dropped effortlessly into a West Loop chef's counter without checking her watch, you knew you were in for high-society magic. Over bottles of crisp orange pet-nat, her gaze burned straight through your dress, promising filthier courses back at her candlelit townhouse.",
-        "Behind closed doors, the buttoned-up critic vanished completely. She pushed you onto Egyptian sheets, pressed her bare breasts flush against yours, and worshipped your pussy with slow, gourmet precision before grinding her clit furiously against your thigh until you both screamed through synchronized, shaking climaxes.",
-        "Exhausted and glowing in the morning light, you woke up to the smell of warm homemade sourdough focaccia she'd already baked—plus a fresh batch boxed up for your parents. Incredible wine, earth-shattering lesbian bedroom chemistry, and zero check-splitting awkwardness made it an effortless 10/10."
+        "\"Finish your pet-nat—we're ditching this crowd before I tear your dress off at the bar,\" Fiona whispers, her warm hand sliding shamelessly high up your bare thigh inside a packed West Loop wine lounge. Ten minutes later you're making out furiously in the backseat of a black car, her fingers already slicked inside your soaking panties.",
+        "Stop two is a private rooftop terrace overlooking the glowing Chicago skyline, where you bend her over a cushioned lounge chair and eat her pussy under the stars until her heels kick off and she comes gasping into the night breeze. By 2 AM you're tangled naked in her loft bed.",
+        "She straps on a sleek harness, fucks you deep and relentless until dawn breaks over Lake Michigan, and then feeds you warm sourdough focaccia naked in bed—turning one glass of natural wine into an unforgettable citywide marathon."
       ],
-      "title": "Michelin-Starred Climax with Fiona Delacroix!"
+      "title": "Pet-Nat to Sunrise in West Loop with Fiona Delacroix"
     },
     "murdered": {
       "paragraphs": [
-        "Dinner in West Loop was intoxicating, and by midnight you and Fiona were naked in her candlelit kitchen, breathless from grinding against the marble island after polished bottles of orange pet-nat. Her tongue traced your collarbone while she promised an unforgettable private dessert tasting.",
-        "Sweaty and eager, you sat blindfolded on a velvet stool, parting your thighs as she uncorked something rich and syrupy from her designer purse—her secret bottle of vintage aged balsamic vinegar, drizzled playfully down your breasts and belly for her to lick clean.",
-        "\"Every dish needs proper acidity,\" Fiona murmured darkly, tilting your chin back as she poured an entire gallon of industrial-grade pickling vinegar and crushed glass straight down your throat. Choking on five-star garnish, you slumped over the sourdough starter. Permanently eliminated from Swipah!"
+        "9:30 PM: Two bottles of funky orange wine and shameless flirting in Fiona's West Loop loft lead straight to shedding silk dresses in her kitchen, where her skilled tongue against your nipples already has your knees weak.",
+        "11:15 PM: Naked on her marble island, you're gasping as Fiona eats your pussy with breathtaking intensity—right up until she gets an inspired idea to drizzle flambéed cognac caramel across your stomach for a \"multisensory climax\" using her restaurant-grade kitchen blowtorch.",
+        "11:18 PM: Mid-orgasm, your heel accidentally kicks an open bottle of high-proof artisanal grappa straight into the blue torch flame. The marble counter erupts into a blinding flashover that engulfs the island before either of you can roll clear—leaving you flambéed to a crisp, dead on the tile, and eliminated from Swipah."
       ],
-      "title": "Five-Star Poisoning by Fiona Delacroix..."
+      "title": "Flambéed Mid-Climax: Fiona Delacroix"
     }
   }
 };

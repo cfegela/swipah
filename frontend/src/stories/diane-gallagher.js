@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for diane-gallagher
+// Bespoke Swipah date recaps for diane-gallagher
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a cozy Portland oyster bar evening, you instead spent seventy-five minutes watching Diane Gallagher politely ask the waiter about sodium levels and remind you twice to chew slowly. Every time you slid closer on the barstools, she noticed your posture slouching and tapped your shoulder blade.",
-        "Back at her brick Victorian near the bay, she slipped off her cream cashmere turtleneck and let you kiss down her collarbone while your cock stiffened eagerly against your slacks. Sadly, the instant your hands reached her bra clasp, a neighbor knocked on the porch door needing help reading a discharge prescription.",
-        "Diane calmly wrapped a knitted shawl over her shoulders, handed you a jar of herbal tea for your commute, and walked next door—leaving you aching with blue balls and zero orgasms."
+        "Getting lectured about magnesium deficiency while your cock is literally in someone's hand is a new personal low. Diane Gallagher starts the evening effortlessly sexy, her silver hair catching the candlelight in her Portland cottage as she unbuttons your shirt with warm, confident fingers.",
+        "Right as you peel off her silk blouse and kiss down to her gorgeous breasts, she freezes, narrows her eyes at your pale shins, and announces she cannot proceed until you drink a mug of lukewarm chamomile and take three horse-sized vitamin D3 gelcaps from her nightstand organizer.",
+        "When you laugh and reach for her panties instead, she deadpans that \"inflamed cortisol ruins vascular flow\" and starts quizzing you on your last colonoscopy. Your erection retreats into witness protection and you excuse yourself before dessert."
       ],
-      "title": "Posture-Checked & Blue-Balled by Diane Gallagher!"
+      "title": "Chamomile & Cortisol with Diane Gallagher"
     },
     "good": {
       "paragraphs": [
-        "After chilled Chablis and briny oysters in Portland's Old Port, Diane brought you back to her warm coastal house and kissed you with slow, intoxicating tenderness before the front door even clicked shut. She guided you onto the sofa, knelt gracefully, and wrapped her warm lips around your hard cock.",
-        "Once you were slick and trembling, she led you into her sunlit bedroom, stretched back across cool cotton sheets, and pulled you straight inside her wet pussy. Her silver-blonde hair fanned over the pillow as you fucked her steadily while kissing her neck and soft breasts.",
-        "Minor snag: right as you came deep inside her, her bedside humidifier hissed loudly and startled you mid-breath. Still, a deeply warm, unhurried B+ evening."
+        "Diane skips the lobster shack line altogether, tugging you by the belt loop into the dim cedar boathouse behind the pier before you've even ordered a drink. \"I've waited all week to get my hands on you,\" she whispers, her dry humor melting into pure heat as she drops to her knees on a folded sailcloth.",
+        "She unzips you and takes your cock into her warm, eager mouth with unhurried, wicked skill—one hand stroking your base while her eyes hold yours in the amber harbor light. Barely holding back, you haul her up, hike her wool skirt over her curves, and press her against the weathered wooden wall.",
+        "You slide straight into her soaking pussy and fuck her hard and fast while waves slap the pilings below, muffling her breathless gasps with deep kisses until you both come shaking in the salt-scented dark."
       ],
-      "title": "Old Port Warmth with Diane Gallagher!"
+      "title": "Boathouse Quickie with Diane Gallagher"
     },
     "great": {
       "paragraphs": [
-        "Diane took the whole sunny Saturday off along the rocky Maine coast, sharing sea-breeze laughs on the granite ledges before pulling you back to her cedar cottage and stripping naked before 4 PM. Her natural 55-year-old body was soft, warm, and wonderfully uninhibited under your hands.",
-        "You settled between her thighs and licked her soaked pussy slowly until her hips lifted and she sighed your name breathless. Sliding your thick cock deep inside her, you fucked her in long, unhurried strokes while gripping her hips and watching her blue eyes stay locked on yours.",
-        "Climbing on top at dusk, she rolled her hips smoothly until she climaxed trembling around your shaft, pulling a massive orgasm deep inside her. Afterward you sipped wine on the porch listening to distant harbor bells."
+        "AUDIO MESSAGE (09:45 AM): \"Dude, stop everything—Diane Gallagher just ruined every other woman in Maine for me. We started with fresh oysters on the Old Port wharf where she kept sliding her bare calf against mine under the table until I was half-hard over my chowder.\"",
+        "\"By ten we were making out like teenagers in the back booth of a smoky jazz bar, her hand right down my trousers stroking my cock under her coat. Then we drove out to her coastal cottage and she rode me in front of the fireplace until her silver hair fell loose and she came screaming my name.\"",
+        "\"We didn't even sleep—round three happened in her clawfoot tub at sunrise with hot coffee waiting on the stool. I am officially obsessed with this woman.\""
       ],
-      "title": "Maine Coast Sunset Bliss with Diane Gallagher!"
+      "title": "Oysters to Sunrise with Diane Gallagher"
     },
     "murdered": {
       "paragraphs": [
-        "After a quiet candlelit dinner in Portland, Diane led you upstairs to her spotless sunroom bedroom and poured two glasses of herbal-infused port. Sitting astride your thighs naked in warm lamplight, she stroked your hard cock breathless before sinking slowly down onto your shaft.",
-        "Moving her hips in gentle, hypnotic circles, she brought you racing toward climax. Right before finishing, you foolishly joked that nurse practitioners basically just hand out pamphlets while real doctors do the medicine.",
-        "Diane smiled warmly without breaking rhythm, reached smoothly into her bedside nursing satchel, and pressed a pre-drawn syringe of concentrated potassium chloride straight into your carotid while kissing your cheek softly. Permanently eliminated from Swipah!"
+        "PORTLAND CORONER INCIDENT REPORT #882: Responding officers discovered the victim unclothed in the master bedroom of Diane Gallagher's coastal residence following what evidence confirms was an enthusiastic, consensual hookup involving oysters, wine, and vigorous sexual activity.",
+        "According to Gallagher's tearful statement, the victim was mid-thrust on top of her when she attempted to demonstrate a \"vintage maritime pulley swing\" she had rigged from an antique brass chandelier hook to \"improve pelvic alignment.\"",
+        "At peak momentum, the century-old ceiling joist splintered, dropping an eighty-pound cast-iron ship's lantern directly onto the back of the victim's skull. Subject was pronounced deceased at the scene and eliminated from Swipah."
       ],
-      "title": "Quietly Discharged by Diane Gallagher..."
+      "title": "Coroner Report #882: Maritime Swing with Diane Gallagher"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You dressed up for a romantic Old Port evening, only for Diane Gallagher to spend an hour asking about your family medical history and lecturing you on sunscreen SPF. Every flirty compliment earned only a gentle clinical nod.",
-        "At her brick Victorian later, she finally pulled you close in the hallway, kissing your neck softly while your fingers slipped beneath her cashmere sweater. Just as she sighed and your hand dipped inside her slacks, a panicked friend called needing urgent triage advice.",
-        "Diane stepped gently back, pressed a packet of chamomile tea into your palm, and retreated to her study phone, leaving you completely unsatisfied with zero orgasms delivered."
+        "\"Excuse me, Brenda—is that your husband's second cousin sneaking out of the raw bar?\" Diane calls out across the packed Portland waterfront patio, completely abandoning your hand mid-flirt. Before you can blink, she is marching between tables like a silver-haired sheriff.",
+        "Within three minutes she has somehow roped four off-duty nurses from Maine Medical Center into a loud, chaotic ambush over a decade-old hospital gossip feud, pointing dramatically while a waiter tries to dodge around her with a tray of steamers.",
+        "Every single diner is staring straight at your table as Diane returns triumphantly to tell you nobody sneaks anything past southern Maine nursing staff. You leave cash for your drink, mumble about an early ferry, and flee before she starts networking your exes."
       ],
-      "title": "Triage-Blocked by Diane Gallagher!"
+      "title": "Waterfront Gossip Ambush with Diane Gallagher"
     },
     "good": {
       "paragraphs": [
-        "After chilled wine and oysters along Portland's waterfront, Diane led you into her cozy bedroom and kissed you slowly until your knees weakened. She peeled off her cream turtleneck, guided your mouth onto her soft breasts, and rocked warmly against your thigh.",
-        "Sliding her trousers down, you settled between her thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped and came shuddering against your mouth. Then she pulled you flush beneath her and returned the favor with patient, expert care.",
-        "Small flaw: halfway through your climax, her tabby cat leaped onto the dresser and knocked down a glass bottle of lavender oil. Still, a tender, deeply satisfying B+ night."
+        "MORNING TEXT THREAD (11:10 AM): \"Ladies, I went over to Diane's place expecting polite wine and a quiet sunset, and instead I spent four hours melting into her mattress. That woman's patience is a superpower.\"",
+        "\"We curled up on her window seat watching fog roll over Casco Bay while she teased my neck and slid her warm, steady hands under my sweater until my nipples were aching. When she finally eased me onto the rug and parted my thighs, her tongue was so slow and focused I came twice before she even used her fingers.\"",
+        "\"Then I flipped her onto the pillows, ate her soaking pussy until her silver hair was damp with sweat, and fell asleep wrapped around her listening to the harbor foghorn. Ten out of ten, booking next weekend already.\""
       ],
-      "title": "Coastal Tenderness with Diane Gallagher!"
+      "title": "Casco Bay Slow Burn with Diane Gallagher"
     },
     "great": {
       "paragraphs": [
-        "Diane booked a quiet seaside cottage north of Portland where ocean mist drifted past the porch all weekend. Stripping out of your damp linen shirts after a shoreline walk, she kissed down your collarbone, breasts, and belly with unhurried reverence.",
-        "She parted your thighs and ate your pussy out deeply until your back bowed off the quilt and you came gasping into her hair. Reversing positions, you worshipped her soft 55-year-old body from neck to clit, licking and fingering her relentlessly until she climaxed twice in breathless waves.",
-        "You slept curled together under down blankets with Atlantic waves humming outside."
+        "You never knew how badly you wanted to be bossed around by a calm, sensual older woman until Diane Gallagher gently fixes your posture in her foyer—and then pushes you firmly back against her bedroom wall. \"You've been tense all week,\" she murmurs, kissing your throat while unbuttoning your jeans with clinical precision.",
+        "She straps on a sleek silicone harness over her silk robe, guides you onto your hands and knees across the thick quilt, and takes her time opening you up with warm oil and two curling fingers until you're dripping and begging. When she finally slides deep inside your pussy, her steady, commanding rhythm wrecks your composure completely.",
+        "Every time you arch back, she grips your hips harder and talks you through three shaking, breathless orgasms—turning a quiet Maine nurse practitioner into the hottest dominant fantasy you've ever lived."
       ],
-      "title": "Atlantic Mist Bliss with Diane Gallagher!"
+      "title": "Commanding Touch with Diane Gallagher"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a cozy Portland oyster bar, Diane invited you into her spotless sunlit sunroom for one last herbal nightcap. Pushing you softly onto a wicker daybed, she unbuttoned your blouse and traced her warm tongue down between your thighs until your breath hitched.",
-        "Just as her mouth brought you hovering right at the crest of release, you carelessly joked that oncology NPs mostly just read lab charts doctors already signed.",
-        "Diane stopped dead, wiped her mouth calmly, and pressed an ether-soaked surgical gauze pad tightly across your nose and mouth while holding your wrists down with practiced clinical strength. Permanently eliminated from Swipah!"
+        "Diane's warm mouth is buried between your thighs on her linen sheets, her fingers curling deep inside your pussy while you gasp and tangle your hands in her silver hair. You're riding the edge of an incredible orgasm when your smartwatch buzzes loudly on the nightstand with a text from your chiropractor.",
+        "Diane freezes mid-flick, glances at the glowing screen, and her calm warmth curdles into icy fury. \"You let a spinal cracker touch you after I corrected your posture on the wharf?\" she whispers, her smile vanishing completely as she slides off the mattress.",
+        "Before you can sit up and explain, she pulls a vintage brass stethoscope from her coat pocket, whips the braided tubing tight around your throat from behind, and calmly murmurs that poor alignment is a fatal condition. Your vision fades to black—dead on her quilts and eliminated from Swipah."
       ],
-      "title": "Sedated Forever by Diane Gallagher..."
+      "title": "Fatal Posture Check: Diane Gallagher"
     }
   }
 };

@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for jolene-mercer
+// Bespoke Swipah date recaps for jolene-mercer
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Expecting a cozy sunset trail ride outside Bozeman, you instead spent two dusty hours following Jolene Mercer around a horse barn while she critiqued your boot heels and lectured you on quarter-horse hock conformation. When you tried sliding an arm around her waist beside the tack room, she stepped back to inspect a frayed cinch strap.",
-        "Back at her cedar ranch house, things briefly heated up when she peeled off her chambray snap shirt and stood in a rust bikini top with her sun-freckled chest pressed close to yours. Just as your hands slipped inside her denim shorts and your cock stiffened against her hip, a barn motion sensor pinged her phone about a loose gate latch.",
-        "Jolene pulled her cowboy hat back on, shoved a pair of leather work gloves into your chest, and marched outside to fix the paddock fence. Left aching with blue balls, zero orgasms, and horsehair stuck to your jeans, you drove back into town empty-handed."
+        "Warm cinnamon peach cobbler and rye whiskey scent the air on Jolene Mercer's Bozeman porch as the sun dips behind the Bridgers. She's straddling your lap on the porch swing, her sun-freckled thighs gripping your hips while she grinds her denim against your aching cock.",
+        "Just as she unbuttons your fly and reaches inside your boxers with a wicked grin, a frantic neigh rips from the barn—followed by a 1,100-pound quarter horse mare trotting straight through the unlatched pasture gate and shoving her wet muzzle directly between your faces.",
+        "Jolene's trainer instincts snap on instantly: she hops off your lap, grabs a lead rope, and spends the next two hours walking a colicky mare in circles around the paddock while you sit alone on the swing with hay chaff in your boxers."
       ],
-      "title": "Outridden & Blue-Balled by Jolene Mercer!"
+      "title": "Outranked by a Mare with Jolene Mercer"
     },
     "good": {
       "paragraphs": [
-        "After sharing whiskey gingers at a timber Bozeman roadhouse, Jolene led you back to her ranch bunkhouse and wasted zero time unbuckling your belt before the screen door even slapped shut. She pushed you onto the quilted bedspread, dropped to her knees in her faded Levi's, and took your hard cock straight down her warm, eager throat.",
-        "Once you were slick and throbbing, she stripped down, tossed her tan Stetson onto the bedpost, and climbed astride your lap. She sank onto your dick with a breathy laugh, rolling her hips in steady, riding-rhythm circles while your hands gripped her strong thighs and squeezed her firm, sun-kissed breasts.",
-        "Small hitch: right as you buried yourself deep and came hard inside her, a curious barn cat leaped onto the windowsill and knocked over an empty tin mug. Still, a rowdy, satisfying B+ tumble—followed by cold beers on the porch swing."
+        "Best rainy afternoon of your entire year—and it didn't even leave Jolene's creaky Bozeman living room. With mountain thunder rolling outside, she poured two neat whiskeys, kicked off her dusty boots, and teased you over a slow game of cribbage until her bare foot slipped right up your thigh.",
+        "No rush, no games: she straddled your waist on the worn wool rug, peeled her flannel off to let you suck her freckled breasts, and slowly lowered her dripping pussy down onto your hard cock. Her strong rider's thighs moved in deep, deliberate circles that had you gripping her waist and groaning into her neck.",
+        "Rolling her onto her back, you slid deep inside her slick heat and matched her unhurried rhythm until she arched hard, clamping tight around your shaft in a long, shuddering climax that left you both glowing."
       ],
-      "title": "Bunkhouse Saddle Time with Jolene Mercer!"
+      "title": "Rainy-Day Rhythm with Jolene Mercer"
     },
     "great": {
       "paragraphs": [
-        "Jolene saddled two quiet mares for a golden-hour ride up to a secluded Bridger creek clearing, where she tied the reins and stripped out of her denim shorts right beside the rushing water. Her sun-freckled skin glowed amber in the late light as she pulled you down onto a thick wool saddle blanket.",
-        "You started between her strong thighs, licking her wet pussy slowly until her hips bucked and her fingers tangled hard in your hair. Then you flipped her onto her knees, lined up your thick cock at her soaked entrance, and fucked her from behind with deep, slapping strokes while holding onto her hips as she moaned against the blanket.",
-        "Rolling onto your backs at twilight, Jolene straddled your chest first to ride your tongue, then slid straight down onto your shaft and bounced until you unloaded deep inside her and she shuddered through a breathless climax. You rode back under a canopy of Montana stars, thoroughly spent and grinning ear to ear."
+        "Coiling a soft cotton lasso around your wrists before you even finish your porch beer, Jolene flashes that warm Gallatin County grin and tugs you straight into her loft bedroom. \"Let's see how well you take direction, cowboy,\" she murmurs, pushing you flat onto the quilt.",
+        "Tied loose enough to squirm but tight enough to feel completely owned, you watch her peel off her jeans and lower her wet pussy right onto your mouth. You eat her greedily until she's breathless and soaked, then she slides down your chest, strokes your throbbing cock, and rides you with fierce, commanding control—bouncing hard on your shaft while holding the rope taut above your head.",
+        "Untying you for round two, she begs you to flip her over and fuck her from behind, gripping the iron headboard as you pound deep into her until she screams your name and collapses laughing into your arms."
       ],
-      "title": "Bridger Creek Sunset Bliss with Jolene Mercer!"
+      "title": "Roped In & Wrecked by Jolene Mercer"
     },
     "murdered": {
       "paragraphs": [
-        "After a wild round of shots at a Bozeman honky-tonk, Jolene drove you out to a remote winter hay barn miles from the main ranch road. She kicked the heavy timber door shut, pushed you onto a stack of sweet-smelling timothy bales, and straddled your thighs naked except for her scuffed leather boots.",
-        "Her warm mouth teased your hard cock breathless before she sank onto your shaft and rode you with fierce, rhythmic intensity, her honey-blonde braid whipping against her collarbone. Right as you gasped close to finishing, you carelessly joked that wild mustangs were basically overpriced lawnmowers.",
-        "Jolene's smile vanished instantly. Before you could pull out, she whipped a braided nylon lariat around your wrists, cinched a hog-tie hitch in two seconds flat, and kicked the hay-loft release latch above you—burying you under two tons of suffocating compressed alfalfa bales. Permanently eliminated from Swipah!"
+        "7:45 PM: Cold beers on Jolene's porch swing, her sun-freckled laugh warming you up faster than the whiskey as she leans in and murmurs what she wants to do to your cock once the sun drops. 9:30 PM: Naked in her barn loft, she sinks her wet pussy onto your shaft and rides you so hard the hayloft rafters groan.",
+        "11:10 PM: Lying tangled in her flannel sheets, you casually let slip that you're thinking of buying a weekend condo from the out-of-state developer currently trying to pave over the Bridger creek trail behind her ranch. The warmth drains from her eyes in a heartbeat.",
+        "12:02 AM: Jolene calmly smiles, pours you one last nightcap laced with equine sedative, and drags your limp body into the middle of her stallion paddock right before opening the chute. By dawn you're trampled flat—officially dead and eliminated from Swipah."
       ],
-      "title": "Hay-Bale Hogtie by Jolene Mercer..."
+      "title": "Wrong Creek to Pave with Jolene Mercer"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You laced up your nicest boots hoping for a romantic evening in Bozeman, only for Jolene Mercer to treat the whole date like an unpaid ranch-hand orientation. While you stood shivering beside the corral, she spent forty minutes explaining why city girls never coil a lead rope properly.",
-        "Inside her warm mudroom, she finally softened, pressing her sun-freckled chest against yours and kissing your neck while your fingers slid past the waistband of her cutoff denim shorts. Just as she gasped against your mouth and your tongue teased her wet clit, her ranch radio crackled about a wandering yearling.",
-        "Jolene zipped up her Wranglers, handed you a thermos of lukewarm black coffee, and vanished toward the lower pasture in her pickup, leaving you completely unsatisfied and stranded on her porch steps with zero orgasms delivered."
+        "Dragging you giggling toward the cold Bridger creek behind her barn, Jolene unbuttons her denim shirt and kisses you breathless under the cottonwoods, her hands sliding under your waistband to cup your ass.",
+        "You step back to kick off your jeans—and plant your bare heel squarely into a hidden yellowjacket nest tucked under a rotten fence post. Within five seconds, both of you are sprinting half-naked across the gravel pasture slapping furiously at your thighs while screaming like banshees.",
+        "The evening ends under fluorescent lights at Bozeman urgent care with ice packs strapped to your ass cheeks and Jolene sheepishly feeding you Benadryl out of a paper cup."
       ],
-      "title": "Pasture-Ditched by Jolene Mercer!"
+      "title": "Yellowjacket Ambush with Jolene Mercer"
     },
     "good": {
       "paragraphs": [
-        "After two cold beers on a Bozeman saloon patio, Jolene pulled you into the back of her crew-cab pickup parked behind the ranch barn and kissed you until your lips bruised. She peeled off her chambray shirt, guided your hand inside her damp bikini top, and moaned softly as you sucked on her warm nipples.",
-        "Sliding her cutoff shorts down her strong thighs, you pressed two fingers deep inside her slick pussy while your thumb worked steady circles over her clit. Jolene arched off the bench seat, grinding down on your hand until she came trembling against your palm, then spun you around to return the favor with her eager tongue.",
-        "Only drawback: halfway through her making you climax against her mouth, your elbow hit the truck horn and spooked two horses in the paddock outside. Even so, a gritty, hot B+ hookup—wrapped up with shared jerky and laughter."
+        "FIVE-STAR SWIPAH REVIEW — \"Thought her obsession with rope knots and horse trailers was going to be a total quirk-overload. Turns out strong ranch hands are a gift from heaven.\"",
+        "\"After warm peach cobbler on the porch, Jolene lifted me right onto her kitchen table like I weighed nothing, parted my thighs, and worked my wet pussy with two confident fingers and a tongue that never once lost rhythm. Her grip strength alone had me clamping around her face and shaking through two climaxes before we even reached the bedroom.\"",
+        "\"Returned the favor between her freckled thighs on her quilt until she was moaning into my hair and pulling me up for a messy, breathless kiss. Zero pretense, elite stamina—already booked a second date.\""
       ],
-      "title": "Pickup Bench Quickie with Jolene Mercer!"
+      "title": "Five-Star Ranch Hands with Jolene Mercer"
     },
     "great": {
       "paragraphs": [
-        "Jolene took you to a private timber cabin overlooking a secluded Bridger mountain creek, where a roaring woodstove warmed the room while dusk settled outside. Before your boots were even unlaced, she pulled your shirt over your head and pressed your naked bodies flush together on a thick wool rug.",
-        "She went straight down between your thighs, lapping at your soaked pussy with slow, teasing strokes before slipping two fingers inside and curling them until your back arched off the floor. Returning the favor, you pinned her strong ranch-girl legs open and ate her out relentlessly until she grabbed your hair and came crying out.",
-        "Later, strapped up beside the glowing stove, you fucked each other breathless in slow, deep strokes until both of your legs shook and sweat slicked your chests. You fell asleep tangled under a quilt with Montana pine wind humming outside."
+        "9:15 AM: You wake up wrapped in Jolene's oversized flannel on a sun-splashed Bozeman quilt, your thighs pleasantly aching and a suspicious trail of clothes stretching all the way from the porch door. Piece by piece, last night rushes back in glorious technicolor.",
+        "10:30 PM (flashback): Three whiskeys in, she had backed you against her barn wall, slid her tongue down your throat, and fingered your soaking pussy until your knees gave out. 1:15 AM: Upstairs in her bed, she buckled on a sleek harness, pinned your wrists gently to the pillows, and drove deep inside you with steady, bruising thrusts that wrung three breathless orgasms straight out of your chest.",
+        "10:00 AM: Jolene pads back in naked holding two mugs of black coffee and leftover cobbler, kissing your shoulder and asking if your legs can handle one more round before she feeds the horses."
       ],
-      "title": "Timber Cabin Firelight with Jolene Mercer!"
+      "title": "Sun-Splashed Morning After with Jolene Mercer"
     },
     "murdered": {
       "paragraphs": [
-        "After sharing smoky bourbon at a lonely Bozeman roadhouse, Jolene led you into her darkened horse trailer to show off a custom tack setup. Once inside, she slid the heavy steel latch shut, pushed you against the padded divider, and kissed you fiercely while her hands cupped your bare breasts.",
-        "Dropping to her knees on the rubber floor mats, she parted your thighs and licked your pussy until your knees buckled and you clung to the trailer bars. Right as you gasped on the edge of climax, you joked that quarter horses look basically the same as any suburban trail pony.",
-        "Jolene went dead silent, stood up smoothly, and snapped a heavy steel halter lead around your ankles before slipping out the side escape door. She hit the electric trailer jack, dropped the ramp lock, and left the rig parked in a freezing Bridger canyon wash with zero cell signal. Permanently eliminated from Swipah!"
+        "Any sane person would have wondered why a working ranch woman picked a secluded Bridger canyon trailhead for a midnight whiskey picnic—but Jolene's warm laugh and eager hands made it impossible to think straight.",
+        "She spread a wool blanket beneath the pines, kissed you breathless, and ate your pussy with slow, devastating skill until you were trembling, flushed, and completely off your guard. Only when she reached into her saddlebag for 'another blanket' did you hear the metallic click of a steel tether.",
+        "Turns out you weren't a date—you were the exact lookalike she needed to stage a clean disappearance out of her ex-partner's land lawsuit. One swift strike with a heavy stirrup iron ends the night for good; you're left deceased in the canyon brush and eliminated from Swipah."
       ],
-      "title": "Canyon-Locked by Jolene Mercer..."
+      "title": "Canyon Double-Cross by Jolene Mercer"
     }
   }
 };

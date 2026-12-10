@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for simone-laurent
+// Bespoke Swipah date recaps for simone-laurent
 export default {
   "straight": {
     "bad": {
+      "title": "Gait-Critiqued by the Lake with Simone Laurent",
       "paragraphs": [
-        "Hoping for a cozy North Loop wine date in Minneapolis, you instead watched Simone Laurent spend forty-five minutes assessing your ankle dorsiflexion while standing beside the bistro bar. Whenever you tried sliding closer, she tapped your lower spine and reminded you to engage your glute medius.",
-        "Back at her loft, she pulled off her cream boat-neck sweater and let you kiss down her warm caramel neck while your cock stiffened eagerly against your jeans. Sadly, the instant your hands gripped her waist, a marathon client texted about an acute Achilles pop.",
-        "Simone grabbed her rehab foam roller, handed you an elastic resistance band for your tight calves, and hurried out to meet her patient—leaving you with raging blue balls and zero orgasms."
-      ],
-      "title": "Foam-Rolled & Blue-Balled by Simone Laurent!"
+        "North Loop Pinot Noir and crisp Minnesota breeze wrap around Simone's candlelit townhouse patio as she guides your hand under her silk blouse, her silver-streaked curls brushing your cheek while your cock swells hard in your jeans. You're five seconds from carrying her upstairs when her next-door neighbor, an overly enthusiastic marathon runner named Brad, vaults the cedar fence in neon spandex asking Simone to check his 'weird hamstring twinge.'",
+        "Instead of shooing him away, Simone's orthopedic therapist instincts kick into overdrive—she drags a lacrosse ball onto the patio table, makes Brad lie face-down right between your wine glasses, and spends forty-five minutes digging her elbows into his glutes while narrating his pelvic tilt in clinical detail.",
+        "Watching your hot date knead another man's sweaty ass in fluorescent shorts completely murders your erection, so you quietly down the rest of your Pinot and slip out the side gate."
+      ]
     },
     "good": {
+      "title": "Magic Hands After Midnight with Simone Laurent",
       "paragraphs": [
-        "After crisp Pinot Noir at a North Loop bistro, Simone brought you back to her warm loft and skipped straight past small talk. Pushing you onto her sofa, she dropped gracefully to her knees and wrapped her warm mouth around your hard cock with expert rhythm.",
-        "Once you were slick and desperate, she stripped naked, climbed astride your lap, and sank smoothly down onto your shaft. Holding onto her fit 49-year-old waist and kissing her silver-streaked curls, you thrust upward into her wet pussy while her strong hips rolled hard against you.",
-        "Minor snag: right as you finished deep inside her, your foot knocked over a stack of anatomy textbooks beside the couch. Still, an athletic, deeply satisfying B+ night."
-      ],
-      "title": "Deep-Tissue Release with Simone Laurent!"
+        "Audio message sent to your best friend at 9:15 AM: \"Dude, remember when I laughed at Simone for packing a lacrosse ball in her purse? Never mocking a physical therapist again in my life.\"",
+        "\"After wine by Lake Harriet, she noticed my lower back was tight, told me to strip naked face-down on her bed, and worked my hips with these insanely strong, soothing hands until I was half-drugged with pleasure. Then she slid her palms down to stroke my hard cock from behind, flipped me over, and sucked me so slow and deep I nearly blacked out.\"",
+        "\"When she climbed on top and lowered her wet pussy onto my dick, she knew the exact angle to grind her clit against me until we both came screaming. Best hands in Minneapolis, hands down.\""
+      ]
     },
     "great": {
+      "title": "Lake Harriet Morning-After with Simone Laurent",
       "paragraphs": [
-        "Simone spent Saturday afternoon paddleboarding Lake Harriet with you in her coral tank top before towing you back to her sunlit cedar bedroom before sunset. Stripping naked with effortless confidence, she pressed your mouth straight onto her warm breasts.",
-        "You settled between her strong thighs and licked her dripping pussy deeply until her hips lifted off the quilt begging for your cock. Sliding deep inside her, you fucked her in long, rhythmic strokes while holding her wrists pinned and watching her warm brown eyes stay locked on yours.",
-        "Climbing astride you to finish, she ground her hips smoothly until she clenched tight around your shaft in a breathless climax, pulling a huge orgasm deep inside her. Afterward you drank cold Pinot on the porch."
-      ],
-      "title": "Lake Harriet Sunset Bliss with Simone Laurent!"
+        "Sunlight pours across Simone's Minneapolis bedroom as you wake up gloriously sore, piecing together how a single glass of North Loop Pinot Noir turned into the wildest marathon of your year. Your jeans are draped over a paddleboard oar in the hallway, and Simone's naked, athletic leg is still hooked possessively over your hips.",
+        "Flashes of last night hit like lightning: her bending you back over her velvet armchair to swallow your cock to the root, then straddling your face so you could eat her dripping pussy until her silver-streaked curls spilled across your belly and she came hard against your tongue. You remember flipping her onto all fours on the mattress, sinking your dick deep inside her, and thrusting at a breathless pace until she clawed the sheets and begged for more.",
+        "She stirs awake with a wicked, sleepy smile, stretches her toned body against yours, and murmurs that if you survive a cold plunge in Lake Harriet, she'll reward you with round four before lunch."
+      ]
     },
     "murdered": {
+      "title": "Cold Plunge Noir by Simone Laurent",
       "paragraphs": [
-        "After late wine in Minneapolis, Simone unlocked her quiet neighborhood PT clinic after hours to give you a private deep-tissue massage on the padded traction table. Naked from the waist down, she stroked your hard cock breathless before sinking slowly onto your shaft.",
-        "Moving her hips in hypnotic circles with warm eyes locked onto yours, she brought you racing toward climax. Right before finishing, you foolishly chuckled that physical therapists mostly just watch people stretch with rubber bands.",
-        "Simone stopped moving instantly. Reaching smoothly down to the motorized cervical-traction harness beside your head, she buckled the padded leather chin-and-neck strap tight while you were still inside her and cranked the electric tension dial straight past maximum. Permanently eliminated from Swipah!"
-      ],
-      "title": "Traction-Snapped by Simone Laurent..."
+        "\"You have the most symmetrical spine I've seen all year,\" Simone purrs over dark Pinot Noir at a shadowy North Loop wine bar, her manicured thumb tracing the base of your neck like a collector admiring a rare artifact. Back at her secluded lakefront home, she peels your clothes off with unhurried elegance and rides your throbbing cock so deeply you forget to ask why the doors have outside deadbolts.",
+        "Drenched and boneless afterward, you take a long swallow from the herbal 'muscle-recovery' tonic she hands you on the dock, watching the icy black ripples of Lake Harriet lap against the cedar planks. Seconds later, your muscles lock into total paralysis while your mind stays terrifyingly awake.",
+        "Simone kisses your frozen cheek with a calm, clinical smile and gently rolls your paralyzed body off the pier into the freezing dark water—closing her sleek little trap without a single bruise. You're dead beneath the lake before dawn, officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Wardrobe Malfunction on Lake Harriet with Simone Laurent",
       "paragraphs": [
-        "You dressed up for a relaxing Minneapolis wine evening, only for Simone Laurent to spend an hour evaluating your hip alignment and lecturing you on barefoot running shoes. Every flirty touch on her arm triggered a hamstring stretch demonstration.",
-        "Inside her loft later, she finally pulled you close by the hallway mirror, kissing your neck while your fingers slipped beneath her cream sweater. Just as she sighed against your mouth and your hand dipped inside her slacks, her clinic partner called about an early-morning post-op consult.",
-        "Simone slipped on her teal clinic polo, pressed a lacrosse ball into your palm for your shoulders, and headed off to bed early, leaving you completely unsatisfied with zero orgasms delivered."
-      ],
-      "title": "Gait-Blocked by Simone Laurent!"
+        "Voice memo to your group chat, 10:40 PM: \"Girls, please send dry sweatpants and a new identity. My date with Simone just ended in an actual maritime disaster.\"",
+        "\"We had the hottest sunset picnic by Lake Harriet—her fingers literally grazing my inner thigh under the blanket—when she talked me into a quick twilight paddleboard glide before heading to her bedroom. I stood up to kiss her on the water, my wrap skirt snagged on her ankle leash, and I plunged headfirst into fifty-degree lake water while my skirt floated away like a tragic jellyfish.\"",
+        "\"I crawled back onto the dock shivering in wet lace underwear with seaweed in my hair while a family of joggers stared. We called it off right there—my clit is still frozen solid.\""
+      ]
     },
     "good": {
+      "title": "Tight Hip Flexor, Filthy Release with Simone Laurent",
       "paragraphs": [
-        "After two glasses of Pinot Noir in Minneapolis, Simone brought you back to her loft and kissed you breathless before the deadbolt even clicked. She peeled off her sweater, guided your mouth onto her warm golden breasts, and rocked her fit hips steadily against your thigh.",
-        "Sliding her jeans down, you settled between her strong thighs and licked her wet clit slowly while curling two fingers deep inside her until she gasped and came trembling against your face. Then she flipped you cleanly beneath her and returned the favor with magic hands.",
-        "Small flaw: halfway through your climax, a neighbor's dog barked loudly in the courtyard below. Still, an earthy, deeply hot B+ night."
-      ],
-      "title": "North Loop Tenderness with Simone Laurent!"
+        "\"Your left hip is rotating inward—honestly, it's painful to watch,\" Simone blurts out five minutes into your Minneapolis patio date, making you blink and wonder if you accidentally booked a clinic appointment. The banter starts prickly and competitive until you shoot back a wicked grin and challenge her to fix it herself.",
+        "Half an hour later in her warm, wine-scented bedroom, all that crisp clinical authority melts into pure, slow-burning filth. She eases your jeans down, presses her strong thumbs into the hollows of your hips to spread your thighs wide, and lowers her mouth straight onto your swollen clit—licking with steady, hypnotic mastery until you're arching off the duvet and gasping her name.",
+        "Curving two confident fingers deep inside your dripping pussy, she brings you to a loud, shivering climax, then pulls you up to grind her slick heat against yours until you both shudder together."
+      ]
     },
     "great": {
+      "title": "Forty-Eight Hours of Pinot and Pleasure with Simone Laurent",
       "paragraphs": [
-        "Simone cleared her whole Sunday around Lake Harriet, paddling together in the afternoon sun before pulling you straight into her warm bed as dusk settled. Naked on cool cotton sheets, she kissed every inch down your neck, breasts, and belly with unhurried reverence.",
-        "She parted your thighs and ate your pussy out deeply until your back bowed off the mattress and you came gasping into the pillows. Reversing roles, you worshipped her athletic 49-year-old body from neck to clit until she gripped your hair through two rolling orgasms.",
-        "You drifted off wrapped in each other's arms with crisp Minnesota night air drifting through the window."
-      ],
-      "title": "Twin Cities Sunset Bliss with Simone Laurent!"
+        "Rain taps softly against the tall windows of Simone's North Loop loft Friday night as she pours two deep glasses of Pinot Noir and swears you're just staying for one record. Ten minutes later your dress is on the hardwood, her silver-streaked curls are spilling across your thighs, and her tongue is making you see stars.",
+        "Saturday vanishes in a glorious, unhurried blur of skin and sweat—waking up to her strong, soothing hands teasing your nipples before she straps on a sleek harness, slides deep inside your soaking pussy from behind, and fucks you slow and thorough until your legs shake. After a quick break to eat warm croissants naked on the sofa, you pin her against the pillows and devour her clit until she screams and grabs your shoulders.",
+        "By Sunday afternoon neither of you has touched your phones, the wine bottles are empty, and you're already negotiating how soon you can move a toothbrush into her bathroom."
+      ]
     },
     "murdered": {
+      "title": "Basement Rehab Room at Simone Laurent's House",
       "paragraphs": [
-        "After late wine in Minneapolis, Simone led you into her darkened clinic hydrotherapy room to test out the warm whirlpool tub. Pulling you onto a padded treatment plinth, she peeled off your top and traced her hot tongue down between your thighs until your knees weakened.",
-        "Just as her skilled mouth brought you right to the brink of release, you carelessly joked that orthopedic PTs basically just print out knee-exercise PDFs.",
-        "Simone went ice cold, stood up smoothly, and whipped heavy rubber resistance bands around your wrists and ankles before dropping you straight into the covered cryo-plunge tank and locking the insulated lid from above. Permanently eliminated from Swipah!"
-      ],
-      "title": "Cryo-Locked by Simone Laurent..."
+        "Never wander downstairs looking for an extra bath towel in a physical therapist's historic Minneapolis house. Minutes ago, Simone had you breathless on her upstairs quilt, her skilled fingers and mouth driving you through two toe-curling orgasms that left your whole body humming.",
+        "Padding barefoot down the basement stairs in her oversized robe to grab a fresh towel from the dryer, you push open the wrong frosted-glass door—and freeze at the sight of three custom stainless-steel traction tables fitted with heavy leather restraints and jars of unlabeled surgical sedatives.",
+        "Behind you, Simone lets out a quiet, disappointed sigh and presses a pre-loaded syringe smoothly into the side of your neck before you can scream. Your vision dims to white as she checks your pulse—pronouncing you deceased and officially eliminated from Swipah."
+      ]
     }
   }
 };

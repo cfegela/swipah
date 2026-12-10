@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a cozy Missoula evening, you instead watched Jace Bennett spend dinner checking ridge-top humidity graphs on his tablet and squinting out the window at distant canyon smoke haze.",
-        "Back at his cabin near the Clark Fork, he built a woodstove fire, pulled you onto his lap, and slid his calloused hands up your sweater until your nipples hardened and your panties soaked through. Just as you unbuckled his belt, his regional fire dispatch rang for an overnight lightning-holdover spot near Lolo Pass.",
-        "Jace sighed, pulled on his fire boots, and grabbed his red pack—leaving you flushed and completely stranded."
+        "Jace has just backed you against his Missoula cabin's timber wall, his cedar-scented stubble rasping across your collarbone while his broad hands hike up your skirt, when the porch screen bangs open without a knock.",
+        "\"Hope I'm not interrupting, bro—brought my own venison!\" shouts his neighbor Dale, stomping straight into the kitchen in mud-caked waders with a six-pack of lukewarm Coors and zero spatial awareness. You're still flushed and dripping, desperately tugging your panties straight while Jace sighs and reaches for a skillet.",
+        "Two agonizing hours of Dale recounting his 2019 elk tag later, your buzz is flatlined and your pussy is dry as kindling, so you slip out to your car while Jace mouths a helpless apology over the sizzling pan."
       ],
-      "title": "Lightning-Called & Left Wet by Jace Bennett!"
+      "title": "Cockblocked by Venison at Jace Bennett's Cabin"
     },
     "good": {
       "paragraphs": [
-        "After cast-iron trout and Montana bourbon, Jace carried you straight to his bedroom and peeled your clothes off with warm, steady hands. Dropping between your thighs, his short stubble brushed your skin as he licked your clit until you gasped.",
-        "Sliding his hard cock deep into your soaked pussy, he fucked you in steady, grounded strokes while holding your waist tight.",
-        "Minor hiccup: his smoky Nomex jacket hung right beside the bed and smelled faintly like burnt pine resin the whole time. Still, a rugged, wonderfully hot B+ night."
+        "\"Hold still, wind's shifting southwest—we're moving tables,\" Jace mutters, hauling both your bourbons across the Missoula patio before you've even taken a sip. Between his obsessive gust checks and his rattling 2006 Tacoma, you're half-convinced you matched with a sentient weather vane.",
+        "Then he pulls into a quiet pine turnout above the Clark Fork, turns off the engine, and kisses you with such warm, unhurried confidence that your knees go soft. He reclines the bench seat, slips your jeans down your hips, and buries his face between your thighs, his tongue stroking your clit with steady, patient heat until you're gasping against the cracked vinyl.",
+        "When he unzips and slides his thick cock deep inside your soaked pussy, his dad-bod presses heavy and solid against your breasts as he rocks into you until the cab windows steam over completely."
       ],
-      "title": "Clark Fork Heat with Jace Bennett!"
+      "title": "Bench-Seat Heat with Jace Bennett"
     },
     "great": {
       "paragraphs": [
-        "Jace grilled steaks over aspen embers beside the river at dusk, then carried you inside to flannel sheets and spent twenty slow minutes worshipping every curve of your body until your breath hitched. Eating your pussy with unhurried mountain patience, he brought you to a trembling first climax.",
-        "Pulling your legs high around his waist, he sank his thick cock to the hilt and drove deep in rhythmic strokes, his thumb circling your clit until a second orgasm tore through you right as he came buried deep.",
-        "You woke up wrapped in his warm arms watching river mist drift past the pines."
+        "Woodsmoke, cold Montana bourbon, and the crackle of cast-iron trout fill Jace's little cabin by the river on Friday night, and somehow you don't see the front door again until Sunday afternoon. Dinner barely finishes before his big, calloused hands peel your sweater off and lay you across the quilt.",
+        "He worships every inch of you—sucking your nipples hard, then spreading your legs to eat your pussy until you're trembling and begging for his cock. Sliding deep inside you with slow, relentless strokes, he fucks you through two breathless climaxes before sunrise, then wakes you at nine with his heavy weight pinning you into the pillows for round three.",
+        "By the time you finally stumble to your car forty hours later—thoroughly fucked, smelling like cedar smoke, and carrying a jar of leftover trout—you're already plotting how to get snowed in here next weekend."
       ],
-      "title": "Missoula River Bliss with Jace Bennett!"
+      "title": "Forty Hours in the Timber with Jace Bennett"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a Missoula saloon, Jace drove his old Tacoma up a gated forest service logging road above Rattlesnake Creek and spread a heavy wool blanket in the truck bed. Kissing between your thighs under crisp stars, he got you soaked and begging.",
-        "Pushing deep into your wet pussy, he gripped your hips firmly. Right before climax, you laughed and teased that hotshot foremen are just seasonal ditch-diggers with cooler sunglasses.",
-        "Jace's warm smile vanished instantly. Pinning your throat under one forearm, he reached behind the cab toolbox for a razor-sharp steel Pulaski fire axe and swung the flat blade cleanly into your ribs before burying you beneath a blackened slash pile. Permanently eliminated from Swipah!"
+        "Never snoop in a hotshot foreman's padlocked mudroom—even if he just gave you the best orgasm of your life. Jace had spent an hour driving his thick cock into your wet pussy against the cabin hearth, leaving you boneless, glowing, and hunting for a spare towel.",
+        "Instead of linens, the cracked-open mudroom door reveals three labeled gas cans, a stack of hand-drawn maps circling local vacation mansions, and a binder of insurance payout receipts taped next to a grinning selfie of Jace in front of a burning ridge. Your breath catches as the floorboards creak directly behind your bare heels.",
+        "He doesn't even raise his voice—just wraps a heavy leather work glove over your mouth, locks the cabin deadbolt from the outside, and strikes a single match against the dry cedar porch. By the time the Missoula volunteers roll up, you're ash and officially dead on Swipah."
       ],
-      "title": "Pulaski-Buried by Jace Bennett..."
+      "title": "Controlled Burn by Jace Bennett"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Jace Bennett in Missoula expecting a rugged Montana night, only for him to spend an hour explaining fuel-moisture containment lines over craft beer.",
-        "Back at his cabin, he kissed you deeply by the woodstove and slid his warm palm down your jeans until your cock throbbed hard. Just as you dropped to your knees, his dispatch radio squawked for a sudden timber flare-up.",
-        "Jace threw on his boots and bolted into the dark—leaving you hard and stranded."
+        "Steam curls off Jace's cedar-planked backyard tub under a sky full of Montana stars, his sun-weathered chest gleaming as he pulls you onto his lap and grinds his hard cock against your ass. You're seconds from taking him right there on the redwood bench when he suggests grabbing lube from inside.",
+        "Barefoot and naked, you both hop out—only for the heavy storm door to swing shut behind you with a crisp deadbolt click. Worse, his 2006 Tacoma's alarm starts blaring because you left your keys on the passenger seat, waking every hound on the block while the temperature drops to thirty-eight degrees.",
+        "Twenty minutes later you're huddled under a damp fishing tarp behind his shed with your cock shriveled to an acorn, waiting for his irritated brother to drive over with the spare key."
       ],
-      "title": "Flare-Up Blocked by Jace Bennett!"
+      "title": "Locked Out & Shriveled with Jace Bennett"
     },
     "good": {
       "paragraphs": [
-        "After dinner in Missoula, Jace led you into his bedroom and kicked off his boots. Kneeling beside the bed, he sucked your cock with warm, unhurried skill until your legs shook.",
-        "Rolling you onto the flannel sheets, he slicked up his thick cock, eased smoothly into your tight hole, and fucked you in steady, grounded strokes.",
-        "Minor hiccup: his dog nudged the bedroom door open right before he finished inside you. Still, a hot, rugged B+ night."
+        "Nothing says foreplay quite like dumping a whole cast-iron pan of buttered trout onto Jace's flannel shirt—except watching him laugh, peel the soaked shirt off his broad furry chest, and pull you straight into his shower to rinse off.",
+        "Hot water sluices over both of your bodies as he pins you gently against the tile, kisses down your neck, and drops to his knees to swallow your cock to the root. His warm mouth and steady rhythm have you clutching his wet dark curls, groaning loud enough to echo off the rafters.",
+        "Rising with a wicked smirk, he slicks up his thick dick with shower gel, turns you toward the frosted glass, and slides deep into your hole—pumping steadily while jerking you off until you paint the tile and he shudders buried inside you."
       ],
-      "title": "Mountain Steady with Jace Bennett!"
+      "title": "Cast-Iron Detour into Jace Bennett's Shower"
     },
     "great": {
       "paragraphs": [
-        "Jace poured Montana rye on his porch overlooking the river, stripped off your flannel slow in the bedroom, and rimmed your hole breathless until you begged for his cock. Sliding all the way inside you, his warm frame pressed flush down your back.",
-        "He fucked you deep and steady while stroking your cock in crisp sync until you shot hot ropes across the sheets right as he groaned and flooded deep inside.",
-        "Both of you lay listening to river water rush past the pines afterward."
+        "Voice note to your best friend at 10:12 AM: \"Babe, cancel brunch, I literally cannot walk in a straight line. We didn't even make it past Jace's entryway last night before he had my shirt ripped over my head and my back against the coat rack.\"",
+        "\"He dropped right to his knees on the hardwood, sucked my cock like he'd been starving all summer, then flipped me over his plaid sofa and ate my hole until I was babbling. When he finally buried his thick dick inside me, his big dad-bod felt so warm and heavy I lost my mind—three rounds before two in the morning.\"",
+        "\"He's frying trout naked in the kitchen right now smelling like cedar smoke and bourbon, and I'm about to drag him back to the mattress before the coffee even finishes dripping. Tell work I fell in the Clark Fork.\""
       ],
-      "title": "Montana Starlight Bliss with Jace Bennett!"
+      "title": "Entryway Wreckage with Jace Bennett"
     },
     "murdered": {
       "paragraphs": [
-        "After last call in Missoula, Jace drove you out to a deserted ranger lookout clearing and bent you over the tailgate of his old Tacoma, sucking you hard before pushing his thick cock deep inside your hole.",
-        "His steady hips hammered you against the steel bed. Right as climax built, you joked that wildland crews only get hired to camp in the woods all summer.",
-        "Jace froze completely. Pressing your face flat into the truck bed, he grabbed a heavy aluminum drip-torch canister and iron shovel from the rack, crushing the back of your skull before hiding you inside a collapsed mine shaft. Permanently eliminated from Swipah!"
+        "MISSOULA COUNTY CORONER INCIDENT REPORT #4418: Subject arrived at the residence of Jace Bennett at 8:00 PM for a confirmed Swipah date. Neighbors reported laughter, country vinyl, and loud, enthusiastic moaning from the bedroom window until approximately 11:40 PM.",
+        "Forensic notes indicate vigorous consensual intercourse—multiple empty bourbon tumblers, shredded boxers, and lube on the nightstand—suggesting the victim was thoroughly satisfied and completely relaxed in the post-coital window.",
+        "At 12:05 AM, Bennett calmly administered a lethal dose of veterinary tranquilizer into the victim's final nightcap and weighted the body in a deep eddy of the Clark Fork River. Cause of death: cold-blooded drowning; victim officially pronounced deceased and eliminated from Swipah."
       ],
-      "title": "Trail-Vanished by Jace Bennett..."
+      "title": "Clark Fork Case File: Jace Bennett"
     }
   }
 };

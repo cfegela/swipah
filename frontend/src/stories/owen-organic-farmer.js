@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for owen-organic-farmer
+// Bespoke Swipah date recaps for owen-organic-farmer
 export default {
   "straight": {
     "bad": {
+      "title": "8:30 PM Rooster Curfew with Owen MacLeod",
       "paragraphs": [
-        "Owen refused to meet you in any city with more than 15,000 people, forcing you down muddy backroads to a tiny diner near Hillside Orchard, VT. Things got mortifying fast when the check came and he deadass tried paying the furious waitress in bartered cider and four lumpy beeswax candles before muttering about big-city greed.",
-        "Hoping to at least get laid for your gas money, you drove back to his 40 off-grid acres and stripped naked beside the wood stove. Owen kissed your collarbone for ninety seconds, glanced at his watch, sighed that \"roosters don't respect weekends,\" and rolled straight under the quilt at 8:28 PM without even touching your pussy.",
-        "You lay there completely naked, horny, and dumbfounded while his three border collies stared judgmentally from the rug and dirt from his boots scratched your ankles. Owen was snoring softly before 8:35. You threw on your jeans in the dark, grabbed a bottle of free maple syrup as severance pay, and left."
-      ],
-      "title": "Bartered Cider & Bedtime Blue Balls with Owen!"
+        "Everything was going like a spicy Vermont romance novel until Owen MacLeod glanced at his grandfather clock mid-foreplay and shut the entire barn down. You were naked from the waist up on his hand-carved cedar bed, his warm calloused hands cupping your breasts and his thick cock straining against his flannel.",
+        "Then the pendulum struck 8:28 PM. Owen froze, pulled his wool socks back on, and announced solemnly that his roosters do not respect weekends—so if you didn't finish in ninety seconds flat, you'd have to wait until after morning milking.",
+        "Nothing dries a pussy faster than a man brushing his teeth and blowing out a beeswax candle while you're still half-dressed. You grabbed your sweater and drove back down the gravel road solo."
+      ]
     },
     "good": {
+      "title": "★★★★☆ Barn Cider & Filthy Hands with Owen MacLeod",
       "paragraphs": [
-        "Owen welcomed you to his 40 off-grid acres in Hillside Orchard, VT with warm organic cider, golden beeswax candlelight, and the sweetest smile in New England. Dinner by the wood stove was cozy as hell, and by 8:05 PM his gentle hands were sliding up your thighs and pulling off your sweater with surprising urgency.",
-        "On his gorgeous custom hardwood cedar bed, Owen proved he wasn't just good with carpentry—he ate your pussy with patient, devoted tongue work before pushing his rock-hard dick deep inside you. Everything felt amazing until Owen glanced at the mantel clock, muttered \"8:24,\" and suddenly shifted into frantic sprint-fucking because roosters do not respect weekends.",
-        "His sudden turbo-thrusts actually nailed the exact right spot, sending you both tumbling into a loud, giggly climax at 8:28 PM sharp. By 8:31, Owen was out cold in his wool socks, snoring peacefully while you sipped leftover cider in the dark. Chaotic curfew, solid B+ dick."
-      ],
-      "title": "Beat-the-Clock 8:30 PM Romp with Owen!"
+        "VERIFIED DATE RATING (4.5/5) — STARTED AWKWARD, ENDED DRENCHED: Showed up at Owen MacLeod's off-grid orchard expecting a painfully wholesome guy who pays in beeswax candles and talks too much about compost. The first hour was honestly stiff, mostly me nervously dodging three hyperactive border collies.",
+        "THE PLOT TWIST: Once the dogs curled up by the wood stove and Owen handed me a mug of warm spiced cider, his shy smile flipped into pure farm-boy hunger. He hoisted me onto his custom cedar workbench, tore my panties aside, and ate my pussy with strong, relentless focus before burying his thick cock deep inside me.",
+        "BOTTOM LINE: Turns out hauling apple crates all day builds absurd stamina. Left smelling like woodsmoke and honey with trembling knees."
+      ]
     },
     "great": {
+      "title": "Snowed-In Orchard Marathon with Owen MacLeod",
       "paragraphs": [
-        "Your Sunday in Hillside Orchard, VT started in the barn, pressing crisp juice from 12 heirloom cider apple varieties while Owen's three border collies herded fallen leaves outside. Beneath that gentle New England charm, Owen had raw farmhand stamina—and the moment the barn doors latched, he pinned you against an oak barrel and kissed you breathless.",
-        "Back in his off-grid cabin by the crackling wood stove, Owen stripped off your flannel, knelt in his wool socks, and drizzled warm maple syrup and raw honey across your tits before licking every drop clean. Then he carried you to his hand-built cedar bed, parting your thighs and burying his face in your pussy until you trembled.",
-        "When he finally slid his thick cock inside you, the slow, deep strokes felt downright religious. You rode him well past his sacred 8:30 PM bedtime, climaxing three glorious times while the wood stove glowed. He fell asleep holding you tight with dirt still on his boots and unlimited cider chilling for breakfast. Pure 10/10 magic."
-      ],
-      "title": "Maple Syrup & Orchard Bliss with Owen!"
+        "7:15 PM Friday: One glass of heirloom hard cider beside Owen's crackling wood stove melts straight into heated kissing on his bearskin rug, his wool sweater tossed aside as his rough hands peel your jeans down and stroke you wet.",
+        "1:40 AM Saturday: Forget his 8:30 PM bedtime—Owen has you pinned face-down on his sturdy cedar bedframe, pounding your pussy with deep, rhythmic farm-strong strokes until the headboard rattles and you cum screaming into his quilt. By morning, he's eating you out slowly beneath heavy wool blankets while snow drifts past the orchard windows.",
+        "4:00 PM Sunday: You haven't put pants on in thirty-six hours, your thighs are deliciously wrecked, and Owen is drizzling warm maple syrup over your nipples before sliding back inside you for round six."
+      ]
     },
     "murdered": {
+      "title": "Beneath the Cider Press with Owen MacLeod",
       "paragraphs": [
-        "After dark in the Hillside Orchard, VT barn, the smell of crushed heirloom apples and raw sexual tension drove you both wild. Owen lifted you onto the massive oak cider press, pushing your flannel open to suck your nipples while his hard cock pressed eagerly between your thighs against the sticky wooden beam.",
-        "Laughing breathlessly while the three border collies napped outside, you wrapped your legs around his flannel-clad waist and guided his thick dick deep inside your soaked pussy. Every hard thrust shook the ancient iron flywheel overhead as Owen groaned softly in your ear about how sweet your harvest tasted.",
-        "Right as an explosive orgasm seized your hips, your flailing heel kicked the iron locking pin straight out of the press! The giant overhead cider screw spun down at industrial speed, flattening both of your climaxing bodies into organic artisanal pomace alongside 12 heirloom apple varieties! You were tragically eliminated from Swipah!"
-      ],
-      "title": "Pressed Into Pomace with Owen!"
+        "Crisp autumn air and sweet fermenting apples fill Owen's moonlit barn as you slip on his oversized flannel after a wild, hay-strewn round on the loft blankets, wandering downstairs to find a mason jar of cold water.",
+        "Your bare toe snags a loose cedar floorboard beside the antique iron cider press, lifting it to reveal a neat pit packed with lye, three mud-caked city driver's licenses, and a leather ledger logging \"fertilizer yields\" from towns with populations over 15,000.",
+        "The barn door groans shut behind you as Owen's gentle smile vanishes into dead-eyed calm, a heavy hardwood mallet already gripped in his fist. One crushing swing sends you tumbling into the cellar—officially dead beneath the heirloom orchard and eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "★☆☆☆☆ Bartered Cider Meltdown with Owen MacLeod",
       "paragraphs": [
-        "Since Owen refuses to enter any town over 15,000 people, your date took place at a desolate roadside tavern miles from Hillside Orchard, VT. You wanted to sink through the floorboards when he argued with the bartender for ten minutes, insisting on paying your $35 tab with bartered cider and two handmade beeswax candles.",
-        "Still desperate to salvage the night, you followed him back to his 40 off-grid acres and got naked on his cedar bed. Owen glanced at the clock—8:24 PM—panicked that roosters don't respect weekends, and frantically frotted his dick against your thigh for thirty pathetic seconds before blowing a tiny load onto your stomach.",
-        "Before you could even touch your own aching, rock-hard cock, Owen pulled his wool socks back up, kissed your cheek like a sweet grandma, and passed out cold at 8:30 sharp. Left sticky, wide awake, and completely unsatisfied, you grabbed two jars of organic honey for your troubles and drove straight home."
-      ],
-      "title": "Beeswax Candles & a 30-Second Curfew with Owen!"
+        "ONE-STAR WARNING — MORTIFYING DINNER SCENE: Thought it was charming when Owen MacLeod agreed to cross town lines for a nice bistro dinner in Burlington, right up until the waiter dropped our ninety-dollar check.",
+        "THE DISASTER: Instead of pulling out a wallet, Owen loudly slammed two dusty growlers of unpasteurized apple cider and four lumpy beeswax candles onto the white tablecloth, lecturing the horrified server about fiat currency and regenerative economics while the entire dining room stared.",
+        "THE AFTERMATH: He refused to leave until the manager threatened to call the cops, forcing me to slap my own credit card down while my dick shriveled into another dimension. Never again."
+      ]
     },
     "good": {
+      "title": "Muddy Boots & Wood-Stove Filth with Owen MacLeod",
       "paragraphs": [
-        "Owen cooked you an amazing farm dinner on his 40 off-grid acres in Hillside Orchard, VT, pouring fresh organic cider until you were both tipsy and shamelessly groping each other's bulges. Leaving his dirty boots by the door, he dropped to his knees by the wood stove and gave you an outrageously good blowjob.",
-        "Minutes later, you had Owen bent over his custom cedar dining table, sliding your hard dick deep inside his ass while rubbing his cock through slick maple syrup. Everything was pure rhythm and filthy moans—until one of his three border collies nudged the door open and began aggressively nipping and herding your bare ankles like fallen leaves.",
-        "Startled mid-stroke, you yelped, lost your balance, and busted an unexpectedly massive nut all over Owen's lower back as he burst out laughing and came onto the cedar wood. You cleaned up with flannel rags, toasted with cold cider, and called it a hilarious B+ barn-boy victory."
-      ],
-      "title": "Herded Mid-Thrust in Vermont with Owen!"
+        "Fresh cedar shavings and tangy apple pomace scent Owen's warm mudroom as you slip on a spilled bucket of orchard mud, tumbling straight into his chest and knocking both of you sprawling onto a pile of canvas tarps.",
+        "What starts as embarrassed laughter turns instantly filthy when your hand lands right over the thick bulge in his jeans and he groans, rolling on top of you with a wicked spark in his eyes. He rips your muddy flannel open, drops down to suck your hard cock with eager, messy enthusiasm, then bends over his hand-built cedar table begging you to slick him up.",
+        "You pound his tight hole hard beside the roaring wood stove until he shoots across the timber, both of you breathless, mud-streaked, and grinning like idiots."
+      ]
     },
     "great": {
+      "title": "Off-Grid Sparks & Cedar Bruises with Owen MacLeod",
       "paragraphs": [
-        "You spent Sunday helping Owen press cider in his Hillside Orchard, VT barn while his border collies herded fallen leaves—and watching his thick forearms flex made you ache all afternoon. By dusk, you were stripping each other down beside his roaring wood stove, trading slow, filthy kisses with wool socks still on your feet.",
-        "The gentlest heart in New England turned into an absolute animal on his hand-built hardwood cedar bed. Owen sucked your hard cock to the root, slicking his throat with sweet organic honey before rolling onto his stomach and begging for your dick. You pounded his tight ass relentlessly until his knuckles turned white on the cedar headboard.",
-        "Then he flipped you over and returned the favor, railing you into the mattress until you shot ropes across both your chests well past his 8:30 PM bedtime. You woke up tangled under flannel quilts to fresh maple syrup pancakes and unlimited warm cider. An unforgettable 10/10 off-grid fantasy."
-      ],
-      "title": "Off-Grid Heat by the Wood Stove with Owen!"
+        "If you ever wondered what forty acres of Vermont privacy and a guy who deadlifts cedar logs can do to your spine, Owen MacLeod answered the question before your coat even hit the hook. The second the cabin door latched, he shoved you against the timber wall and kissed you so hard your knees buckled.",
+        "Clothes flew in every direction as he dropped to his knees, deep-throating your cock until your thighs shook, before flipping you onto the wool-blanketed mattress and sliding his thick dick deep inside your hole. He fucked you with fierce, tireless rhythm through three drenched rounds while the wood stove crackled and shadows danced across his broad shoulders.",
+        "By sunrise you're both collapsed in a tangle of sweat and wool socks, already reaching for each other again before the roosters even crow."
+      ]
     },
     "murdered": {
+      "title": "Heirloom Harvest with Owen MacLeod",
       "paragraphs": [
-        "Things got blazing hot inside Owen's off-grid cabin in Hillside Orchard, VT. Surrounded by dozens of glowing beeswax candles beside the roaring wood stove, you and the handsome orchardist traded sloppy, breathless blowjobs on a pile of wool blankets before taking turns rimming each other raw until your whole bodies glistened with sweat.",
-        "Drunk on passion and unlimited organic cider, Owen straddled your lap, sinking down onto your throbbing cock while stroking himself furiously. Wanting to sweeten the finale, he grabbed an unmarked mason jar of \"12-variety heirloom reserve\" from the mantel and poured it straight over both of your slick, pounding bodies right before climax.",
-        "Turns out it was 190-proof barn moonshine. One stray ember popped out of the wood stove, igniting your cum-and-alcohol-soaked bodies into a glorious maple-scented human bonfire while the three border collies calmly herded the cabin door shut from outside! Your orgasm went up in flames. Permanently eliminated from Swipah!"
-      ],
-      "title": "Maple-Scented Inferno with Owen!"
+        "Still trembling and slick with sweat after Owen's thick cock just wrecked you on his bearskin rug, you lean back against his broad chest as he hands you a steaming mug of spiced heirloom cider infused with raw honey.",
+        "He kisses your temple with the gentlest smile in New England, murmuring how peaceful you look beside the crackling fire while a strange, velvety numbness creeps up from your toes and pins your arms to the floor.",
+        "Watching your pupils dilate, Owen calmly notes that pure cyanide extracted from pressed apple seeds takes only minutes to work—and that his prize Honeycrisps always thrive best on fresh winter compost. As the firelight fades, you're stone-cold dead on the rug and eliminated from Swipah."
+      ]
     }
   }
 };

@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a hot Albuquerque evening, you instead watched Hector Navarro spend an hour arguing with the waiter over whether the restaurant's Hatch green chile was authentic or canned.",
-        "Back at his adobe-style house, his broad stocky firefighter arms lifted you effortlessly onto the bed, kissing down your neck while his thick fingers slipped inside your wet panties. Right as you pulled his jeans down, his station tone dropped for a multi-alarm commercial warehouse fire.",
-        "Hector groaned, threw on his boots, and sprinted to his pickup—leaving you aching and completely stranded."
+        "ONE STAR, ZERO PRIVACY — Broad shoulders are a ten, backyard boundaries are an absolute zero. Everything started scorching hot at Hector Navarro's Albuquerque adobe: cold cervezas, high-desert sunset, and his strong arms lifting me effortlessly against the hallway wall while his hand slid straight up my skirt.",
+        "Right as my pussy was soaking wet and he was unhooking my bra, three loud guys from Ladder Company 4 barged straight through the unlocked patio gate carrying a smoking cast-iron cauldron for a midnight firehouse chili taste-test. Instead of sending them packing, Hector dropped me onto my heels, grabbed a wooden spoon, and got locked into a roaring debate over roasted Hatch chile ratios.",
+        "Standing there half-dressed while four firefighters argued about cumin levels in the kitchen, I zipped my skirt back up, grabbed my purse, and walked straight out to my car."
       ],
-      "title": "Alarm-Dropped & Left Dry by Hector Navarro!"
+      "title": "Chili Cookoff Cockblock at Hector Navarro's"
     },
     "good": {
       "paragraphs": [
-        "After green-chile enchiladas and cold cervezas in Albuquerque, Hector carried you straight into his bedroom and laid you back across the quilt. Dropping between your thighs, his thick mustache and goatee tickled your skin as he licked your clit breathless.",
-        "Sinking his thick cock deep into your wet pussy, his broad shoulders hovered above you as he fucked you in powerful, steady strokes.",
-        "Minor hiccup: his station radio on the nightstand squawked a routine battalion test right as he finished inside you. Still, a fiery, satisfying B+ night."
+        "Who needs a fancy dinner table when a broad-shouldered Albuquerque firefighter backs you into a shadowed adobe patio alley after two cold cervezas? Hector's thick mustache brushes your throat as his strong arms hoist you clean off the flagstones, pinning your back solidly against the warm stucco wall.",
+        "Hooking your ankles tight around his waist, he pushes your panties aside and slides two warm fingers into your dripping pussy until you're biting his shoulder to stay quiet. One crisp unzip later, his thick cock sinks deep inside you with effortless, breathtaking power.",
+        "He fucks you hard and fast right there in the desert night air, holding your entire weight like you weigh nothing until you clench around him in a sharp, breathless climax and he groans into your neck."
       ],
-      "title": "Ladder-Truck Heat with Hector Navarro!"
+      "title": "Stucco Wall Quickie with Hector Navarro"
     },
     "great": {
       "paragraphs": [
-        "Hector cooked rich green-chile stew while high-desert sunset painted the Sandias pink, then carried you to bed and stripped off your dress with big, warm hands. Eating your pussy with unhurried, devoted intensity, he brought you to a shuddering first orgasm.",
-        "Pulling you onto your hands and knees, he gripped your hips tight and pounded his thick cock deep inside you until a second, dizzying wave of climax broke over you right as he came warm and deep.",
-        "You fell asleep curled inside his broad arms smelling of desert cedar."
+        "Cold cervezas under a blazing Albuquerque sunset ignite fast—before the sky even turns indigo, Hector pulls his pickup onto a dark Sandia Crest overlook and slides his big, warm hand between your thighs. You're gasping and soaking his fingers in the front seat before he laughs, starts the engine, and drives straight back to his adobe.",
+        "He carries you through the front door with your legs locked around his hips, lays you out on his bed, and eats your wet pussy with slow, greedy devotion until his thick mustache is drenched and your whole body shakes. Sliding his hard cock deep inside you, he pounds you through two dizzying rounds against the headboard while his broad chest traps every breathless moan.",
+        "Sunrise finds you both tangled naked in the sheets, trading lazy morning oral before he whips up green-chile eggs that taste like pure heaven."
       ],
-      "title": "Sandia Sunset Bliss with Hector Navarro!"
+      "title": "Sandia Crest to Sunrise with Hector Navarro"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down an Albuquerque cantina, Hector drove you up a quiet mesa overlook above the Rio Grande and spread a heavy wool blanket in the bed of his truck. Kissing between your thighs, he got you soaked and begging for him inside you.",
-        "Pushing his thick cock deep into your wet pussy, his broad chest pressed hard against yours. Right before climax, you laughed and teased that ladder-truck firefighters just stand around holding flashlights while engine crews do the work.",
-        "Hector's warm grin vanished into stone. Pinning your wrists above your head in one massive fist, he pulled a razor-edged firehouse pick-head axe from his truck bed toolbox and buried it deep between your ribs before dumping the body down an arroyo wash. Permanently eliminated from Swipah!"
+        "\"Hold tight, mi amor—let me show you the real ladder-company trick,\" Hector laughs, lifting you naked against a gleaming brass firehouse pole he bolted right between his loft bedroom and downstairs kitchen. Wrapped tight around his broad shoulders with his thick cock buried deep inside your wet pussy, you're laughing and grinding against him six feet off the floor.",
+        "Mid-thrust, as both of you bounce faster toward climax, the cheap lag bolts anchoring the top flange rip straight out of the adobe ceiling beam with a violent crack. The heavy brass pole topples sideways like a felled tree, slamming you back-first straight onto the jagged cast-iron rim of his antique chili cauldron below.",
+        "Your spine snaps instantly with a sickening crunch while Hector scrambles down yelling your name in horror. You're pronounced dead beside the green-chile pot—eliminated from Swipah by DIY firehouse carpentry."
       ],
-      "title": "Pick-Axed on the Mesa by Hector Navarro..."
+      "title": "Pole Collapse in Albuquerque by Hector Navarro"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You met Hector Navarro in Albuquerque ready for a broad-shouldered firefighter night, only for him to spend dinner bragging about his firehouse chili trophy while your drinks melted.",
-        "Back at his house, he pinned you against the adobe hallway, kissed you hard, and rubbed your throbbing cock through your jeans while you unbuttoned his shirt. Just as you dropped to your knees, his pager shrieked for a highway grass fire.",
-        "Hector swore softly, grabbed his turnout bag, and ran out—leaving you hard and stranded."
+        "Gasping happily as Hector's thick mustache trails kisses down your stomach in his Albuquerque bedroom, you're seconds from bliss when he reaches down to finger your hole open. Then one catastrophic realization hits both of you at the exact same millisecond: he spent the previous hour roasting blistering-hot Hatch green chiles barehanded for dinner.",
+        "Even two quick hand-washes didn't touch the capsaicin oil clinging to his fingertips. The instant his fingers slide inside you, volcanic New Mexico wildfire erupts in your ass, making you vault clean off the mattress with a shriek that rattles the windowpanes.",
+        "You spend the next forty minutes splayed naked in his cold shower sobbing over a carton of whole milk while a mortified Hector apologizes through the glass door—officially killing any chance of round two."
       ],
-      "title": "Paged-Out & Left Hard by Hector Navarro!"
+      "title": "Hatch Chile Burn at Hector Navarro's"
     },
     "good": {
       "paragraphs": [
-        "After cold beers in Albuquerque, Hector led you into his bedroom and peeled off his t-shirt to show broad, solid muscle. Kneeling in front of you, he took your cock deep into his warm throat until your knees buckled.",
-        "Rolling you onto the bed, he slicked up his thick cock, pushed smoothly inside your tight hole, and fucked you in heavy, steady strokes.",
-        "Minor hiccup: his heavy firefighter boots tipped over loudly by the closet right before he came inside you. Still, a hot, rugged B+ night."
+        "\"Quit pacing and come sit in my lap—the stew can simmer another hour,\" Hector rumbles, pulling you straight down onto his sturdy thighs as desert twilight settles outside his window. His warm, unhurried grin melts all your first-date nerves into a slow, heavy ache in your jeans.",
+        "Kissing you deep and lazy, he slides your shirt over your head and lets his broad palms roam over your chest before easing you back onto the leather couch. He takes his sweet time sucking your cock to the base, then flips you over to rim your hole with hot, wet enthusiasm until you're arching and begging for more.",
+        "When he finally coats his thick shaft in lube and presses deep inside you, his slow, commanding thrusts hit your prostate dead-on until you shoot across his cushions and he groans buried to the hilt."
       ],
-      "title": "High-Desert Muscle with Hector Navarro!"
+      "title": "Slow Simmer on the Sofa with Hector Navarro"
     },
     "great": {
       "paragraphs": [
-        "Hector poured cold cervezas under desert stars, pulled off your jeans slow in the bedroom, and rimmed your hole breathless until you begged for his cock. Sliding all the way inside you, his broad chest blanketed your back.",
-        "He fucked you deep, hard, and steady while one calloused hand stroked your cock in sync until you shot thick ropes across the sheets right as he flooded deep inside.",
-        "Both of you lay laughing quietly in the warm desert air afterward."
+        "Warm cedar smoke and amber desert light fill Hector's bedroom as his massive, steady arms scoop you completely off your feet and pin your back effortlessly against the plaster wall. Something about being held weightless by a broad-shouldered firefighter flips an instant, filthy switch you never knew you had.",
+        "He sucks your nipples and grinds his hard cock between your cheeks until you're panting, then lowers you straight onto his slick shaft while holding your thighs open mid-air—fucking your hole deep and relentless until you blow all over both of your chests without touching yourself once. Not letting you catch your breath, he carries you to the bed for a sweaty, face-to-face round two that leaves your legs trembling.",
+        "By round three at dawn, you're gloriously sore, curled tight against his warm chest, and completely hooked on high-desert hospitality."
       ],
-      "title": "Albuquerque Firehouse Bliss with Hector Navarro!"
+      "title": "Pinned Against the Adobe with Hector Navarro"
     },
     "murdered": {
       "paragraphs": [
-        "After last call in Albuquerque, Hector brought you into a quiet training burn-tower lot after hours and bent you over the steel tailgate of his pickup, sucking you hard before driving his thick cock deep inside your hole.",
-        "His broad stocky hips hammered you against the metal bed. Right as climax built, you joked that ladder-truck guys just pose for charity calendars.",
-        "Hector froze instantly. Pressing your face flat into the steel tailgate, he grabbed a heavy brass hose nozzle from his truck rack and crushed the back of your skull before dropping you down an abandoned cistern well. Permanently eliminated from Swipah!"
+        "8:00 PM: Cold cervezas and steaming bowls of Hector's prized firehouse green-chile stew on his Albuquerque patio, followed by dizzying chemistry. 10:15 PM: Naked in his bedroom, he fucks your hole with tireless strength until you both collapse drenched and grinning across the quilt.",
+        "11:05 PM: Padding into the kitchen for water, you make the fatal mistake of casually remarking that his stew was delicious—almost as smoky as the Colorado green chili your ex used to make in Denver. The warm grin freezes off Hector's face, his eyes darkening into pure, unhinged New Mexico fury.",
+        "11:07 PM: Before you can laugh it off as a joke, he hefts a twenty-pound cast-iron Dutch oven lid off the stove and brings it down across the back of your skull with firehouse precision. You hit the saltillo tile dead on the spot—eliminated from Swipah over culinary treason."
       ],
-      "title": "Nozzle-Crushed by Hector Navarro..."
+      "title": "Colorado Chili Treason by Hector Navarro"
     }
   }
 };

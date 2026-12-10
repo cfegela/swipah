@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for zara-neon
+// Bespoke Swipah date recaps for zara-neon
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Zara promised an intimate night away from Twitch, yet spent the first two hours forcing you to sand down microscopic Gundam plastic nubs while she screeched at teammates over Discord. By the time you steered her toward the bedroom, your mood was hanging by a rusty thread.",
-        "She finally let you pull her yoga pants down, only to keep one eye glued to her phone's subscriber counter the entire time you tried to get hard. When you went to slide inside her, a loud donation jingle chimed, and Zara yelled, \"Hold on, big tipper!\" mid-thrust.",
-        "Nothing kills an erection faster than hearing your date hype up a stranger's $5 gift sub while your dick goes limp in the glow of rainbow shower lights. Remembering her \"subs before duds\" motto, you zipped up your jeans at 3 AM while she screamed at a monitor."
+        "9:00 PM: Extra-spicy ramen and electric flirting beneath the pulsing violet RGB strips of Zara's apartment. 10:45 PM: She climbs onto your lap in thigh-high socks, grinding her damp panties straight down onto your straining cock while you peel her cropped hoodie over her head and kiss her neck.",
+        "10:52 PM: A thunderous airhorn blasts from her desk speakers—she accidentally left her Twitch subathon mic and overlay running, and a whale just dropped five hundred gifted subs. Four thousand live chatters start roaring through her soundboard.",
+        "10:54 PM: Zara vaults straight off your hard dick, sprints to her gaming chair half-naked, and spends the next forty-five minutes screaming 'LET'S GOOO' and reading usernames aloud. You quietly zip your jeans, grab your jacket, and let chat have her."
       ],
-      "title": "Logged Out & Limp with Zara Neon!"
+      "title": "Subathon Interruptus with Zara Neon"
     },
     "good": {
       "paragraphs": [
-        "You braced yourself for nerd chaos, and Zara delivered—starting your hangout by executing a flawless fighting-game combo with one hand while devouring extra spicy ramen with the other. Impressed and weirdly horny, you pulled her onto your lap right on her ergonomic desk chair.",
-        "Clothing flew onto her mechanical keyboard, triggering random Discord pings as she enthusiastically bounced on your cock in the pulsing RGB glow. Her grip was tight, her stamina was impressive, and even after your knee painfully slammed her PC tower, you kept right on thrusting to a loud, sweaty finish.",
-        "Post-climax, you had to fish a rogue Gundam antenna out from under your bare ass and listen to her briefly yell at an overnight update screen. Even with the chaotic tech hiccups, she rode you like a pro and kissed you warmly out the door."
+        "Cosplay conventions have way dirtier back rooms than anyone admits. Skipping the packed afterparty, Zara grabs your wrist in full sculpted EVA-foam cyberpunk armor, tugs you behind a heavy velvet curtain in an empty backstage green room, and drops straight to her knees to unzip your jeans.",
+        "Her glossy lips wrap around your pulsing cock right there between two flight cases, sucking you wet and fast with lethal fighting-game reflexes while bass thumps on the other side of the wall. Barely pausing for breath, she spins around, bends over a padded road case, and hikes her pleated skirt over her bare ass.",
+        "You sink deep into her soaked pussy from behind, gripping her armored waist and pounding her quiet and breathless until she bites her lip through a shuddering climax and milks you completely dry."
       ],
-      "title": "Co-Op Chaos & Desk Chair Action with Zara Neon"
+      "title": "Backstage Combo with Zara Neon"
     },
     "great": {
       "paragraphs": [
-        "Stepping into Zara's apartment felt like walking inside a glowing spaceship, especially when she answered the door wearing nothing beneath custom EVA foam mage gauntlets. Her Twitch cam was off, her phone was on silent, and her eyes were locked onto you like you were the final boss.",
-        "You devoured her pussy against her glowing desk until she was trembling and cursing, then carried her straight to bed where she rode your hard cock with wild, athletic rhythm. Her tits bounced under the neon strips as her S-tier reflexes turned every hip roll into pure, unfiltered fireworks.",
-        "After two mind-blowing rounds that left the sheets soaked and her Gundam shelf rattling, she curled naked against your chest and whispered you were the only Player 2 she ever wanted. Waking up to fresh spicy ramen and round three in her RGB shower sealed a flawless 10/10."
+        "Spicy broth cools untouched at a cramped midnight ramen bar as Zara's nimble fingers sneak under the counter to stroke your hardening cock through your jeans while she smirks into her chopsticks. Barely paying the check, you drag each other into the dim concrete stairwell of her building, where she hikes her skirt and rides you panting against the steel railing.",
+        "By the time you stumble through her apartment door, clothes don't survive three seconds. Under the pulsing magenta RGB strips of her steamy tiled shower, you drop to your knees and eat her wet pussy until her heels slip and she's gasping against the glass.",
+        "Moving wet and breathless to her bed, you fuck her through three relentless, neon-drenched rounds—watching her arch and scream under the shifting colors until dawn finally breaks through the blinds."
       ],
-      "title": "Unlocked the Secret Level with Zara Neon!"
+      "title": "Neon Stairwell to Sunrise with Zara Neon"
     },
     "murdered": {
       "paragraphs": [
-        "Things got dangerously hot fast when Zara invited you to inspect her handcrafted EVA foam armor up close. Within ten minutes, you had her pinned against the hallway wall, kissing her neck and sliding your hands under her crop top while your cock strained against your jeans.",
-        "She giggled wickedly, stripped off her shorts, and told you to kneel naked on her glowing gaming rug while she slipped on a pair of reinforced cosplay gauntlets. Horny out of your mind, you closed your eyes, expecting the filthy blowjob and ride she'd promised all night.",
-        "\"Ready for my ultimate combo?\" Zara purred, activating hidden spring-loaded aluminum blades inside her museum-grade armor cuffs. Before you could blink, she unleashed a 12-hit fighting-game finisher straight across your throat to a chorus of 3 AM monitor cheers. You were tragically eliminated from Swipah!"
+        "\"Wait till you see the bass-reactive shower mode,\" Zara giggles, straddling your rock-hard cock against the steamy glass while glowing cyan RGB strips pulse across both of your wet bodies. Moving fast and breathless on your shaft, she reaches up to tap her custom DIY dimmer switch mounted right beside the showerhead.",
+        "Her slick fingers slip, yanking the uninsulated 240-volt LED power transformer clean off the wall shelf and dropping it straight into the inch of soapy water pooling around both of your bare ankles.",
+        "A blinding blue arc snaps across the stall mid-orgasm, locking your muscles instantly in pure cyberpunk voltage. Paramedics find you dead on the glowing neon tile—officially unplugged and eliminated from Swipah."
       ],
-      "title": "Combo-Finished by Zara Neon..."
+      "title": "High-Voltage RGB by Zara Neon"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "Zara invited you over to her RGB-drenched studio apartment under the promise of \"co-op bonding and late-night cuddle queues.\" You brought wine; she met you at the door in half-assembled EVA foam shoulder armor and immediately shoved a plastic Gundam sprue sheet into your hands while muttering about frame rates.",
-        "Once you finally convinced her to ditch the desk and fool around on her futon, her Twitch alerts kept dinging at maximum volume. Every time you leaned down to kiss between her thighs or get a rhythm going, she paused mid-moan to thank a Tier-3 subscriber on her phone, muttering \"subs before duds, babe.\"",
-        "At 3:02 AM, someone sniped her Ranked lobby in the background, and Zara bolted upright, butt-naked, to scream profanities at her triple monitors while blasting your ears with mechanical keyboard clatter. Left completely unfulfilled and blinded by pulsing rainbow shower strips, you slipped on your bra and walked out."
+        "Tangled in neon shadows on Zara's plush bedroom rug, you roll over mid-makeout and accidentally kick her half-eaten bowl of extra-spicy ghost-pepper ramen straight across her bare thigh. Both of you laugh it off, dab the broth away with a stray t-shirt, and go right back to tearing each other's clothes off.",
+        "Neither of you notices the bright crimson chili oil still coating Zara's fingertips—until she kisses down your belly, parts your thighs, and presses two eager fingers straight onto your wet clit.",
+        "Instant five-alarm screaming erupts as you vault naked into her RGB-lit shower, frantically pouring cold almond milk between your legs while she apologizes through horrified tears. Romance is officially dead for the night."
       ],
-      "title": "Benchwarmer for Twitch Subs with Zara Neon!"
+      "title": "Ghost-Pepper Fingers: Zara Neon"
     },
     "good": {
       "paragraphs": [
-        "After watching Zara demolish an entire ranked fighting-game tournament while slurping extra spicy ramen without spilling a drop, you were honestly turned on by the sheer dexterity of her fingers. You playfully challenged her to put those S-tier reflexes to work somewhere besides a mechanical keyboard.",
-        "She grinned, pulled you onto her gaming beanbag under the glow of violet RGB light strips, and proved those combo-crushing hands worked miracles between your legs. Grinding together in the neon haze was messy, sweaty, and delightfully frantic, with only minor interruptions when an elbow bumped her Gundam shelf.",
-        "Sure, you both accidentally got a little chili-oil tingle in sensitive places after forgetting she'd handled ramen chopsticks ten minutes earlier, requiring an emergency rinse under her disco-lit shower. Still, you both got off laughing, cuddled in oversized hoodies, and called it a very solid B+ victory."
+        "\"Pass me the tiny nippers, Player Two,\" Zara grins, cross-legged on her plush bedroom rug under soft violet LEDs as rain taps the windowpane. Spending a lazy afternoon snapping Gundam armor plates together and trading teasing banter over boba feels unexpectedly cozy—until she leans in to brush a stray lock behind your ear and kisses you slow.",
+        "Model kits forgotten, she eases you back onto the soft pile of pillows and peels your shorts down with unhurried, playful hands. Her insatiable gamer-reflex fingers curl deep inside your dripping pussy while her warm tongue circles your clit in hypnotic rhythm until you're arching and gasping against her chest.",
+        "You return the favor right there beside the half-built mech, licking and stroking her soaked heat until her thighs clamp around your ears in a long, trembling climax."
       ],
-      "title": "S-Tier Fingers & Spicy Detours with Zara Neon"
+      "title": "Lazy Co-Op Afternoon with Zara Neon"
     },
     "great": {
       "paragraphs": [
-        "Zara skipped small talk entirely and met you in museum-grade EVA foam mage armor that somehow highlighted every curve. After showing off her insane gaming rig, she muted her Twitch stream, locked the door, and pushed you straight onto her glowing LED-lit bed with zero hesitation.",
-        "Her legendary fighting-game reflexes translated seamlessly into bedroom domination. She ate you out with relentless, dizzying precision while pressing your breasts together, teasing your clit until your legs shook uncontrollably, then strapped on a neon harness and fucked you senseless under pulsing cyberpunk light strips.",
-        "You both collapsed in a breathless, tangled heap after multiple loud climaxes that probably rattled her Gundam display case. By morning, she made you spicy ramen in bed, kissed your neck, and promised she'd officially make room for Player 2 in her permanent lineup."
+        "Pulsing magenta LED strips turn Zara's bedroom into a full cyberpunk boss arena the moment she buckles on her sleek EVA-foam mage chestplate and orders you onto your knees as her Player Two. Her playful streamer energy flips instantly into delicious, commanding heat.",
+        "She lets you bury your tongue inside her dripping pussy until her legs shake and she screams your name toward the glowing ceiling, then smoothly slides into a sleek black harness, flips you onto her mattress, and drives deep inside you with relentless S-tier combo stamina.",
+        "Three breathless, sheet-soaking rounds later, you're both collapsed in a sweaty, giggling tangle under the shifting neon lights—already agreeing to queue up for a rematch before breakfast."
       ],
-      "title": "Critical Hit in Neon Heaven with Zara Neon!"
+      "title": "Boss-Arena Marathon with Zara Neon"
     },
     "murdered": {
       "paragraphs": [
-        "Your steamy date kicked off on Zara's twitch-lit sofa, where a flirty Gundam-building session dissolved into tearing off each other's clothes. You were breathless, topless, and grinding fiercely against her thigh while she whispered filthy Level 100 Mage spells into your ear like an absolute siren.",
-        "Purring with excitement, she led you naked into her bathroom for \"an immersive cyberpunk boss-fight fantasy\" beneath her blindingly bright RGB shower strips. Giddy and completely down bad, you stepped into the tub and stretched out waiting for her hands and tongue to take over.",
-        "\"Time to upgrade your hardware, Player 2,\" Zara giggled, yanking a live custom-wired neon power strip off the wet tile and tossing it straight into the bathwater. Twenty-four million RGB colors flashed before your eyes as a massive electrical surge fried you mid-gasp. Permanently eliminated from Swipah!"
+        "8:45 AM Group Chat (from your best friend): \"OH MY GOD TURN ON THE NEWS RIGHT NOW—remember that Twitch streamer our friend went home with last night? Their 2 AM text said the oral under the RGB lights was literally life-changing.\"",
+        "\"Turns out at 3 AM they rolled over half-asleep and accidentally sat on her custom mechanical keyboard—snapping the spacebar clean in half and auto-forfeiting her live Ranked promotion match right in front of three thousand viewers.\"",
+        "\"Neighbors heard a blood-curdling shriek, and police found our friend deceased beside her glowing PC tower with a solid-aluminum artisan keyboard case embedded in their temple. Officially eliminated from Swipah for tanking her ELO.\""
       ],
-      "title": "Short-Circuited by Zara Neon..."
+      "title": "Ranked Match Rage-Quit by Zara Neon"
     }
   }
 };

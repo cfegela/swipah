@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for grace-takahashi
+// Bespoke Swipah date recaps for grace-takahashi
 export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for cozy Seattle ramen-bar romance, you instead watched Grace Takahashi check wind-shear advisories on her phone every ten minutes while critiquing your chopstick grip. Every time you leaned in at the wood counter, she shifted sideways to catch flight-crew group texts.",
-        "Back at her Capitol Hill loft, she slipped off her flight jacket and kissed you sharply against the entryway wall, letting your hands cup her toned 39-year-old waist while your cock stiffened eagerly. Sadly, the instant you reached under her green sleeveless top, her medevac pager chirped about a Cascade mountain rescue.",
-        "Grace zipped up her flight boots, handed you a chilled bottle of yuzu soda, and vanished toward Harborview's rooftop pad—leaving you with raging blue balls and zero orgasms."
+        "\"Hold still—wind gusts just spiked to twenty-four knots over Puget Sound, let me check the ceiling,\" Grace Takahashi announces, reaching straight past your hard cock to grab her phone off the nightstand. You're both completely naked in her Seattle bedroom, and she's frowning at an aviation weather radar like you're a grounded Cessna.",
+        "Trying to salvage the spark, you kiss down her stomach and ask how she likes it—which triggers an impatient sigh because she has zero tolerance for indecisive questions. When you hesitate three seconds between sliding inside her or going down on her, she actually taps her watch and tells you to commit to a flight plan.",
+        "Feeling less like a lover and more like a failing air-traffic controller, your erection packs its bags and leaves, and ten minutes later you're zipping your jacket in the chilly hallway."
       ],
-      "title": "Medevac-Blocked & Blue-Balled by Grace Takahashi!"
+      "title": "Grounded by Turbulence with Grace Takahashi"
     },
     "good": {
       "paragraphs": [
-        "After warm sake cups and tonkotsu ramen in Seattle, Grace pulled you back to her minimalist loft and took charge before the door even latched. Dropping smoothly to her knees in her jeans, she unbuckled your belt and wrapped her warm mouth around your hard cock with crisp precision.",
-        "Once you were slick and aching, she stripped naked, climbed astride your hips on the futon, and sank all the way down onto your shaft. Holding onto her athletic waist and squeezing her firm breasts, you thrust upward into her tight, wet pussy until she gasped into your neck.",
-        "Minor snag: right as you came hard inside her, her cat leaped off the bookshelf onto your bare calf. Still, a sleek, high-octane B+ night."
+        "Rich pork broth steam and misty Seattle rain drift down the alley behind a hidden Capitol Hill sake bar where Grace just ordered for both of you in four crisp seconds. Halfway through the second carafe, her hand slips under the table to stroke your hardening cock through your trousers, and dinner is officially over.",
+        "She pulls you straight into the dim, empty stairwell beside the coat alcove, hikes her skirt up to her waist, and presses her back against the brick wall. You sink your fingers into her soaking pussy first, making her bite her lip and gasp, before guiding your thick cock deep inside her.",
+        "Her athletic legs hook tightly around your hips as you fuck her fast and hard against the concrete, muffling her sharp, breathless climax with your mouth right before a busboy clatters past the door."
       ],
-      "title": "High-Altitude Quickie with Grace Takahashi!"
+      "title": "Stairwell Turbulence with Grace Takahashi"
     },
     "great": {
       "paragraphs": [
-        "Grace drove you out to a quiet Puget Sound cedar dock for an afternoon kayak paddle, laughing barefoot in her slate-blue bikini top before hauling you inside the cabin bedroom before sunset. Stripping naked with zero hesitation, she pressed your mouth straight onto her warm breasts.",
-        "You parted her athletic thighs and licked her dripping pussy slowly until her hips lifted off the quilt begging for your cock. Sliding deep inside her, you fucked her in strong, rhythmic strokes while holding her wrists pinned beside her head and watching her dark eyes lock onto yours.",
-        "Climbing on top to finish, she rode your dick relentlessly until she clenched down around you in a breathless climax that pulled an explosive orgasm deep inside her. Afterward you drank cold sake on the dock watching ferry lights cross the sound."
+        "FIVE STARS ON SWIPAH — Easily the best twelve-hour shift I have ever worked. Round one ignited at midnight in a tucked-away Seattle sake bar where Grace's filthy whispers under the cedar counter had me aching before the check even landed.",
+        "Round two moved straight to her Ballard houseboat deck under soft rain, where she dropped to her knees to suck my cock breathless, then rode me hard on the cushioned bench until her wet pussy clenched around me in a loud, shuddering climax. By 3 AM we were inside behind her blackout curtains, trading slow, dripping oral until neither of us could form a full sentence.",
+        "Finished at dawn with a freezing naked plunge into Puget Sound followed by steaming ramen in bed. Zero drama, maximum altitude—swipe right immediately."
       ],
-      "title": "Puget Sound Bliss with Grace Takahashi!"
+      "title": "Five-Star Midnight Flight with Grace Takahashi"
     },
     "murdered": {
       "paragraphs": [
-        "After late sake in Seattle, Grace brought you up to a quiet hospital rooftop helipad between flights to show off the night skyline beside a parked medevac bird. Pulling you into the dim aft medical bay, she unzipped your jeans and wrapped her hot mouth around your cock until you groaned.",
-        "Straddling your lap on the padded flight bench, she sank smoothly down onto your shaft with dark almond eyes locked onto yours. Right before finishing, you foolishly joked that flight nurses mostly just hand out motion-sickness bags at altitude.",
-        "Grace stopped moving instantly. Reaching smoothly above the bulkhead for a pre-loaded rocuronium paralytic vial and steel flight restraints, she pinned your wrists locked to the stretcher rail and clamped off your airway valve in total silence. Permanently eliminated from Swipah!"
+        "9:30 PM: Warm sake and razor-sharp banter at a hidden Seattle bar where Grace's thigh presses against yours until you're practically sprinting back to her loft. 11:15 PM: Naked and wildly turned on, she pulls a genuine medevac hoist harness from her gear closet, strapping you playfully to an exposed steel ceiling beam so she can ride your cock mid-air.",
+        "11:42 PM: Her wet pussy clenches tight around you as she bounces faster, both of you laughing and breathless—until the rusty decorative bolt anchoring the beam shears straight out of the timber with a deafening crack. Three hundred pounds of steel pulley and beam drop directly onto your chest while you're still clipped into the harness.",
+        "11:44 PM: Even a critical-care flight nurse can't triage a flattened ribcage in a third-floor walkup. You're pronounced dead on the bedroom hardwood—eliminated from Swipah by catastrophic cabin failure."
       ],
-      "title": "Air-Locked Forever by Grace Takahashi..."
+      "title": "Rigging Failure in Seattle by Grace Takahashi"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You dressed cute for a cozy Seattle ramen date, only for Grace Takahashi to spend seventy uninterrupted minutes recounting emergency ICU intubations over steamed edamame. Every flirty touch on her forearm earned a clinical briefing on hypothermia.",
-        "Inside her loft later, she finally pulled you close by the hallway mirror, kissing your neck while your fingers slipped beneath her green ribbed top. Just as she sighed against your mouth and your hand dipped inside her jeans, her flight team called for an urgent Peninsula transfer.",
-        "Grace pulled on her navy flight suit, pressed an umbrella into your hand for the rain, and hurried down the stairs, leaving you completely unsatisfied with zero orgasms delivered."
+        "Never take a woman with zero patience for indecisive ordering to a Capitol Hill izakaya with a six-page menu. Grace starts the night gorgeous and flirty, squeezing your thigh under the booth—until the couple at the next table spends four whole minutes agonizing out loud between spicy miso and shoyu ramen.",
+        "Grace's jaw sets, her flight-nurse command voice drops an octave, and she leans over the partition to bark a crisp sixty-second breakdown of broth sodium levels and basic adult decision-making. When the poor guy stammers back, Grace turns her laser glare on the overwhelmed server too, drawing dead silence across the entire dining room.",
+        "Mortified and sinking three inches down in your seat, you quietly leave cash for the sake on the wood, slip out into the Seattle drizzle, and leave her lecturing the bartender on operational efficiency."
       ],
-      "title": "Cleared for Departure by Grace Takahashi!"
+      "title": "Triage Meltdown at Dinner with Grace Takahashi"
     },
     "good": {
       "paragraphs": [
-        "After warm sake at a cozy Seattle counter, Grace brought you back to her loft and kissed you breathless before the rain even stopped drumming on the skylight. She peeled off her top, guided your mouth onto her warm breasts, and ground her hips steadily against your thigh.",
-        "Sliding her jeans down, you settled between her strong thighs and licked her wet clit steadily while curling two fingers deep inside her until she gasped, gripped your shoulder, and came shuddering against your mouth. Then she reversed positions and returned the favor with effortless focus.",
-        "Small flaw: halfway through your climax, a ferry horn echoed from Elliott Bay right outside. Still, a crisp, genuinely hot B+ night."
+        "★★★★★ 4.5/5 STARS — Deducting half a star only because my legs still won't carry me up Seattle hills properly. After a rainy morning paddle, Grace drew her heavy blackout curtains, poured two warm cups of unfiltered sake, and let the afternoon dissolve into the laziest, filthiest tease of my life.",
+        "No rush, no drama—just her strong, fearless hands peeling off my damp sweater and her warm mouth tracing every inch from my nipples down to my dripping clit. She ate my pussy with slow, patient circles that built into an unbearable ache until I came trembling against her tongue.",
+        "I flipped her onto the quilts and returned the favor with two fingers curled deep inside her while she gripped my hair and moaned. Would gladly get rained in with Nurse Takahashi any day."
       ],
-      "title": "Sake & Silk with Grace Takahashi!"
+      "title": "Blackout Curtains & Warm Sake with Grace Takahashi"
     },
     "great": {
       "paragraphs": [
-        "Grace booked a secluded Puget Sound cabin where you spent the whole afternoon paddling calm coves before locking the cedar doors at dusk. Stripping out of your damp swimsuits, she pinned you gently to the wool quilt and kissed every inch down your neck, chest, and stomach.",
-        "She parted your thighs and ate your pussy out deeply until your back arched off the bed and you came gasping into the sheets. Reversing roles, you climbed between her toned thighs and licked and fingered her relentlessly until she shuddered through two rolling orgasms.",
-        "You drifted off tangled together with tidewater lapping below the deck."
+        "\"Lie back, breathe steady, and follow my voice—I don't tolerate panic in my cabin,\" Grace purrs, clicking a silk blindfold behind your head in her candlelit Seattle bedroom. Her calm, commanding flight-nurse energy flips a switch you didn't even know you had, making your pussy soak the sheets before she even touches you.",
+        "Every brush of her ice-cold sake glass followed by her hot tongue against your clit sends electric jolts straight up your spine until you're arching and begging for more. When she straps on a sleek harness and guides it smoothly inside you, her fearless, steady thrusts drive you through two shaking orgasms while she whispers dirty praise in your ear.",
+        "By the time she unties the silk and lets you bury your face between her slick thighs for round three, you're both drenched, laughing, and completely wrecked."
       ],
-      "title": "Cascade Tidewater Bliss with Grace Takahashi!"
+      "title": "Cleared for Takeoff with Grace Takahashi"
     },
     "murdered": {
       "paragraphs": [
-        "After late sake in Seattle, Grace led you into her private rooftop storage room overlooking the wet city lights. Pushing you playfully onto a padded gear trunk, she peeled off your top and traced her hot tongue down between your thighs until your knees buckled.",
-        "Just as her skilled mouth brought you hovering right at the crest of release, you carelessly joked that critical care nurses basically just read monitors while doctors make the calls.",
-        "Grace stopped cold, stood up smoothly, and whipped a heavy aviation cargo strap around your wrists and throat before locking the pressurized oxygen locker shut around you. Permanently eliminated from Swipah!"
+        "Pitch-black silence wraps Grace's bedroom behind heavy blackout curtains after a glorious post-shift night of trading slow, dripping oral until 4 AM. Waking up thirsty around ten while she sleeps deeply beside you in earplugs, you pad across the floor for water and accidentally catch the curtain cord with your elbow.",
+        "A blazing shaft of Seattle morning sun slices straight across Grace's face, jolting her awake two hours before her sacred noon cutoff. Before you can even whisper an apology, her eyes go terrifyingly blank—calm, clinical, and completely devoid of mercy.",
+        "Without raising her voice once, she glides off the mattress, retrieves a pre-loaded potassium syringe from her med bag, and presses it neatly into your neck before you can clear the doorway. Your heart stops in six quiet seconds; Grace pulls the blackout curtains shut, slips her earplugs back in, and leaves you deceased—eliminated from Swipah."
       ],
-      "title": "Zero-Oxygened by Grace Takahashi..."
+      "title": "Curfew Violated by Grace Takahashi"
     }
   }
 };

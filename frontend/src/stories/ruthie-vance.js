@@ -1,71 +1,71 @@
-// Auto-generated bespoke Swipah date recaps for ruthie-vance
+// Bespoke Swipah date recaps for ruthie-vance
 export default {
   "straight": {
     "bad": {
+      "title": "Cockblocked by an Appalachian Barn Cat: Ruthie Vance",
       "paragraphs": [
-        "Hoping for a laid-back Asheville brewery evening, you instead watched Ruthie Vance run her thumb under the picnic table to check the joinery and groan audibly at the cheap pine screws. Every time you leaned against her shoulder, she pulled out a pocket tape measure.",
-        "Back at her cedar cabin studio, she tossed her canvas apron aside and kissed you warmly among the walnut shavings, letting you cup her breasts while your cock stiffened against your jeans. Sadly, the instant your hands reached her belt, her kiln-dried lumber supplier called about an early dawn delivery.",
-        "Ruthie tucked her pencil behind her ear, handed you a hand-turned cedar coaster as a consolation prize, and booted up her forklift—leaving you aching with blue balls and zero orgasms."
-      ],
-      "title": "Dovetail-Ditched & Blue-Balled by Ruthie Vance!"
+        "Cedar shavings and fresh espresso scent Ruthie's cozy Blue Ridge cabin as she tugs your flannel over your head and backs you onto her handmade walnut bedframe. Your cock is rock-hard against her hip, her calloused thumbs tracing your jawline—until a twenty-pound, one-eared barn cat named Chisels rockets through the open porch screen straight onto your bare chest.",
+        "Every time you try to roll Ruthie beneath you and slip inside her, Chisels yowls like a haunted banjo, bats furiously at your hanging balls, and plants his claws squarely into your ass cheek. Ruthie just laughs, murmurs that he's protective of his walnut headboard, and refuses to shut him outside because 'the raccoons get rowdy.'",
+        "After the third claw snag kills your erection for good, you pull your jeans on under the glare of a victorious feline and hike back to your car empty-handed."
+      ]
     },
     "good": {
+      "title": "Rainy Porch Slow Burn with Ruthie Vance",
       "paragraphs": [
-        "After hoppy IPAs under string lights in Asheville, Ruthie hauled you back to her cabin and kissed you breathless against the handcrafted oak kitchen island before the porch light even clicked off. She dropped smoothly to her knees and wrapped her warm mouth around your hard cock.",
-        "Once you were slick and desperate, she bent over the thick butcher-block counter, pushed her jeans down, and pulled you deep inside her wet pussy from behind. Her silver-streaked curls brushed your chest as you gripped her hips and fucked her until the glassware rattled.",
-        "Minor hiccup: right as you finished deep inside her, a stray wood clamp slid off the nearby counter onto your bare foot. Still, an earthy, wonderfully hot B+ night."
-      ],
-      "title": "Butcher-Block Quickie with Ruthie Vance!"
+        "Honestly, the best foreplay in Asheville turns out to be two hours of misty mountain rain and zero hurry. Ruthie starts the afternoon sketching cabinet joints on coffee-shop napkins while teasing you over iced espresso, letting the tension simmer until you're practically vibrating in your chair.",
+        "Back on her cabin daybed, she takes her sweet time unbuttoning your shirt, dragging her warm, calloused palms down your stomach until your cock aches for her touch. She wraps her soft lips around your shaft, sucking you slow and sloppy while her eyes lock onto yours, then straddles your hips and eases her wet pussy down inch by agonizing inch.",
+        "With rain drumming on the tin roof, she rocks against you in lazy, deep circles that build into a breathless, sweat-slicked gallop until you both climax in a tangled, smiling heap."
+      ]
     },
     "great": {
+      "title": "Workshop Bench Fantasy with Ruthie Vance",
       "paragraphs": [
-        "Ruthie invited you up to her Blue Ridge cabin deck on Sunday morning, pouring strong iced coffee before leading you straight back inside to her sunlit loft bed before noon. Stripping out of her rust tank top, she pulled your mouth onto her warm 52-year-old breasts with a wicked grin.",
-        "You settled between her thighs and licked her dripping pussy deeply until she arched off the quilt begging for your cock. Sliding deep inside her, you fucked her in long, rhythmic strokes while holding her strong carpenter forearms pinned beside her head.",
-        "Climbing astride you to finish, she ground her hips smoothly until you came hard inside her right as she shuddered through a loud climax. You spent the afternoon lounging naked on the deck watching mountain mist drift past."
-      ],
-      "title": "Blue Ridge Loft Bliss with Ruthie Vance!"
+        "Sawdust still clings to Ruthie's tank top as she pins your wrists against the massive walnut workbench in her Asheville woodshop and murmurs, \"Don't move a muscle until I say so.\" You never knew you had a thing for a fifty-two-year-old master carpenter taking total command—until her calloused hand unzips your jeans and strokes your throbbing cock with firm, unhurried authority.",
+        "She drops to her knees on the cedar shavings to swallow you deep, then hops straight up onto the smooth walnut slab, spreads her thighs wide, and orders you to eat her pussy until she shakes. The second she comes hard against your tongue, she pulls you up, guides your dick into her soaking heat, and wraps her legs tight around your waist as you pound her against the heavy bench.",
+        "Three glorious rounds later—finishing with her bent over a stack of raw maple planks while you grip her hips and groan—you're covered in sawdust, totally spent, and begging for a permanent apprenticeship."
+      ]
     },
     "murdered": {
+      "title": "Buncombe County Incident Report: Ruthie Vance",
       "paragraphs": [
-        "After late beers in Asheville, Ruthie brought you into her fragrant walnut woodshop after hours to show off a custom four-poster bedframe. Pushing you back onto a thick canvas drop cloth beside the planer, she wrapped her lips around your cock until you groaned helplessly.",
-        "Sinking smoothly down onto your shaft, she rode you steadily with warm hazel eyes locked onto yours. Right before climax, you jokingly remarked that custom cabinetry is basically just overpriced IKEA with nicer wood.",
-        "Ruthie stopped moving instantly. Before you could roll clear, she grabbed a heavy steel bar clamp off the workbench, cranked it locked across your chest onto the oak table, and slid a razor-sharp Japanese pull-saw cleanly across your throat. Permanently eliminated from Swipah!"
-      ],
-      "title": "Clamped & Planed by Ruthie Vance..."
+        "BUNCOMBE COUNTY CORONER REPORT — CASE #884-RV: Victim was invited to suspect Ruthie Vance's Asheville cabin for wine and intimacy. Witness texts confirm the pair engaged in vigorous, consensual sex on a custom walnut bedframe, with victim praising suspect's 'incredible hands' at 10:12 PM.",
+        "Forensic reconstruction indicates the homicide was triggered at 10:45 PM when victim innocently admitted to owning an IKEA particleboard nightstand back home and offered to help assemble a flat-pack bookshelf on Sunday. Suspect reportedly snapped over her strict 'no cheap veneer' household doctrine.",
+        "Victim was subsequently bound with woodworker's clamps and sealed permanently inside a custom mitered walnut credenza with zero ventilation. Victim was pronounced deceased at the scene and officially eliminated from Swipah."
+      ]
     }
   },
   "gay": {
     "bad": {
+      "title": "Cedar Allergy Ambush at Ruthie Vance's Cabin",
       "paragraphs": [
-        "You dressed cute for an Asheville craft beer evening, only for Ruthie Vance to spend eighty uninterrupted minutes diagramming mortise-and-tenon kitchen islands on damp coasters. Every time you touched her knee, she pointed out poorly mitered bar trim.",
-        "Inside her cedar studio afterward, she finally kissed you deeply by the lumber rack, letting your fingers slide under her heather henley to tease her soft breasts. Just as she gasped against your mouth and your hand dipped inside her shorts, her shop humidity alarm started shrieking.",
-        "Ruthie rushed off to adjust her kiln vents, pressed a cedar sachet into your palm, and left you completely unsatisfied on the porch steps with zero orgasms delivered."
-      ],
-      "title": "Miter-Blocked by Ruthie Vance!"
+        "Your shirt is already on the floor and Ruthie's lips are trailing hotly down your collarbone onto your bare breasts when you inhale a lungful of fresh cedar shavings drifting in from her attached Asheville woodshop. Instantly, your nose explodes into a violent, five-sneeze volley straight into her hair.",
+        "Trying to power through, you kiss her back and slide a hand between her thighs—only for your eyes to swell shut like bruised plums while hives bloom across your neck and chest. Ruthie pauses mid-groan, flicks on the bedside lamp, and gasps at the sight of you wheezing like a punctured bellows.",
+        "Instead of getting your pussy eaten under the quilts, you spend the rest of the night sitting bolt upright on her porch with a cold compress and two Benadryl, waiting for your rideshare while your sinuses whistle."
+      ]
     },
     "good": {
+      "title": "Calloused Thumbs, Five-Star Climax with Ruthie Vance",
       "paragraphs": [
-        "After two cold IPAs in Asheville, Ruthie brought you back to her warm woodshop loft and kissed you slow and deep before your jacket even hit the chair. She peeled off her henley, pressed your face into her warm breasts, and rocked eagerly against your leg.",
-        "Sliding her jeans down, you settled between her thighs and licked her soaked clit steadily while curling two fingers deep inside her until she gasped and came trembling against your face. Then she flipped you beneath her and returned the favor with steady, calloused tenderness.",
-        "Small snag: halfway through your climax, a stack of walnut offcuts toppled near the doorway. Still, a grounded, deeply hot B+ night."
-      ],
-      "title": "Woodshop Loft Heat with Ruthie Vance!"
+        "Morning-after voice note to your best friend: \"Okay, remember how I joked that Ruthie's carpenter hands were going to feel like sandpaper? I owe the entire Blue Ridge Mountains an apology.\"",
+        "\"Girl, once we got past her inspecting my bathroom vanity dovetails—yes, she actually did that—she pushed me back on the mattress and used those strong, calloused thumbs to spread me wide. Her tongue on my clit was pure magic, and when she curled two fingers deep inside my pussy, the steady leverage she had literally made me scream into the pillows.\"",
+        "\"I returned the favor until her thighs clamped around my ears and she soaked the sheets, and this morning she made me espresso smelling like cedar and sex. I am officially obsessed.\""
+      ]
     },
     "great": {
+      "title": "Five-Star Cabin Review: Ruthie Vance",
       "paragraphs": [
-        "Ruthie cleared her whole Sunday in the Blue Ridge hills, kicking things off with iced coffee on the sunlit cabin deck before carrying you inside to the handmade walnut bed. Naked under cool linen sheets, she kissed every inch down your neck, breasts, and stomach.",
-        "She parted your thighs and ate your pussy out slowly and thoroughly until your legs shook and you came gasping into the pillows. Pulling her beneath you, you worshipped her soft, responsive 52-year-old body until she gripped your shoulders and cried out through two back-to-back orgasms.",
-        "You dozed off wrapped in each other's arms with mountain wind rustling the pines outside."
-      ],
-      "title": "Asheville Ridge Bliss with Ruthie Vance!"
+        "★★★★★ (5/5 Stars) — Woke up at 11 AM in a sun-drenched Asheville cabin wearing nothing but Ruthie's flannel, trying to remember how my underwear ended up draped over a wood lathe. Piecing last night together earns every single star: smoky bourbon by the fire, her strong hands lifting me onto the walnut counter, and her mouth devastating my wet pussy until my knees gave out.",
+        "Highlights included Ruthie strapping on a sleek harness in the firelight, flipping me onto my hands and knees on the braided rug, and fucking me with slow, deep precision until I came twice in ten minutes. Afterward, I straddled her face and rode her tongue until we were both slick with sweat and laughing breathlessly.",
+        "Pros: Unmatched craftsmanship in bed, endless stamina, and fresh iced coffee on the porch overlooking misty ridges. Cons: None—already booking a repeat stay."
+      ]
     },
     "murdered": {
+      "title": "Heirloom Trap in the Blue Ridge by Ruthie Vance",
       "paragraphs": [
-        "After closing down an Asheville taproom, Ruthie led you into her quiet woodshop to admire a carved walnut dining bench. Pressing you back onto the smooth padded wood, she peeled off your top and traced her warm tongue down between your thighs until your knees went weak.",
-        "Just as her mouth brought you right to the brink of release, you joked that handcrafted furniture looks basically identical to mid-range store-bought stuff once it's painted.",
-        "Ruthie went ice cold, stood up smoothly, and clamped your wrists into her heavy cast-iron bench vise before dropping the massive industrial dust-collector hood straight over your head and sealing the intake valve. Permanently eliminated from Swipah!"
-      ],
-      "title": "Vise-Locked Forever by Ruthie Vance..."
+        "The whole romantic cabin getaway was a masterpiece of misdirection from the very first pour of iced espresso. Ruthie lured you up the misty Asheville ridge with warm mountain charm, peeled your clothes off beside the hearth, and ate your pussy with slow, hypnotic devotion until you melted boneless against her quilts.",
+        "Still trembling in the afterglow, you sip the spiced cider she hands you—never noticing the faint earthy bitterness of wild hemlock steeped beneath the cinnamon. As your limbs turn to lead, Ruthie calmly pulls a sketched blueprint from her apron pocket showing a hollow walnut bench built to your exact height.",
+        "By the time your heartbeat slows to a stop, she's already sanding the final coat of linseed oil over your custom pine box. You're dead before the mountain fog lifts, quietly eliminated from Swipah."
+      ]
     }
   }
 };

@@ -3,69 +3,69 @@ export default {
   "straight": {
     "bad": {
       "paragraphs": [
-        "Hoping for a fun Tulsa steakhouse night, you instead spent seventy minutes listening to Dale Henderson diagnose a squeaking serpentine belt on a stranger's truck outside the patio window. Every time you slid closer in the booth, he pulled out grease-stained injector diagrams on his phone.",
-        "Back at his ranch house, his heavy diesel-mechanic arms pulled you onto his lap on the leather sofa, your hands sliding under his flannel while his big palm squeezed your ass and got you wet. Just as you unzipped his jeans and stroked his thick cock hard, his shop dispatch rang about an overturned gravel hauler on I-44.",
-        "Dale sighed, buckled up his belt, and grabbed his heavy Maglite—leaving you aching and completely unsatisfied on his living room couch."
+        "10:45 PM parking-lot debrief to the group chat: \"Girl, I am sitting in my car crying laughing because Dale Henderson is built like a gorgeous Oklahoma bear and I was literally soaking wet on his quilt—until a diesel truck drove past his house.\"",
+        "\"I swear to God, he had two fingers halfway inside my panties when a loud pickup rumbled down the street. Dale froze solid, ripped the curtains open completely naked, and spent twenty straight minutes lecturing me about clogged fuel injectors and turbo lag while his salt-and-pepper goatee shook with passion.\"",
+        "\"Then he came back to bed and asked if I minded him putting a Peterbilt engine-rebuild video on the TV for 'background noise.' I grabbed my purse and sprinted for the porch.\""
       ],
-      "title": "Roadside-Called & Left High and Dry by Dale Henderson!"
+      "title": "Injector Interruption at Dale Henderson's"
     },
     "good": {
       "paragraphs": [
-        "After smoky Tulsa brisket and cold Lone Star pitchers, Dale led you into his bedroom and eased you onto the quilt with big, surprisingly gentle hands. Dropping between your thighs, his salt-and-pepper goatee brushed your skin as he licked your clit until you gasped.",
-        "He slid his thick cock deep inside your wet pussy and rolled his husky hips in slow, heavy thrusts that hit every spot inside you. His broad chest kept you pinned warm and safe beneath him.",
-        "Minor hiccup: his heavy steel watch caught a curl of your hair right as he came deep inside you. Still, a big, satisfying B+ night."
+        "Hickory smoke drifts off Dale's backyard smoker as he tries to show off his famous homemade brisket rub—only to trip over his own toolbox on the steps and splash warm, tangy sauce straight across your white tank top. Both of you freeze for half a second before erupting into belly laughs.",
+        "Insisting on rinsing the shirt immediately, he steers you inside his dim kitchen, peels the sticky top cleanly over your head, and pauses—his husky frame going warm and still as his big hands cup your bare breasts. Before you know it, he lifts you onto the oak counter, parts your thighs, and licks your wet pussy with slow, patient devotion until your heels drum the cabinets.",
+        "When he carries you to the bedroom and sinks his thick cock deep inside you, his big, steady thrusts make sure you finish first—loud and shaking—before he buries himself with a deep groan."
       ],
-      "title": "Brisket & Bear-Hug Sex with Dale Henderson!"
+      "title": "Spilled Brisket Sauce with Dale Henderson"
     },
     "great": {
       "paragraphs": [
-        "Dale drove you out to Grand Lake at sunset, grilled ribeyes on the back deck, and carried you straight to his cedar four-poster bed while the Oklahoma crickets sang outside. Stripping off your dress slowly, he kissed down your stomach and ate your pussy with unhurried, devoted precision until your legs shook.",
-        "Pulling your hips to the edge of the mattress, he sank his thick cock to the root and fucked you in deep, rhythmic strokes while his big calloused thumbs circled your clit. You came hard around him, panting his name into his broad shoulder.",
-        "He emptied deep inside you seconds later and pulled you flush against his warm husky chest, both of you drifting off under the ceiling fan."
+        "\"Forget the porch beers, sweetheart—I've been thinking about getting my hands on you since Tuesday,\" Dale rumbles, kicking his front door shut before lifting you cleanly off your feet and pinning you against the hallway paneling. Clothes barely survive three steps past the threshold.",
+        "His broad, husky shoulders pin you to the king mattress as he worships every inch of your body, taking his sweet time between your thighs until his salt-and-pepper goatee is soaked and you're trembling through your first climax. Then he slides his thick cock deep into your dripping pussy, setting a heavy, unhurried pace that pulls two more breathless orgasms straight out of your chest.",
+        "Hours later, you're curled warm against his big bear chest eating leftover smoked ribs naked in bed, already plotting how to keep this steady Oklahoma man all to yourself."
       ],
-      "title": "Grand Lake Heaven with Dale Henderson!"
+      "title": "Past the Threshold with Dale Henderson"
     },
     "murdered": {
       "paragraphs": [
-        "After closing down a Tulsa honky-tonk, Dale invited you back to his quiet diesel repair bay after hours to see his restored Peterbilt sleeper cab. Climbing onto the plush bunk in the dim shop light, he kissed between your thighs until you begged for him inside you.",
-        "Sliding his thick cock deep into your soaked pussy, his heavy arms held you tight. Right as you neared climax, you jokingly asked if he only worked on big rigs because he couldn't pass a real automotive tech exam.",
-        "Dale stopped dead cold. Before you could roll off the bunk, he clamped one huge hand over your mouth, reached down for a 24-inch forged chrome torque wrench beside the toolbox, and crushed your skull before sealing your body inside an empty fifty-five-gallon waste oil drum. Permanently deleted from Swipah!"
+        "Golden Oklahoma sunset shimmers across Grand Lake as Dale pulls his fishing skiff into a quiet timber cove, wrapping his big, warm arms around you on the cushioned bench. His kiss tastes like cold beer and hickory smoke, and within minutes he's peeling your sundress off and sinking his thick cock deep into your wet pussy while the water laps softly against the hull.",
+        "Boneless and glowing in his heavy bear hug afterward, you laugh softly as he pours you a thermos cup of sweet tea—only realizing something is horribly wrong when your fingers go numb and your head drops onto his broad shoulder. His warm laugh never even falters as he calmly pulls a length of heavy excavator chain from beneath the deck.",
+        "Murmuring that Grand Lake keeps a quiet man's secrets better than Tulsa ever could, Dale loops the iron links securely around your waist and eases you smoothly over the gunwale into forty feet of dark water. You're pronounced dead at the bottom of the cove and eliminated from Swipah."
       ],
-      "title": "Torque-Wrenched by Dale Henderson..."
+      "title": "Deep Water at Grand Lake with Dale Henderson"
     }
   },
   "gay": {
     "bad": {
       "paragraphs": [
-        "You showed up in Tulsa ready for a big rugged bear night, only for Dale Henderson to spend an hour arguing about Cummins versus Duramax cylinder heads over cold draft beer. Every flirtatious rub on his husky thigh earned another diesel oil-grade lecture.",
-        "Back at his house, he kissed you deeply against the kitchen island and reached into your jeans, getting your cock throbbing hard while his thick hand squeezed your ass. Right as you dropped to your knees and unbuttoned his Carhartts, his buddy's tow truck rolled down the gravel driveway with a blown radiator hose.",
-        "Dale apologized, grabbed his wrenches, and left you kneeling hard and frustrated by the refrigerator."
+        "\"Is this bottled grocery-store sugar slop?! You oughta be ashamed serving this in Tulsa!\" Dale booms across a crowded neighborhood barbecue joint, slamming a plastic squeeze bottle onto the checkered tablecloth while your ribs freeze halfway to your mouth.",
+        "You'd been flirting hard all evening—his husky shoulders filling out his flannel and his thick knee pressing warmly against yours under the booth. Instead of letting it go, Dale stands up, marches straight to the kitchen window demanding to speak to the pitmaster, and launches into a booming fifteen-minute lecture on vinegar-pepper ratios and personal honor.",
+        "By the time the manager hands you your takeout boxes just to clear the dining room, every patron is staring, your hard-on has evaporated into thin air, and you ditch him at the parking lot."
       ],
-      "title": "Diesel-Blocked by Dale Henderson!"
+      "title": "Barbecue Sauce Meltdown with Dale Henderson"
     },
     "good": {
       "paragraphs": [
-        "After sharing smoked ribs and bourbon in Tulsa, Dale guided you into his bedroom and kicked off his steel-toe boots. Dropping onto his knees, the husky 54-year-old took your cock deep down his throat while his salt-and-pepper goatee tickled your balls.",
-        "Rolling you onto your stomach, he slicked up his thick cock, pushed inside your tight hole slowly, and pounded steady, heavy strokes that had you moaning into the pillows.",
-        "Minor hiccup: his dog scratched furiously at the bedroom door right before he finished inside you. Still, a warm, dirty B+ night."
+        "Diesel grease and warm cedar linger in the darkened repair bay of Dale's Tulsa shop as he rolls the steel bay door halfway down and backs you straight against the chrome fender of a parked Peterbilt. Dinner never even stood a chance—one look at his broad chest and wicked grin had you both ditching the restaurant.",
+        "He drops to his knees on the rubber floor mat, unzips your jeans, and swallows your cock deep with wet, unhurried enthusiasm while his big calloused hands grip your ass. Standing up to kiss the breath out of you, he bends you over the heavy steel bumper, slicks up his thick dick, and drives deep inside your hole.",
+        "His husky weight pins you solidly against the warm hood as he fucks you steady and deep until you shoot across the floor and he groans buried to the hilt."
       ],
-      "title": "Solid Bear Session with Dale Henderson!"
+      "title": "After-Hours Diesel Bay with Dale Henderson"
     },
     "great": {
       "paragraphs": [
-        "Dale spent all Sunday cooking brisket on his Grand Lake deck before pulling you into the cabin bedroom, peeling off your shirt, and kissing down your chest with smoky, bourbon-warm lips. Pushing your legs up, he rimmed your hole breathless until you begged for his cock.",
-        "He slid deep inside you in one heavy push and fucked you slow and deep, his husky body blanketing yours while his calloused hand stroked your cock in perfect rhythm. You shot thick ropes across your stomach right as he groaned and flooded your hole.",
-        "Both of you lay tangled in sweat, laughing softly over cold beers afterward."
+        "Nobody tells you a fifty-four-year-old Tulsa diesel mechanic can ruin you across three separate zip codes in a single night. It kicks off at sunset on a quiet Grand Lake dock, where Dale's big hand slips down the back of your jeans and has you sucking his thick cock beside the bobbing skiff.",
+        "Back at his house, hickory smoke curls from his porch smoker while he bends you over the wooden railing, rims your hole with greedy, bearded heat, and fucks you hard under the Oklahoma stars until your legs give out. Then he carries you straight into his king bed for a slow, heavy midnight marathon where he makes sure you finish first—twice—before burying himself deep inside you.",
+        "Waking up wrapped in his husky arms with fresh coffee and smoky brisket waiting on the stove, you realize you've officially found your favorite bear."
       ],
-      "title": "Lakefront Bear Bliss with Dale Henderson!"
+      "title": "Grand Lake to King Bed with Dale Henderson"
     },
     "murdered": {
       "paragraphs": [
-        "After last call at a Tulsa roadhouse, Dale brought you into his locked diesel shop after hours and led you up into the leather sleeper cab of a semi-truck. Sucking your cock until you groaned, he slicked up and pushed deep inside your hole.",
-        "His big husky frame hammered down on you in the quiet garage. Right as you approached climax, you laughed and teased that heavy equipment mechanics were just grease monkeys too slow for clean tech work.",
-        "Dale's warm expression froze. Pinning your shoulders into the sleeper mattress with one forearm, he grabbed a steel breaker bar off the cab floor and caved your ribs and skull in before welding the scrap-iron hopper shut over you. Permanently eliminated from Swipah!"
+        "TULSA COUNTY MEDICAL EXAMINER — INCIDENT REPORT #7704: Subject attended an after-hours date with heavy equipment mechanic Dale Henderson inside his private commercial garage. Scene evidence confirms intense consensual sexual activity occurred directly beneath a fourteen-ton Peterbilt rig elevated on an aging hydraulic shop lift.",
+        "According to shop-camera timestamps, Henderson braced subject against the hydraulic control pillar while penetrating subject from behind at vigorous speed. Mid-climax, subject's shoulder inadvertently depressed the emergency pressure-release lever, triggering a catastrophic hydraulic seal failure.",
+        "The fourteen-ton tractor cab dropped six feet in under half a second, flattening both the lift arms and the subject beneath the front axle before Henderson could roll clear. Subject was pronounced deceased at the scene and eliminated from Swipah."
       ],
-      "title": "Breaker-Barred by Dale Henderson..."
+      "title": "Hydraulic Release Report #7704: Dale Henderson"
     }
   }
 };
