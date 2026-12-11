@@ -179,6 +179,18 @@ export async function fetchGameRoundState(roomId) {
 }
 
 /**
+ * End an active game (Host only) and transition all players to the Scoring Summary.
+ */
+export async function endGame(roomId) {
+  const { data, error } = await supabase.rpc('end_game', {
+    p_room_id: roomId,
+  });
+
+  if (error) throw error;
+  return data;
+}
+
+/**
  * Leave a room.
  */
 export async function leaveRoom(roomId) {

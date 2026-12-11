@@ -7,6 +7,7 @@ import {
   joinRoom,
   fetchRoom,
   leaveRoom,
+  endGame,
   subscribeToRoom,
   startGame,
   fetchGameRoundState,
@@ -22,6 +23,7 @@ let currentRoundProfiles = [];
 let currentProfileIdx = 0;
 let myLikes = [];
 let myMatches = [];
+let myDateHistory = [];
 let chosenDateProfileId = null;
 let isResolvingDate = false;
 let lastSeenRound = 0;
@@ -1003,6 +1005,7 @@ function showLandingView() {
   currentProfileIdx = 0;
   myLikes = [];
   myMatches = [];
+  myDateHistory = [];
   chosenDateProfileId = null;
   isResolvingDate = false;
   lastSeenRound = 0;
@@ -1901,7 +1904,17 @@ function renderGameCompleted() {
   if (!gameCompletedSection || !completedStandingsList) return;
   gameCompletedSection.classList.remove('hidden');
 
-  const allMurdered = currentPlayers.length > 0 && currentPlayers.every((p) => p.is_murdered);
+  const sortedPlayers = [...currentPlayers].sort((a, b) => {
+    if (a.is_murdered !== b.is_murdered) return a.is_murdered ? 1 : -1;
+    return (b.score ?? 0) - (a.score ?? 0);
+  });
+
+  const livingPlayers = sortedPlayers.filter((p) => !p.is_murdered);
+  const allMurdered = currentPlayers.length > 0 && livingPlayers.length === 0;
+  const topScore = livingPlayers.length > 0 ? (livingPlayers[0].score ?? 0) : null;
+  const winners = livingPlayers.filter((p) => (p.score ?? 0) === topScore);
+  const roundsPlayed = currentRoom?.current_round || 1;
+
   const completedHeroIcon = document.getElementById('completed-hero-icon');
   const completedHeadline = document.getElementById('completed-headline');
   const completedSubtitle = document.getElementById('completed-subtitle');
@@ -1910,27 +1923,45 @@ function renderGameCompleted() {
     completedHeroIcon.textContent = allMurdered ? '💀 🪦 🕯️' : '🏆 💘 ✨';
   }
   if (completedHeadline) {
-    completedHeadline.textContent = allMurdered ? 'Total Wipeout!' : 'Game Over!';
+    if (allMurdered) {
+      completedHeadline.textContent = 'Total Wipeout!';
+    } else if (winners.length === 1) {
+      completedHeadline.textContent = `${winners[0].display_name} Wins!`;
+    } else if (winners.length > 1) {
+      completedHeadline.textContent = `It's a Tie!`;
+    } else {
+      completedHeadline.textContent = 'Final Scoring Summary';
+    }
   }
   if (completedSubtitle) {
-    completedSubtitle.textContent = allMurdered
-      ? 'Every player was murdered before surviving all 10 rounds. Here are the final standings!'
-      : `All ${TOTAL_ROUNDS} rounds are complete! Here are the final standings.`;
+    if (allMurdered) {
+      completedSubtitle.textContent = `Every player was murdered by Round ${roundsPlayed} of ${TOTAL_ROUNDS}. Here's how everyone finished.`;
+    } else if (roundsPlayed >= TOTAL_ROUNDS) {
+      completedSubtitle.textContent = `All ${TOTAL_ROUNDS} rounds complete! Here's the final scoring breakdown.`;
+    } else {
+      completedSubtitle.textContent = `Game ended on Round ${roundsPlayed} of ${TOTAL_ROUNDS}. Here's the final scoring breakdown.`;
+    }
   }
-
-  const sortedPlayers = [...currentPlayers].sort((a, b) => {
-    if (a.is_murdered !== b.is_murdered) return a.is_murdered ? 1 : -1;
-    return (b.score ?? 0) - (a.score ?? 0);
-  });
 
   completedStandingsList.innerHTML = sortedPlayers
     .map((p, idx) => {
       const isMe = p.user_id === currentUser?.id;
-      const isWinner = idx === 0 && !p.is_murdered;
+      const isWinner = !p.is_murdered && (p.score ?? 0) === topScore;
       const rowClass = p.is_murdered ? 'murdered' : isWinner ? 'winner' : 'ready';
       const rankBadge = p.is_murdered ? '💀' : isWinner ? '👑' : `#${idx + 1}`;
       const scoreText = p.is_murdered ? 'Murdered' : `${p.score ?? 0} pts`;
-      const datesText = typeof p.dated_count === 'number' ? ` • ${p.dated_count} date${p.dated_count === 1 ? '' : 's'}` : '';
+
+      const breakdownParts = [];
+      if (p.great_count > 0) breakdownParts.push(`🌟 ${p.great_count}`);
+      if (p.good_count > 0) breakdownParts.push(`😊 ${p.good_count}`);
+      if (p.bad_count > 0) breakdownParts.push(`🚩 ${p.bad_count}`);
+      if (p.is_murdered) {
+        breakdownParts.push(p.murdered_by_name ? `💀 by ${p.murdered_by_name}` : '💀 Eliminated');
+      }
+      const subText =
+        breakdownParts.length > 0
+          ? breakdownParts.join(' • ')
+          : `${p.dated_count || 0} date${p.dated_count === 1 ? '' : 's'}`;
 
       return `
         <div class="dating-player-row ${rowClass}">
@@ -1938,7 +1969,7 @@ function renderGameCompleted() {
             <span style="font-size: 1.1rem; min-width: 1.5rem; text-align: center;">${rankBadge}</span>
             <div>
               <strong style="color: ${p.is_murdered ? '#ef4444' : '#fff'};">${escapeHtml(p.display_name)} ${isMe ? '(You)' : ''}</strong>
-              <div style="font-size: 0.78rem; color: var(--text-muted);">Player ${p.seat_number}${escapeHtml(datesText)}</div>
+              <div style="font-size: 0.78rem; color: var(--text-muted);">${escapeHtml(subText)}</div>
             </div>
           </div>
           <span style="font-size: 0.9rem; font-weight: 700; color: ${p.is_murdered ? '#fca5a5' : isWinner ? '#facc15' : '#4ade80'};">
@@ -1948,6 +1979,44 @@ function renderGameCompleted() {
       `;
     })
     .join('');
+
+  const historyBox = document.getElementById('completed-date-history-box');
+  const historyList = document.getElementById('completed-date-history-list');
+  if (historyBox && historyList) {
+    if (Array.isArray(myDateHistory) && myDateHistory.length > 0) {
+      historyBox.classList.remove('hidden');
+      const outcomeMeta = {
+        great: { icon: '🌟', label: '+1000 pts', color: '#facc15' },
+        good: { icon: '😊', label: '+500 pts', color: '#4ade80' },
+        bad: { icon: '🚩', label: '-500 pts', color: '#fb923c' },
+        murdered: { icon: '💀', label: 'Murdered', color: '#ef4444' },
+      };
+      historyList.innerHTML = myDateHistory
+        .map((d) => {
+          const meta = outcomeMeta[d.date_outcome] || { icon: '💘', label: `${d.date_points || 0} pts`, color: '#cbd5e1' };
+          const avatarHtml = d.avatar_url
+            ? `<img src="${escapeHtml(d.avatar_url)}" alt="${escapeHtml(d.profile_name)}" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex-shrink: 0;" />`
+            : `<span style="font-size: 1.1rem; min-width: 34px; text-align: center;">${meta.icon}</span>`;
+          return `
+            <div class="dating-player-row ${d.date_outcome === 'murdered' ? 'murdered' : 'ready'}">
+              <div style="display: flex; align-items: center; gap: 0.65rem;">
+                ${avatarHtml}
+                <div>
+                  <strong style="color: #fff;">R${d.round_number}: ${escapeHtml(d.profile_name)}</strong>
+                  <div style="font-size: 0.76rem; color: var(--text-muted);">${escapeHtml(d.occupation || '')}</div>
+                </div>
+              </div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: ${meta.color}; white-space: nowrap;">
+                ${meta.icon} ${escapeHtml(meta.label)}
+              </span>
+            </div>
+          `;
+        })
+        .join('');
+    } else {
+      historyBox.classList.add('hidden');
+    }
+  }
 }
 
 // Switch to Active Game View
@@ -1969,6 +2038,7 @@ async function loadAndShowGameView() {
     currentRoundProfiles = state.profiles || [];
     myLikes = state.my_likes || [];
     myMatches = state.my_matches || [];
+    myDateHistory = state.my_date_history || [];
 
     const roundLogKey = `${currentRoom.id}:${currentRoom.current_round}`;
     if (roundLogKey !== lastLoggedRoundKey && currentRoundProfiles.length > 0) {
@@ -2003,6 +2073,8 @@ async function loadAndShowGameView() {
       stopPolling();
       clearDateInProgressTimer();
       closeRoundStartModal();
+      closeMatchModal();
+      closeEndGameModal();
       profileSwipeSection.classList.add('hidden');
       waitingRoundOverlay.classList.add('hidden');
       datingPhaseSection.classList.add('hidden');
@@ -2366,9 +2438,9 @@ btnConfirmEndGame.addEventListener('click', async () => {
   btnConfirmEndGame.textContent = 'Ending...';
 
   try {
-    await leaveRoom(currentRoom.id);
+    await endGame(currentRoom.id);
     closeEndGameModal();
-    showLandingView();
+    await loadAndShowGameView();
   } catch (err) {
     showAlert('Failed to end game: ' + err.message);
   } finally {

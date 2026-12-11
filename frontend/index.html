@@ -164,7 +164,7 @@
         <div class="modal-card" style="text-align: center;">
           <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: #ef4444;">End Game?</h3>
           <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 1.5rem;">
-            Are you sure you want to end the game? This will close the room and return all players to the home screen.
+            Are you sure you want to end the game now? All players will be taken to the final scoring summary.
           </p>
           <div class="actions-row modal-actions-row">
             <button id="btn-cancel-end-game" class="btn btn-secondary">
@@ -458,23 +458,27 @@
           </div>
         </div>
 
-        <!-- Game Completed Section (Shown after 10 rounds or if all players are eliminated) -->
+        <!-- Game Completed Scoring Summary Section -->
         <div id="game-completed-section" class="dating-phase-section hidden">
           <div class="card dating-card">
             <div class="zero-matches-hero">
               <div class="zero-matches-icon" id="completed-hero-icon">🏆 💘 ✨</div>
-              <h2 class="zero-matches-headline" id="completed-headline">Game Over!</h2>
+              <h2 class="zero-matches-headline" id="completed-headline">Final Scoring Summary</h2>
             </div>
             <div class="date-story-box" style="text-align: center;">
-              <p id="completed-subtitle">All 10 rounds are complete! Here are the final standings.</p>
+              <p id="completed-subtitle">Here are the final standings!</p>
             </div>
             <div class="dating-players-status-box" style="margin-top: 0; margin-bottom: 1rem;">
               <div class="dating-status-title">Final Standings</div>
               <div id="completed-standings-list" class="dating-players-list"></div>
             </div>
+            <div id="completed-date-history-box" class="dating-players-status-box hidden" style="margin-top: 0; margin-bottom: 1rem;">
+              <div class="dating-status-title">Your Date History</div>
+              <div id="completed-date-history-list" class="dating-players-list"></div>
+            </div>
             <div class="dating-actions">
               <button id="btn-completed-home" class="btn btn-primary date-btn-action">
-                Back to Home
+                Back to Start Page
               </button>
             </div>
           </div>
