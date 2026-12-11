@@ -25,6 +25,7 @@ let myMatches = [];
 let chosenDateProfileId = null;
 let isResolvingDate = false;
 let lastSeenRound = 0;
+const TOTAL_ROUNDS = 10;
 let lastLoggedRoundKey = '';
 let isSubmittingLike = false;
 let dateInProgressTimerId = null;
@@ -443,7 +444,10 @@ function closeEndGameModal() {
 }
 
 function openRoundStartModal(roundNumber) {
-  modalRoundTitle.textContent = `Round ${roundNumber}`;
+  modalRoundTitle.textContent =
+    roundNumber >= TOTAL_ROUNDS
+      ? `Final Round (${roundNumber} of ${TOTAL_ROUNDS})`
+      : `Round ${roundNumber} of ${TOTAL_ROUNDS}`;
   roundStartModal.classList.remove('hidden');
 }
 
@@ -1032,7 +1036,7 @@ function updateHUD() {
   const reqLikes = getRequiredLikes(myPlayer);
 
   if (hudRoundNumber) {
-    hudRoundNumber.textContent = currentRoom?.current_round || 1;
+    hudRoundNumber.textContent = `${currentRoom?.current_round || 1}/${TOTAL_ROUNDS}`;
   }
   if (hudLikesRemaining) {
     const likesLeft = Math.max(0, reqLikes - myLikes.length);
@@ -1320,7 +1324,10 @@ async function renderDatingPhase() {
       renderDatingChecklist(zeroMatchesPlayersList);
     } else {
       btnConfirmZeroMatches.disabled = false;
-      btnConfirmZeroMatches.textContent = 'Ready for Next Round ➔';
+      btnConfirmZeroMatches.textContent =
+        (currentRoom?.current_round || 1) >= TOTAL_ROUNDS
+          ? 'See Final Results ➔'
+          : 'Ready for Next Round ➔';
       zeroMatchesPlayersStatusBox.classList.add('hidden');
     }
     return;
@@ -1893,6 +1900,23 @@ async function handleLikeProfile() {
 function renderGameCompleted() {
   if (!gameCompletedSection || !completedStandingsList) return;
   gameCompletedSection.classList.remove('hidden');
+
+  const allMurdered = currentPlayers.length > 0 && currentPlayers.every((p) => p.is_murdered);
+  const completedHeroIcon = document.getElementById('completed-hero-icon');
+  const completedHeadline = document.getElementById('completed-headline');
+  const completedSubtitle = document.getElementById('completed-subtitle');
+
+  if (completedHeroIcon) {
+    completedHeroIcon.textContent = allMurdered ? '💀 🪦 🕯️' : '🏆 💘 ✨';
+  }
+  if (completedHeadline) {
+    completedHeadline.textContent = allMurdered ? 'Total Wipeout!' : 'Game Over!';
+  }
+  if (completedSubtitle) {
+    completedSubtitle.textContent = allMurdered
+      ? 'Every player was murdered before surviving all 10 rounds. Here are the final standings!'
+      : `All ${TOTAL_ROUNDS} rounds are complete! Here are the final standings.`;
+  }
 
   const sortedPlayers = [...currentPlayers].sort((a, b) => {
     if (a.is_murdered !== b.is_murdered) return a.is_murdered ? 1 : -1;

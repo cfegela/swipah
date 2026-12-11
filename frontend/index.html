@@ -272,7 +272,7 @@
           <div class="hud-stats-group">
             <div class="hud-stat-box">
               <span class="hud-label">Round</span>
-              <span class="hud-value" id="hud-round-number">1</span>
+              <span class="hud-value" id="hud-round-number">1/10</span>
             </div>
             <div class="hud-stat-box">
               <span class="hud-label">Likes Left</span>
@@ -458,15 +458,15 @@
           </div>
         </div>
 
-        <!-- Game Completed Section (Shown when all eligible undated profiles are exhausted) -->
+        <!-- Game Completed Section (Shown after 10 rounds or if all players are eliminated) -->
         <div id="game-completed-section" class="dating-phase-section hidden">
           <div class="card dating-card">
             <div class="zero-matches-hero">
-              <div class="zero-matches-icon">🏆 💘 ✨</div>
-              <h2 class="zero-matches-headline">All Eligible Profiles Dated!</h2>
+              <div class="zero-matches-icon" id="completed-hero-icon">🏆 💘 ✨</div>
+              <h2 class="zero-matches-headline" id="completed-headline">Game Over!</h2>
             </div>
             <div class="date-story-box" style="text-align: center;">
-              <p>You've gone on a date with every eligible profile in Swipah for this game. Here are the final standings!</p>
+              <p id="completed-subtitle">All 10 rounds are complete! Here are the final standings.</p>
             </div>
             <div class="dating-players-status-box" style="margin-top: 0; margin-bottom: 1rem;">
               <div class="dating-status-title">Final Standings</div>
