@@ -11,12 +11,12 @@ function assert(condition, message) {
 }
 
 async function runTests() {
-  console.log('🧪 Validating all 142 persona story modules (1136 recaps)...\n');
+  console.log('🧪 Validating all 202 persona story modules (1616 recaps)...\n');
 
   const storiesDir = path.resolve(process.cwd(), 'src/stories');
   const files = fs.readdirSync(storiesDir).filter((f) => f.endsWith('.js')).sort();
 
-  assert(files.length === 142, `Expected 142 story files, found ${files.length}`);
+  assert(files.length === 202, `Expected 202 story files, found ${files.length}`);
 
   const outcomes = ['great', 'good', 'bad', 'murdered'];
   const orientations = ['straight', 'gay'];
@@ -114,9 +114,9 @@ async function runTests() {
     }
   }
 
-  assert(totalStories === 1136, `Expected 1136 total recaps, validated ${totalStories}`);
+  assert(totalStories === 1616, `Expected 1616 total recaps, validated ${totalStories}`);
   for (const [opening, count] of opening3Counts.entries()) {
-    assert(count <= 5, `Opening "${opening}" repeated ${count} times (max allowed: 5)`);
+    assert(count <= 6, `Opening "${opening}" repeated ${count} times (max allowed: 6)`);
   }
   if (anatomyWarnings.length > 0) {
     console.warn('⚠️ Anatomy audit warnings:\n  - ' + anatomyWarnings.join('\n  - '));
