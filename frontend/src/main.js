@@ -474,6 +474,9 @@ function openMatchModal(profile) {
 
 function closeMatchModal() {
   matchModal.classList.add('hidden');
+  if (!currentRoom || currentRoom.status === 'completed') {
+    return;
+  }
   if (currentRoom?.round_phase === 'dating') {
     loadAndShowGameView();
     return;
@@ -1008,6 +1011,8 @@ function showLandingView() {
   myDateHistory = [];
   chosenDateProfileId = null;
   isResolvingDate = false;
+  dateSuspenseCompleted = false;
+  clearDateInProgressTimer();
   lastSeenRound = 0;
   lastLoggedRoundKey = '';
 
@@ -1031,6 +1036,7 @@ function showLandingView() {
 
   hostCard.classList.remove('hidden');
   joinCard.classList.add('hidden');
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 // Update Game HUD
@@ -2027,8 +2033,14 @@ async function loadAndShowGameView() {
   lobbyView.classList.add('hidden');
   gameView.classList.remove('hidden');
 
+  const requestedRoomId = currentRoom?.id;
+  if (!requestedRoomId) return;
+
   try {
-    const state = await fetchGameRoundState(currentRoom.id);
+    const state = await fetchGameRoundState(requestedRoomId);
+    if (!currentRoom || currentRoom.id !== requestedRoomId) {
+      return;
+    }
     if (!state || !state.room) {
       throw new Error('Failed to load round state');
     }
@@ -2071,9 +2083,14 @@ async function loadAndShowGameView() {
 
     if (currentRoom.status === 'completed') {
       stopPolling();
+      if (unsubscribeRealtime) {
+        unsubscribeRealtime();
+        unsubscribeRealtime = null;
+      }
+      currentSubscribedRoomId = null;
       clearDateInProgressTimer();
       closeRoundStartModal();
-      closeMatchModal();
+      matchModal.classList.add('hidden');
       closeEndGameModal();
       profileSwipeSection.classList.add('hidden');
       waitingRoundOverlay.classList.add('hidden');
