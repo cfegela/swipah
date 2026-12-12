@@ -11,12 +11,12 @@ function assert(condition, message) {
 }
 
 async function runTests() {
-  console.log('🧪 Validating all 202 persona story modules (1616 recaps)...\n');
+  console.log('🧪 Validating all 212 persona story modules (1696 recaps)...\n');
 
   const storiesDir = path.resolve(process.cwd(), 'src/stories');
   const files = fs.readdirSync(storiesDir).filter((f) => f.endsWith('.js')).sort();
 
-  assert(files.length === 202, `Expected 202 story files, found ${files.length}`);
+  assert(files.length === 212, `Expected 212 story files, found ${files.length}`);
 
   const outcomes = ['great', 'good', 'bad', 'murdered'];
   const orientations = ['straight', 'gay'];
@@ -114,7 +114,7 @@ async function runTests() {
     }
   }
 
-  assert(totalStories === 1616, `Expected 1616 total recaps, validated ${totalStories}`);
+  assert(totalStories === 1696, `Expected 1696 total recaps, validated ${totalStories}`);
   for (const [opening, count] of opening3Counts.entries()) {
     assert(count <= 6, `Opening "${opening}" repeated ${count} times (max allowed: 6)`);
   }
