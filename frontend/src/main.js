@@ -1,6 +1,7 @@
 import './style.css';
 import QRCode from 'qrcode';
 import { getDateStory, preloadPersonaStories, getConciliatoryMessage } from './dateStories.js';
+import { collectProfilePhotos } from './photoOrder.js';
 import {
   ensureAnonymousSession,
   createRoom,
@@ -491,17 +492,7 @@ function closeMatchModal() {
 }
 
 function getProfilePhotos(profile) {
-  if (!profile) return [];
-  const candidates = [];
-  if (profile.avatar_url) candidates.push(profile.avatar_url);
-  if (Array.isArray(profile.extra_photos)) {
-    for (const url of profile.extra_photos) {
-      if (url && !candidates.includes(url)) {
-        candidates.push(url);
-      }
-    }
-  }
-  return candidates;
+  return collectProfilePhotos(profile);
 }
 
 let lightboxSlideResetTimer = null;
